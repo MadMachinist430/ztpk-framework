@@ -1,0 +1,51 @@
+./.git/COMMIT_EDITMSG
+./.git/FETCH_HEAD
+./.git/HEAD
+./.git/ORIG_HEAD
+./.git/config
+./.git/description
+./.git/index
+./Encryption 1
+./LICENSE
+./Nuka ops 
+./PYEOF
+./agent instructions
+./agent instructions 2
+./chat-server.js
+./chat-server.js.backup.1785714824
+./diagnose.js
+./fix-ws.js
+./flood specs 
+./for
+./if
+./import
+./instruction parameters
+./ledger
+./node_modules/.package-lock.json
+./package-lock.json
+./package.json
+./primary-files.txt
+./run.sh
+./server.js
+./soc-id.sh
+./sovereign-ai-mesh-v9.md
+./specs 
+./specs 2
+./src/server.js
+./src/server.js.backup.1785745056109
+./src/server.js.backup.1785788621615
+./src/server.js.backup.1785814326602
+./src/server.js.backup.1785874721292
+./src/server.js.backup.1785874823808
+./start.sh
+./truth-ossifier.user.js
+./ui/.gitignore
+./ui/README.md
+./ui/index.html
+./ui/package.json
+./ui/postcss.config.js
+./ui/tailwind.config.js
+./ui/vite.config.js
+./update-and-run.sh
+./ztpk-brain.json
+./ztpk-ledger.chain

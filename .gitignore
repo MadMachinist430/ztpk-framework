@@ -1,0 +1,29 @@
+# Dependencies and UI build output
+node_modules/
+ui/node_modules/
+ui/dist/
+
+# Runtime state, ledger records, and local preservation manifests
+ledger
+ztpk-ledger.chain
+ztpk-brain.json
+*.chain
+local-manifests/
+
+# Backups and historical local archives
+archive/
+*.backup.*
+
+# Credentials and device-specific secret material
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Accidental empty shell/heredoc fragments
+PYEOF
+for
+if
+import
