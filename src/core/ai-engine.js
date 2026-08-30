@@ -131,13 +131,18 @@ class AIEngine {
       }
     }
 
-    // 3. Try reasoning chain for complex queries
-    if (this.learning) {
-      const reasoned = this.learning.reason(normalized, this.knowledge);
-      if (reasoned) {
-        const text = reasoned.reasoning;
-        return this._wrapAndRecord(text, normalized, sessionId, 'reasoning');
-      }
+    // 3. Internal reasoning remains available for diagnostics, but raw
+    // learned facts and chain formatting must never be emitted as normal chat.
+    const diagnosticReasoning = context.diagnosticReasoning === true && this.learning
+      ? this.learning.reason(normalized, this.knowledge)
+      : null;
+    if (diagnosticReasoning) {
+      return this._wrapAndRecord(
+        diagnosticReasoning.reasoning,
+        normalized,
+        sessionId,
+        'diagnostic-reasoning'
+      );
     }
 
     // 4. Try knowledge base

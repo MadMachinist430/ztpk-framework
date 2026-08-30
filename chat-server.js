@@ -379,9 +379,22 @@ wss.on('connection', (ws, req) => {
   ws.on('message', async (message) => {
     try {
       const data = JSON.parse(message);
+      if (!data || typeof data.text !== 'string') {
+        throw new Error('Invalid chat payload: text must be a string');
+      }
+      const text = data.text.trim();
+      if (!text) {
+        throw new Error('Invalid chat payload: text cannot be empty');
+      }
+      if (text.length > 8000) {
+        throw new Error('Chat payload exceeds 8000-character limit');
+      }
       const msg = {
-        text: data.text,
-        sender: data.sender || clientId,
+        messageId: crypto.randomBytes(8).toString('hex'),
+        text,
+        sender: typeof data.sender === 'string' && data.sender.trim()
+          ? data.sender.trim().slice(0, 128)
+          : clientId,
         timestamp: new Date().toISOString()
       };
 

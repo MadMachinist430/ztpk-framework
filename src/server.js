@@ -348,7 +348,7 @@ const server = http.createServer((req, res) => {
       '.status-pill{display:flex;align-items:center;gap:6px;font-size:0.75em;color:var(--text-dim);background:var(--surface-hover);padding:4px 10px;border-radius:20px}' +
       '.status-dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:pulse 2s infinite}' +
       '@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}' +
-      '.main{display:grid;grid-template-columns:260px 1fr;overflow:hidden}' +
+      'html,body{height:100%;overflow:hidden}body{display:flex;flex-direction:column}.main{display:grid;grid-template-columns:260px 1fr;overflow:hidden;flex:1;min-height:0}' +
       '.sidebar{background:var(--surface);border-right:1px solid var(--border);padding:20px;display:flex;flex-direction:column;gap:20px;overflow-y:auto}' +
       '.panel{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:16px}' +
       '.panel h3{font-size:0.75em;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-dim);margin-bottom:12px}' +
