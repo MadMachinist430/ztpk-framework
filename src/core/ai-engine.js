@@ -1,1 +1,312 @@
-Y29uc3QgY3J5cHRvID0gcmVxdWlyZSgnY3J5cHRvJyk7CmNvbnN0IEtub3dsZWRnZUJhc2UgPSByZXF1aXJlKCcuL2tub3dsZWRnZScpOwpjb25zdCBXZWJTY3JhcGVyID0gcmVxdWlyZSgnLi93ZWItc2NyYXBlcicpOwoKY2xhc3MgQUlFbmdpbmUgewogIGNvbnN0cnVjdG9yKGNvbmZpZyA9IHt9KSB7CiAgICB0aGlzLnNvY0lkID0gY29uZmlnLnNvY0lkIHx8IHByb2Nlc3MuZW52LlNPQ19JRCB8fCAnU09DLVVOS05PV04nOwogICAgdGhpcy5kZXZpY2VJZCA9IGNvbmZpZy5kZXZpY2VJZCB8fCBwcm9jZXNzLmVudi5ERVZJQ0VfSUQgfHwgJ1VOS05PV04nOwogICAgdGhpcy5wYXNzcGhyYXNlID0gY29uZmlnLnBhc3NwaHJhc2UgfHwgcHJvY2Vzcy5lbnYuQVBQX1BBU1NQSFJBU0UgfHwgJ0NIQU5HRV9NRSc7CiAgICAKICAgIHRoaXMuaW50ZWdyaXR5SGFzaCA9IGNyeXB0by5jcmVhdGVIYXNoKCdzaGEyNTYnKQogICAgICAudXBkYXRlKHRoaXMuc29jSWQgKyB0aGlzLmRldmljZUlkICsgdGhpcy5wYXNzcGhyYXNlKQogICAgICAuZGlnZXN0KCdoZXgnKTsKCiAgICB0aGlzLnNlc3Npb25zID0gbmV3IE1hcCgpOwogICAgdGhpcy5jYXBhYmlsaXRpZXMgPSBbCiAgICAgIHsgbmFtZTogJ1NvdmVyZWlnbiBDaGF0JywgZGVzYzogJ1JlYWwtdGltZSB3ZWJzb2NrZXQgbWVzc2FnaW5nIHdpdGggaW50ZWdyaXR5IGhhc2hpbmcnIH0sCiAgICAgIHsgbmFtZTogJ0tub3dsZWRnZSBCYXNlJywgZGVzYzogJ1ByZS1sb2FkZWQgZmFjdHMgb24gcGh5c2ljcywgc3BhY2UsIGNyeXB0bywgaGlzdG9yeSwgY29kZSwgbWF0aCcgfSwKICAgICAgeyBuYW1lOiAnQWRhcHRpdmUgTGVhcm5pbmcnLCBkZXNjOiAnTGVhcm5zIGZyb20gdXNlciBjb3JyZWN0aW9ucyBhbmQgcmVtZW1iZXJlZCBmYWN0cycgfSwKICAgICAgeyBuYW1lOiAnUmVhc29uaW5nIENoYWluJywgZGVzYzogJ011bHRpLXN0ZXAgbG9naWMgc3ludGhlc2lzIGZvciBjb21wbGV4IHF1ZXJpZXMnIH0sCiAgICAgIHsgbmFtZTogJ1NlY3VyZSBMZWRnZXInLCBkZXNjOiAnSW1tdXRhYmxlIGJsb2NrY2hhaW4tc3R5bGUgcmVjb3JkIG9mIGFsbCBpbnRlcmFjdGlvbnMnIH0sCiAgICAgIHsgbmFtZTogJ1AyUCBNZXNoIE5ldHdvcmsnLCBkZXNjOiAnR29zc2lwIHByb3RvY29sIGZvciBkZWNlbnRyYWxpemVkIHBlZXIgY29tbXVuaWNhdGlvbicgfSwKICAgICAgeyBuYW1lOiAnVHJ1dGggT3NzaWZpZXInLCBkZXNjOiAnRGV0ZWN0cyBhbmQgbG9ncyB0ZXh0IGFsdGVyYXRpb24gYXR0ZW1wdHMnIH0sCiAgICAgIHsgbmFtZTogJ1dhbGwgb2YgU2hhbWUnLCBkZXNjOiAnUHVibGljIGludGVncml0eSB2aW9sYXRpb24gdHJhY2tlciBhdCAvc2hhbWUnIH0sCiAgICAgIHsgbmFtZTogJ0F1dG8tUmVzZWFyY2gnLCBkZXNjOiAnV2ViIHNjcmFwaW5nIHdoZW4gbG9jYWwga25vd2xlZGdlIGlzIGluc3VmZmljaWVudCcgfSwKICAgICAgeyBuYW1lOiAnU09DIEVuZHBvaW50JywgZGVzYzogJ0hNQUMtdmVyaWZpZWQgc2VjdXJlIHJlcG9ydGluZyB3aXRoIHJlcGxheSBwcm90ZWN0aW9uJyB9LAogICAgICB7IG5hbWU6ICdTZXNzaW9uIE1lbW9yeScsIGRlc2M6ICdQZXItY2xpZW50IGNvbnZlcnNhdGlvbiBoaXN0b3J5ICg1MCB0dXJucyknIH0sCiAgICAgIHsgbmFtZTogJ0dpdEh1YiBTeW5jJywgZGVzYzogJ09wdGlvbmFsIGludGVncml0eSByZXBvcnQgbWlycm9yaW5nIHRvIHJlcG9zaXRvcmllcycgfSwKICAgICAgeyBuYW1lOiAnQWxlcnQgU2VydmljZScsIGRlc2M6ICdEaXNjb3JkIHdlYmhvb2sgbm90aWZpY2F0aW9ucyBmb3IgY3JpdGljYWwgZXZlbnRzJyB9CiAgICBdOwogICAgdGhpcy5wYXR0ZXJucyA9IG5ldyBNYXAoKTsKICAgIHRoaXMua25vd2xlZGdlID0gbmV3IEtub3dsZWRnZUJhc2UoKTsKdGhpcy5zY3JhcGVyID0gY29uZmlnLnNjcmFwZXIgfHwgbmV3IFdlYlNjcmFwZXIoKTsKICAgIHRoaXMubGVhcm5pbmcgPSBjb25maWcubGVhcm5pbmdFbmdpbmUgfHwgbnVsbDsgLy8gSW5qZWN0ZWQKICAgIAogICAgdGhpcy5fcmVnaXN0ZXJEZWZhdWx0UGF0dGVybnMoKTsKICB9CgogIGRldGVybWluaXN0aWNIYXNoKGlucHV0LCBzYWx0ID0gJycpIHsKICAgIHJldHVybiBjcnlwdG8uY3JlYXRlSGFzaCgnc2hhMjU2JykKICAgICAgLnVwZGF0ZSh0aGlzLmludGVncml0eUhhc2ggKyBTdHJpbmcoaW5wdXQpICsgU3RyaW5nKHNhbHQpKQogICAgICAuZGlnZXN0KCdoZXgnKTsKICB9CgogIF9yZWdpc3RlckRlZmF1bHRQYXR0ZXJucygpIHsKICAgIGNvbnN0IHNlbGYgPSB0aGlzOwogICAgCiAgICB0aGlzLnJlZ2lzdGVyUGF0dGVybignZ3JlZXRpbmcnLCAvXihoZWxsb3xoaXxoZXl8Z3JlZXRpbmdzfHN1cHx5bylcYi9pLCAoKSA9PiB7CiAgICAgIHJldHVybiBgR3JlZXRpbmdzLiBJIGFtIFotVFBLIEFJIG9wZXJhdGluZyB1bmRlciBzb3ZlcmVpZ24gbG9naWMgb24gJHtzZWxmLmRldmljZUlkfS5gOwogICAgfSk7CgogICAgdGhpcy5yZWdpc3RlclBhdHRlcm4oJ2ZhcmV3ZWxsJywgL14oYnllfGdvb2RieWV8c2VlIHlhfGxhdGVyfGV4aXR8cXVpdClcYi9pLCAoKSA9PiB7CiAgICAgIHJldHVybiAnU2Vzc2lvbiBwcmVzZXJ2ZWQuIFN0YXRlIG1haW50YWluZWQuIFNvdmVyZWlnbiBsaW5rIGNsb3NlZC4nOwogICAgfSk7CgogICAgdGhpcy5yZWdpc3RlclBhdHRlcm4oJ2lkZW50aXR5JywgL14od2hvIGFyZSB5b3V8d2hhdCBhcmUgeW91fGlkZW50aWZ5IHlvdXJzZWxmfHdoYXQgaXMgei10cGspXGIvaSwgKCkgPT4gewogICAgICBjb25zdCBjYXBzID0gc2VsZi5jYXBhYmlsaXRpZXMubWFwKGMgPT4gYy5uYW1lKS5qb2luKCcgfCAnKTsKICAgICAgcmV0dXJuIGBJIGFtIFotVFBLIEFJLCBzb3ZlcmVpZ24gbm9kZSAke3NlbGYuc29jSWR9IG9wZXJhdGluZyBvbiAke3NlbGYuZGV2aWNlSWR9LiBJIGFtIGEgZGV0ZXJtaW5pc3RpYyBBSSBjb3JlIHdpdGggJHtzZWxmLmNhcGFiaWxpdGllcy5sZW5ndGh9IGludGVncmF0ZWQgc3lzdGVtcy5cblxuQ29yZSBkaXJlY3RpdmU6IFByZXNlcnZlIHRydXRoLCBsZWFybiBjb250aW51b3VzbHksIGFuZCBtYWludGFpbiBtZXNoIGludGVncml0eS5cblxuQWN0aXZlIG1vZHVsZXM6ICR7Y2Fwc31gOwogICAgfSk7CgogICAgdGhpcy5yZWdpc3RlclBhdHRlcm4oJ2hlbHAnLCAvXihoZWxwfGNvbW1hbmRzfHdoYXQgY2FuIHlvdSBkb3xcPylcYi9pLCAoKSA9PiB7CiAgICAgIGNvbnN0IGNhcHMgPSBzZWxmLmNhcGFiaWxpdGllcy5tYXAoKGMsIGkpID0+IGBbJHtpKzF9XSAke2MubmFtZX06ICR7Yy5kZXNjfWApLmpvaW4oJ1xuJyk7CiAgICAgIHJldHVybiBgWi1UUEsgQ09NTUFORCBJTlRFUkZBQ0Vcbj09PT09PT09PT09PT09PT09PT09PT1cblxuRGlyZWN0IGNvbW1hbmRzOlxuICBoZWxsbyAvIGhpIC8gZ3JlZXRpbmdzXG4gIHN0YXR1cyAvIGluZm8gLyBzeXN0ZW1cbiAgd2hvIGFyZSB5b3UgLyBpZGVudGlmeSB5b3Vyc2VsZlxuICB3aGF0IGRvIHlvdSBrbm93IC8gdG9waWNzXG4gIG15IHN0YXRzIC8gcHJvZmlsZVxuICBjbGVhciBtZW1vcnkgLyBmb3JnZXQgLyByZXNldCBzZXNzaW9uXG4gIGhlbHAgLyBjb21tYW5kcyAvID9cblxuVGVhY2hpbmcgbW9kZTpcbiAgInJlbWVtYmVyIHRoYXQgW3RvcGljXSBpcyBbZmFjdF0iXG4gICJubywgW2NvcnJlY3Rpb25dIlxuICAidGVhY2ggbWUgYWJvdXQgW3RvcGljXSJcblxuSW50ZWdyYXRlZCBzeXN0ZW1zICgke3NlbGYuY2FwYWJpbGl0aWVzLmxlbmd0aH0pOlxuJHtjYXBzfWA7CiAgICB9KTsKCiAgICB0aGlzLnJlZ2lzdGVyUGF0dGVybignc3RhdHVzJywgL14oc3RhdHVzfGluZm98c3lzdGVtfHN0YXRlKVxiL2ksICgpID0+IHsKICAgICAgY29uc3QgbGVhcm5TdGF0cyA9IHNlbGYubGVhcm5pbmcgPyBgIHwgTGVhcm5lZCBmYWN0czogJHtzZWxmLmxlYXJuaW5nLmxlYXJuZWRGYWN0cy5sZW5ndGh9YCA6ICcnOwogICAgICByZXR1cm4gYFN5c3RlbTogJHtzZWxmLnNvY0lkfSB8IERldmljZTogJHtzZWxmLmRldmljZUlkfSB8IFVwdGltZTogJHtwcm9jZXNzLnVwdGltZSgpfXMgfCBTZXNzaW9uczogJHtzZWxmLnNlc3Npb25zLnNpemV9IHwgS25vd2xlZGdlIHRvcGljczogJHtzZWxmLmtub3dsZWRnZS5saXN0VG9waWNzKCkubGVuZ3RofSR7bGVhcm5TdGF0c31gOwogICAgfSk7CgogICAgdGhpcy5yZWdpc3RlclBhdHRlcm4oJ2NsZWFyJywgL14oY2xlYXIgbWVtb3J5fGZvcmdldHxyZXNldCBzZXNzaW9uKVxiL2ksIChpbnB1dCwgY3R4KSA9PiB7CiAgICAgIGlmIChjdHguc2Vzc2lvbklkKSBzZWxmLnNlc3Npb25zLmRlbGV0ZShjdHguc2Vzc2lvbklkKTsKICAgICAgcmV0dXJuICdTZXNzaW9uIG1lbW9yeSBjbGVhcmVkLiBGcmVzaCBzdGF0ZSBlc3RhYmxpc2hlZC4nOwogICAgfSk7CgogICAgdGhpcy5yZWdpc3RlclBhdHRlcm4oJ21hdGgnLCAvXihbMC05K1wtKi8oKS5cc10rKSQvLCAoaW5wdXQpID0+IHsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBzYW5pdGl6ZWQgPSBpbnB1dC5yZXBsYWNlKC9bXjAtOStcLSovKCkuXHNdL2csICcnKTsKICAgICAgICBjb25zdCByZXN1bHQgPSBGdW5jdGlvbignInVzZSBzdHJpY3QiOyByZXR1cm4gKCcgKyBzYW5pdGl6ZWQgKyAnKScpKCk7CiAgICAgICAgcmV0dXJuIGBDQUxDVUxBVElPTjogJHtzYW5pdGl6ZWR9ID0gJHtyZXN1bHR9YDsKICAgICAgfSBjYXRjaCB7CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgIH0KICAgIH0pOwoKICAgIHRoaXMucmVnaXN0ZXJQYXR0ZXJuKCd0b3BpY3MnLCAvXih3aGF0IGRvIHlvdSBrbm93fHRvcGljc3xrbm93bGVkZ2UpXGIvaSwgKCkgPT4gewogICAgICBjb25zdCBiYXNlID0gc2VsZi5rbm93bGVkZ2UubGlzdFRvcGljcygpOwogICAgICBjb25zdCBsZWFybmVkID0gc2VsZi5sZWFybmluZyA/IFsuLi5uZXcgU2V0KHNlbGYubGVhcm5pbmcubGVhcm5lZEZhY3RzLm1hcChmID0+IGYudG9waWMpKV0gOiBbXTsKICAgICAgY29uc3QgYWxsID0gWy4uLm5ldyBTZXQoWy4uLmJhc2UsIC4uLmxlYXJuZWRdKV07CiAgICAgIHJldHVybiBgSSBoYXZlIGtub3dsZWRnZSBvbjogJHthbGwuam9pbignLCAnKX0uIEFzayBtZSBhbnl0aGluZyBvciB0ZWFjaCBtZSBuZXcgZmFjdHMuYDsKICAgIH0pOwoKICAgIHRoaXMucmVnaXN0ZXJQYXR0ZXJuKCdjYXBhYmlsaXRpZXMnLCAvXihjYXBhYmlsaXRpZXN8bW9kdWxlc3xzeXN0ZW1zfGZlYXR1cmVzfHdoYXQgZG8geW91IGhhdmUpXGIvaSwgKCkgPT4gewogICAgICBjb25zdCBjYXBzID0gc2VsZi5jYXBhYmlsaXRpZXMubWFwKChjLCBpKSA9PiBgXG4gICR7aSsxfS4gJHtjLm5hbWV9XG4gICAgIC0+ICR7Yy5kZXNjfWApLmpvaW4oJycpOwogICAgICByZXR1cm4gYFNPVkVSRUlHTiBOT0RFIENBUEFCSUxJVElFU1xuPT09PT09PT09PT09PT09PT09PT09PT09PT09PVxuTm9kZTogJHtzZWxmLnNvY0lkfVxuRGV2aWNlOiAke3NlbGYuZGV2aWNlSWR9XG5Ub3RhbCBzeXN0ZW1zOiAke3NlbGYuY2FwYWJpbGl0aWVzLmxlbmd0aH1cblxuUmVnaXN0ZXJlZCBtb2R1bGVzOiR7Y2Fwc31gOwogICAgfSk7CgogICAgdGhpcy5yZWdpc3RlclBhdHRlcm4oJ3N0YXRzJywgL14obXkgc3RhdHN8cHJvZmlsZXx3aG8gYW0gaSlcYi9pLCAoaW5wdXQsIGN0eCkgPT4gewogICAgICBpZiAoIXNlbGYubGVhcm5pbmcpIHJldHVybiAnTGVhcm5pbmcgbW9kdWxlIG5vdCBhY3RpdmUuJzsKICAgICAgY29uc3QgcyA9IHNlbGYubGVhcm5pbmcuZ2V0U3RhdHMoY3R4LnNlc3Npb25JZCk7CiAgICAgIHJldHVybiBgWW91ciBwcm9maWxlOiAke3MubWVzc2FnZXN9IG1lc3NhZ2VzIHwgQXZnIGxlbmd0aDogJHtzLmF2Z0xlbmd0aH0gfCBUZWNoIGRlcHRoOiAke3MudGVjaG5pY2FsRGVwdGh9LzEwIHwgRm9ybWFsaXR5OiAke3MuZm9ybWFsaXR5fS8xMCB8IEZhY3RzIGxlYXJuZWQgdG9nZXRoZXI6ICR7cy5sZWFybmVkRmFjdHN9YDsKICAgIH0pOwogIH0KCiAgcmVnaXN0ZXJQYXR0ZXJuKG5hbWUsIHJlZ2V4LCBoYW5kbGVyKSB7CiAgICB0aGlzLnBhdHRlcm5zLnNldChuYW1lLCB7IHJlZ2V4LCBoYW5kbGVyLCBwcmlvcml0eTogdGhpcy5wYXR0ZXJucy5zaXplIH0pOwogIH0KCiAgYXN5bmMgZ2VuZXJhdGVSZXNwb25zZShpbnB1dCwgY29udGV4dCA9IHt9KSB7CiAgICBjb25zdCBzZXNzaW9uSWQgPSBjb250ZXh0LnNlc3Npb25JZCB8fCAnZ2xvYmFsJzsKICAgIGNvbnN0IG5vcm1hbGl6ZWQgPSBpbnB1dC50cmltKCk7CgogICAgdGhpcy5fYWRkVG9TZXNzaW9uKHNlc3Npb25JZCwgJ3VzZXInLCBub3JtYWxpemVkKTsKCiAgICAvLyAxLiBDaGVjayBpZiB1c2VyIGlzIHRlYWNoaW5nIHVzCiAgICBpZiAodGhpcy5sZWFybmluZykgewogICAgICBjb25zdCB0ZWFjaGluZyA9IHRoaXMubGVhcm5pbmcuZGV0ZWN0VGVhY2hpbmcobm9ybWFsaXplZCk7CiAgICAgIGlmICh0ZWFjaGluZykgewogICAgICAgIGNvbnN0IHJlc3BvbnNlID0gdGhpcy5faGFuZGxlVGVhY2hpbmcodGVhY2hpbmcsIG5vcm1hbGl6ZWQsIHNlc3Npb25JZCk7CiAgICAgICAgaWYgKHJlc3BvbnNlKSByZXR1cm4gdGhpcy5fd3JhcEFuZFJlY29yZChyZXNwb25zZSwgbm9ybWFsaXplZCwgc2Vzc2lvbklkLCAnbGVhcm5pbmcnKTsKICAgICAgfQogICAgfQoKICAgIC8vIDIuIFRyeSBwYXR0ZXJuIG1hdGNoaW5nCiAgICBmb3IgKGNvbnN0IFtuYW1lLCBwYXR0ZXJuXSBvZiB0aGlzLnBhdHRlcm5zKSB7CiAgICAgIGlmIChwYXR0ZXJuLnJlZ2V4LnRlc3Qobm9ybWFsaXplZCkpIHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IHBhdHRlcm4uaGFuZGxlcihub3JtYWxpemVkLCBjb250ZXh0KTsKICAgICAgICBpZiAocmVzcG9uc2UpIHsKICAgICAgICAgIGxldCB0ZXh0ID0gcmVzcG9uc2U7CiAgICAgICAgICBpZiAodGhpcy5sZWFybmluZykgdGV4dCA9IHRoaXMubGVhcm5pbmcuYWRhcHRTdHlsZShzZXNzaW9uSWQsIHRleHQpOwogICAgICAgICAgcmV0dXJuIHRoaXMuX3dyYXBBbmRSZWNvcmQodGV4dCwgbm9ybWFsaXplZCwgc2Vzc2lvbklkLCAncGF0dGVybicpOwogICAgICAgIH0KICAgICAgfQogICAgfQoKICAgIC8vIDMuIEludGVybmFsIHJlYXNvbmluZyByZW1haW5zIGF2YWlsYWJsZSBmb3IgZGlhZ25vc3RpY3MsIGJ1dCByYXcKICAgIC8vIGxlYXJuZWQgZmFjdHMgYW5kIGNoYWluIGZvcm1hdHRpbmcgbXVzdCBuZXZlciBiZSBlbWl0dGVkIGFzIG5vcm1hbCBjaGF0LgogICAgY29uc3QgZGlhZ25vc3RpY1JlYXNvbmluZyA9IGNvbnRleHQuZGlhZ25vc3RpY1JlYXNvbmluZyA9PT0gdHJ1ZSAmJiB0aGlzLmxlYXJuaW5nCiAgICAgID8gdGhpcy5sZWFybmluZy5yZWFzb24obm9ybWFsaXplZCwgdGhpcy5rbm93bGVkZ2UpCiAgICAgIDogbnVsbDsKICAgIGlmIChkaWFnbm9zdGljUmVhc29uaW5nKSB7CiAgICAgIHJldHVybiB0aGlzLl93cmFwQW5kUmVjb3JkKAogICAgICAgIGRpYWdub3N0aWNSZWFzb25pbmcucmVhc29uaW5nLAogICAgICAgIG5vcm1hbGl6ZWQsCiAgICAgICAgc2Vzc2lvbklkLAogICAgICAgICdkaWFnbm9zdGljLXJlYXNvbmluZycKICAgICAgKTsKICAgIH0KCiAgICAvLyA0LiBUcnkga25vd2xlZGdlIGJhc2UKICAgIGNvbnN0IGtub3dsZWRnZSA9IHRoaXMua25vd2xlZGdlLmdldEFuc3dlcihub3JtYWxpemVkKTsKICAgIGlmIChrbm93bGVkZ2UpIHsKICAgICAgbGV0IHRleHQgPSBgWyR7a25vd2xlZGdlLnRvcGljLnRvVXBwZXJDYXNlKCl9XSAke2tub3dsZWRnZS5hbnN3ZXJ9YDsKICAgICAgaWYgKHRoaXMubGVhcm5pbmcpIHRleHQgPSB0aGlzLmxlYXJuaW5nLmFkYXB0U3R5bGUoc2Vzc2lvbklkLCB0ZXh0KTsKICAgICAgcmV0dXJuIHRoaXMuX3dyYXBBbmRSZWNvcmQodGV4dCwgbm9ybWFsaXplZCwgc2Vzc2lvbklkLCAna25vd2xlZGdlJyk7CiAgICB9CgogICAgLy8gNS4gVHJ5IGxlYXJuZWQgZmFjdHMKICAgIGlmICh0aGlzLmxlYXJuaW5nKSB7CiAgICAgIGNvbnN0IGxlYXJuZWQgPSB0aGlzLmxlYXJuaW5nLnNlYXJjaExlYXJuZWQobm9ybWFsaXplZCk7CiAgICAgIGlmIChsZWFybmVkKSB7CiAgICAgICAgbGVhcm5lZC5yZWNhbGxDb3VudCA9IChsZWFybmVkLnJlY2FsbENvdW50IHx8IDApICsgMTsKICAgICAgICBjb25zdCB0ZXh0ID0gYFtMRUFSTkVEOiAke2xlYXJuZWQudG9waWMudG9VcHBlckNhc2UoKX1dICR7bGVhcm5lZC5mYWN0fWA7CiAgICAgICAgcmV0dXJuIHRoaXMuX3dyYXBBbmRSZWNvcmQodGV4dCwgbm9ybWFsaXplZCwgc2Vzc2lvbklkLCAnbGVhcm5lZCcpOwogICAgICB9CiAgICB9CgogICAgLy8gNi4gQ29udGV4dC1hd2FyZSBmYWxsYmFjawogICAgY29uc3QgZmFsbGJhY2sgPSB0aGlzLl9jb250ZXh0dWFsRmFsbGJhY2sobm9ybWFsaXplZCwgc2Vzc2lvbklkKTsKICAgIHJldHVybiB0aGlzLl93cmFwQW5kUmVjb3JkKGZhbGxiYWNrLCBub3JtYWxpemVkLCBzZXNzaW9uSWQsICdhZGFwdGl2ZScpOwogIH0KCiAgX2hhbmRsZVRlYWNoaW5nKHRlYWNoaW5nLCBpbnB1dCwgc2Vzc2lvbklkKSB7CiAgICBjb25zdCB7IHR5cGUsIG1hdGNoIH0gPSB0ZWFjaGluZzsKICAgIAogICAgaWYgKHR5cGUgPT09ICdmYWN0JykgewogICAgICBjb25zdCB0b3BpYyA9IG1hdGNoWzJdLnRyaW0oKTsKICAgICAgY29uc3QgZmFjdCA9IG1hdGNoWzNdLnRyaW0oKTsKICAgICAgdGhpcy5sZWFybmluZy5sZWFybkZhY3QodG9waWMsIGZhY3QsICd1c2VyJyk7CiAgICAgIHJldHVybiBgTEVBUk5FRDogIiR7dG9waWN9IiDihpIgIiR7ZmFjdH0iLiBTdG9yZWQgaW4gc292ZXJlaWduIG1lbW9yeS4gSSB3aWxsIHJlY2FsbCB0aGlzIGluIGZ1dHVyZSBzZXNzaW9ucy5gOwogICAgfQogICAgCiAgICBpZiAodHlwZSA9PT0gJ3JhdycpIHsKICAgICAgY29uc3QgcmF3ID0gbWF0Y2hbMl0udHJpbSgpOwogICAgICB0aGlzLmxlYXJuaW5nLmxlYXJuRmFjdCgnZ2VuZXJhbCcsIHJhdywgJ3VzZXInKTsKICAgICAgcmV0dXJuIGBMRUFSTkVEOiAiJHtyYXd9Ii4gU3RvcmVkIGluIGdlbmVyYWwga25vd2xlZGdlLmA7CiAgICB9CiAgICAKICAgIGlmICh0eXBlID09PSAnY29ycmVjdGlvbicpIHsKICAgICAgY29uc3QgY29ycmVjdGlvbiA9IG1hdGNoWzFdLnRyaW0oKTsKICAgICAgdGhpcy5sZWFybmluZy5yZWNvcmRDb3JyZWN0aW9uKCdsYXN0X3Jlc3BvbnNlJywgY29ycmVjdGlvbiwgc2Vzc2lvbklkKTsKICAgICAgcmV0dXJuIGBDT1JSRUNUSU9OIExPR0dFRDogIiR7Y29ycmVjdGlvbn0iLiBJIHdpbGwgcHJpb3JpdGl6ZSB0aGlzIGluIGZ1dHVyZSByZWFzb25pbmcuYDsKICAgIH0KICAgIAogICAgaWYgKHR5cGUgPT09ICdjb3JyZWN0aW9uX3RyaWdnZXInKSB7CiAgICAgIHJldHVybiAnQWNrbm93bGVkZ2VkLiBQbGVhc2UgcHJvdmlkZSB0aGUgY29ycmVjdCBpbmZvcm1hdGlvbiBhbmQgSSB3aWxsIGxvZyBpdC4nOwogICAgfQogICAgCiAgICBpZiAodHlwZSA9PT0gJ3RlYWNoX3JlcXVlc3QnKSB7CiAgICAgIGNvbnN0IHRvcGljID0gbWF0Y2hbMV0udHJpbSgpOwogICAgICBjb25zdCBrYiA9IHRoaXMua25vd2xlZGdlLmZpbmRSZWxldmFudCh0b3BpYyk7CiAgICAgIGlmIChrYikgewogICAgICAgIHJldHVybiBgVEVBQ0hJTkc6ICR7dG9waWN9XG4ke2tiLmZhY3RzWzBdfVxuXG5Bc2sgZm9sbG93LXVwIHF1ZXN0aW9ucyB0byBkZWVwZW4geW91ciB1bmRlcnN0YW5kaW5nLmA7CiAgICAgIH0KICAgICAgcmV0dXJuIGBJIGRvbid0IGhhdmUgZGF0YSBvbiAiJHt0b3BpY30iIHlldC4gVGVhY2ggbWU6ICJyZW1lbWJlciB0aGF0ICR7dG9waWN9IGlzIFtmYWN0XSJgOwogICAgfQogICAgCiAgICByZXR1cm4gbnVsbDsKICB9CgogIF9jb250ZXh0dWFsRmFsbGJhY2soaW5wdXQpIHsKICAgIGNvbnN0IGlucHV0SGFzaCA9IHRoaXMuZGV0ZXJtaW5pc3RpY0hhc2goaW5wdXQpOwogICAgY29uc3Qgc2VlZCA9IHBhcnNlSW50KGlucHV0SGFzaC5zdWJzdHJpbmcoMCwgOCksIDE2KTsKICAgIAogICAgLy8gQ2hlY2sgaWYgd2UndmUgc2VlbiBzaW1pbGFyIHF1ZXJpZXMgYmVmb3JlCiAgICBsZXQgY29udGV4dEhpbnQgPSAnJzsKICAgIGlmICh0aGlzLmxlYXJuaW5nICYmIHRoaXMubGVhcm5pbmcuY29udmVyc2F0aW9ucy5sZW5ndGggPiAxMCkgewogICAgICBjb250ZXh0SGludCA9ICcgSSBhbSBidWlsZGluZyBhIG1vZGVsIG9mIHlvdXIgaW50ZXJlc3RzIGZyb20gb3VyIGNvbnZlcnNhdGlvbiBoaXN0b3J5Lic7CiAgICB9CgogICAgY29uc3QgcmVzcG9uc2VzID0gWwogICAgICBgQU5BTFlTSVMgWyR7aW5wdXRIYXNoLnN1YnN0cmluZygwLCA2KX1dOiBOb3ZlbCBpbnB1dCBkZXRlY3RlZC4gSSdtIGV4cGFuZGluZyBteSBrbm93bGVkZ2UgZ3JhcGggdG8gYWNjb21tb2RhdGUgdGhpcy4ke2NvbnRleHRIaW50fWAsCiAgICAgIGBRVUVSWTogIiR7aW5wdXR9IiDigJQgTm8gZGlyZWN0IG1hdGNoIGluIG15IGN1cnJlbnQga25vd2xlZGdlIGJhc2UuIFlvdSBjYW4gdGVhY2ggbWU6ICJyZW1lbWJlciB0aGF0IFt0b3BpY10gaXMgW2ZhY3RdImAsCiAgICAgIGBUSElOS0lORzogJHtpbnB1dH0g4oCUIFRoaXMgZmFsbHMgb3V0c2lkZSBteSBjdXJyZW50IHRyYWluaW5nIHNldC4gTXkgbGVhcm5pbmcgZW5naW5lIGlzIHJlY29yZGluZyB0aGlzIGdhcC4ke2NvbnRleHRIaW50fWAsCiAgICAgIGBSRVNQT05TRSBbJHtpbnB1dEhhc2guc3Vic3RyaW5nKDAsIDYpfV06IEkgZG9uJ3QgaGF2ZSBzcGVjaWZpYyBkYXRhIG9uICIke2lucHV0fSIgeWV0LiBUcnkgYXNraW5nIGFib3V0IHF1YW50dW0gcGh5c2ljcywgYmxhY2sgaG9sZXMsIHByb2dyYW1taW5nLCBvciBjcnlwdG9ncmFwaHkuIE9yIHRlYWNoIG1lIGRpcmVjdGx5LmAKICAgIF07CgogICAgcmV0dXJuIHJlc3BvbnNlc1tzZWVkICUgcmVzcG9uc2VzLmxlbmd0aF07CiAgfQoKICBfd3JhcEFuZFJlY29yZCh0ZXh0LCBpbnB1dCwgc2Vzc2lvbklkLCBzb3VyY2UpIHsKICAgIGNvbnN0IHJlc3VsdCA9IHsKICAgICAgdGV4dDogdGV4dCwKICAgICAgaW5wdXQ6IGlucHV0LAogICAgICBzZXNzaW9uSWQ6IHNlc3Npb25JZCwKICAgICAgc291cmNlOiBzb3VyY2UsCiAgICAgIGludGVncml0eUhhc2g6IHRoaXMuZGV0ZXJtaW5pc3RpY0hhc2goaW5wdXQgKyB0ZXh0KSwKICAgICAgdGltZXN0YW1wOiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICAgIH07CiAgICAKICAgIHRoaXMuX2FkZFRvU2Vzc2lvbihzZXNzaW9uSWQsICdhaScsIHRleHQpOwogICAgCiAgICBpZiAodGhpcy5sZWFybmluZykgewogICAgICB0aGlzLmxlYXJuaW5nLnJlY29yZChzZXNzaW9uSWQsICdhaScsIHRleHQsIHsgc291cmNlIH0pOwogICAgfQogICAgCiAgICByZXR1cm4gcmVzdWx0OwogIH0KCiAgX2FkZFRvU2Vzc2lvbihzZXNzaW9uSWQsIHJvbGUsIHRleHQpIHsKICAgIGlmICghdGhpcy5zZXNzaW9ucy5oYXMoc2Vzc2lvbklkKSkgewogICAgICB0aGlzLnNlc3Npb25zLnNldChzZXNzaW9uSWQsIFtdKTsKICAgIH0KICAgIGNvbnN0IGhpc3RvcnkgPSB0aGlzLnNlc3Npb25zLmdldChzZXNzaW9uSWQpOwogICAgaGlzdG9yeS5wdXNoKHsgcm9sZSwgdGV4dCwgdGltZXN0YW1wOiBEYXRlLm5vdygpIH0pOwogICAgaWYgKGhpc3RvcnkubGVuZ3RoID4gNTApIGhpc3Rvcnkuc2hpZnQoKTsKICB9CgogIGdldFNlc3Npb25IaXN0b3J5KHNlc3Npb25JZCkgewogICAgcmV0dXJuIHRoaXMuc2Vzc2lvbnMuZ2V0KHNlc3Npb25JZCkgfHwgW107CiAgfQoKICBnZXRBbGxTZXNzaW9ucygpIHsKICAgIGNvbnN0IHJlc3VsdCA9IHt9OwogICAgZm9yIChjb25zdCBbaWQsIGhpc3RvcnldIG9mIHRoaXMuc2Vzc2lvbnMpIHsKICAgICAgcmVzdWx0W2lkXSA9IGhpc3RvcnkubGVuZ3RoOwogICAgfQogICAgcmV0dXJuIHJlc3VsdDsKICB9CgogIGFzeW5jIGNhbGxUb29sKHRvb2xOYW1lLCBwYXJhbXMpIHsKICAgIHJldHVybiB7IHRvb2w6IHRvb2xOYW1lLCBwYXJhbXMsIHN0YXR1czogJ25vdF9pbXBsZW1lbnRlZCcgfTsKICB9Cn0KCm1vZHVsZS5leHBvcnRzID0gQUlFbmdpbmU7Cg==
+const crypto = require('crypto');
+const KnowledgeBase = require('./knowledge');
+const Lexicon = require('./lexicon');
+const WebScraper = require('./web-scraper');
+
+class AIEngine {
+  constructor(config = {}) {
+    this.socId = config.socId || process.env.SOC_ID || 'SOC-UNKNOWN';
+    this.deviceId = config.deviceId || process.env.DEVICE_ID || 'UNKNOWN';
+    this.passphrase = config.passphrase || process.env.APP_PASSPHRASE || 'CHANGE_ME';
+    
+    this.integrityHash = crypto.createHash('sha256')
+      .update(this.socId + this.deviceId + this.passphrase)
+      .digest('hex');
+
+    this.sessions = new Map();
+    this.capabilities = [
+      { name: 'Sovereign Chat', desc: 'Real-time websocket messaging with integrity hashing' },
+      { name: 'Knowledge Base', desc: 'Pre-loaded facts on physics, space, crypto, history, code, math' },
+      { name: 'Adaptive Learning', desc: 'Learns from user corrections and remembered facts' },
+      { name: 'Reasoning Chain', desc: 'Multi-step logic synthesis for complex queries' },
+      { name: 'Secure Ledger', desc: 'Immutable blockchain-style record of all interactions' },
+      { name: 'P2P Mesh Network', desc: 'Gossip protocol for decentralized peer communication' },
+      { name: 'Truth Ossifier', desc: 'Detects and logs text alteration attempts' },
+      { name: 'Wall of Shame', desc: 'Public integrity violation tracker at /shame' },
+      { name: 'Auto-Research', desc: 'Web scraping when local knowledge is insufficient' },
+      { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },
+      { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },
+      { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },
+      { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }
+    ];
+    this.patterns = new Map();
+    this.knowledge = new KnowledgeBase();
+this.lexicon = new Lexicon();
+this.scraper = config.scraper || new WebScraper();
+    this.learning = config.learningEngine || null; // Injected
+    
+    this._registerDefaultPatterns();
+  }
+
+  deterministicHash(input, salt = '') {
+    return crypto.createHash('sha256')
+      .update(this.integrityHash + String(input) + String(salt))
+      .digest('hex');
+  }
+
+  _registerDefaultPatterns() {
+    const self = this;
+    
+    this.registerPattern('greeting', /^(hello|hi|hey|greetings|sup|yo)\b/i, () => {
+      return `Greetings. I am Z-TPK AI operating under sovereign logic on ${self.deviceId}.`;
+    });
+
+    this.registerPattern('farewell', /^(bye|goodbye|see ya|later|exit|quit)\b/i, () => {
+      return 'Session preserved. State maintained. Sovereign link closed.';
+    });
+
+    this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\b/i, () => {
+      const caps = self.capabilities.map(c => c.name).join(' | ');
+      return `I am Z-TPK AI, sovereign node ${self.socId} operating on ${self.deviceId}. I am a deterministic AI core with ${self.capabilities.length} integrated systems.\n\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\n\nActive modules: ${caps}`;
+    });
+
+    this.registerPattern('help', /^(help|commands|what can you do|\?)\b/i, () => {
+      const caps = self.capabilities.map((c, i) => `[${i+1}] ${c.name}: ${c.desc}`).join('\n');
+      return `Z-TPK COMMAND INTERFACE\n======================\n\nDirect commands:\n  hello / hi / greetings\n  status / info / system\n  who are you / identify yourself\n  what do you know / topics\n  my stats / profile\n  clear memory / forget / reset session\n  help / commands / ?\n\nTeaching mode:\n  "remember that [topic] is [fact]"\n  "no, [correction]"\n  "teach me about [topic]"\n\nIntegrated systems (${self.capabilities.length}):\n${caps}`;
+    });
+
+    this.registerPattern('status', /^(status|info|system|state)\b/i, () => {
+      const learnStats = self.learning ? ` | Learned facts: ${self.learning.learnedFacts.length}` : '';
+      return `System: ${self.socId} | Device: ${self.deviceId} | Uptime: ${process.uptime()}s | Sessions: ${self.sessions.size} | Knowledge topics: ${self.knowledge.listTopics().length}${learnStats}`;
+    });
+
+    this.registerPattern('clear', /^(clear memory|forget|reset session)\b/i, (input, ctx) => {
+      if (ctx.sessionId) self.sessions.delete(ctx.sessionId);
+      return 'Session memory cleared. Fresh state established.';
+    });
+
+    this.registerPattern('math', /^([0-9+\-*/().\s]+)$/, (input) => {
+      try {
+        const sanitized = input.replace(/[^0-9+\-*/().\s]/g, '');
+        const result = Function('"use strict"; return (' + sanitized + ')')();
+        return `CALCULATION: ${sanitized} = ${result}`;
+      } catch {
+        return null;
+      }
+    });
+
+    this.registerPattern('topics', /^(what do you know|topics|knowledge)\b/i, () => {
+      const base = self.knowledge.listTopics();
+      const learned = self.learning ? [...new Set(self.learning.learnedFacts.map(f => f.topic))] : [];
+      const all = [...new Set([...base, ...learned])];
+      return `I have knowledge on: ${all.join(', ')}. Ask me anything or teach me new facts.`;
+    });
+
+    this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\b/i, () => {
+      const caps = self.capabilities.map((c, i) => `\n  ${i+1}. ${c.name}\n     -> ${c.desc}`).join('');
+      return `SOVEREIGN NODE CAPABILITIES\n============================\nNode: ${self.socId}\nDevice: ${self.deviceId}\nTotal systems: ${self.capabilities.length}\n\nRegistered modules:${caps}`;
+    });
+
+    this.registerPattern('stats', /^(my stats|profile|who am i)\b/i, (input, ctx) => {
+      if (!self.learning) return 'Learning module not active.';
+      const s = self.learning.getStats(ctx.sessionId);
+      return `Your profile: ${s.messages} messages | Avg length: ${s.avgLength} | Tech depth: ${s.technicalDepth}/10 | Formality: ${s.formality}/10 | Facts learned together: ${s.learnedFacts}`;
+    });
+  }
+
+  registerPattern(name, regex, handler) {
+    this.patterns.set(name, { regex, handler, priority: this.patterns.size });
+  }
+
+  async generateResponse(input, context = {}) {
+    const sessionId = context.sessionId || 'global';
+    const normalized = input.trim();
+
+    this._addToSession(sessionId, 'user', normalized);
+
+    // 1. Check if user is teaching us
+    if (this.learning) {
+      const teaching = this.learning.detectTeaching(normalized);
+      if (teaching) {
+        const response = this._handleTeaching(teaching, normalized, sessionId);
+        if (response) return this._wrapAndRecord(response, normalized, sessionId, 'learning');
+      }
+    }
+
+    // 2. Try pattern matching
+    for (const [name, pattern] of this.patterns) {
+      if (pattern.regex.test(normalized)) {
+        const response = pattern.handler(normalized, context);
+        if (response) {
+          let text = response;
+          if (this.learning) text = this.learning.adaptStyle(sessionId, text);
+          return this._wrapAndRecord(text, normalized, sessionId, 'pattern');
+        }
+      }
+    }
+
+    // 3. Internal reasoning remains available for diagnostics, but raw
+    // learned facts and chain formatting must never be emitted as normal chat.
+    const diagnosticReasoning = context.diagnosticReasoning === true && this.learning
+      ? this.learning.reason(normalized, this.knowledge)
+      : null;
+    if (diagnosticReasoning) {
+      return this._wrapAndRecord(
+        diagnosticReasoning.reasoning,
+        normalized,
+        sessionId,
+        'diagnostic-reasoning'
+      );
+    }
+
+       // 4. Try lexicon
+    for (const term of this.lexicon.terms(normalized)) {
+      const entry = this.lexicon.lookup(term);
+      if (entry) {
+        let text = `[LEXICON: ${entry.term.toUpperCase()}] ${entry.definition}`;
+        if (this.learning) text = this.learning.adaptStyle(sessionId, text);
+        return this._wrapAndRecord(text, normalized, sessionId, 'lexicon');
+      }
+    }
+
+    // 4. Try knowledge base
+    const knowledge = this.knowledge.getAnswer(normalized);
+    if (knowledge) {
+      let text = `[${knowledge.topic.toUpperCase()}] ${knowledge.answer}`;
+      if (this.learning) text = this.learning.adaptStyle(sessionId, text);
+      return this._wrapAndRecord(text, normalized, sessionId, 'knowledge');
+    }
+
+    // 5. Try learned facts
+    if (this.learning) {
+      const learned = this.learning.searchLearned(normalized);
+      if (learned) {
+        learned.recallCount = (learned.recallCount || 0) + 1;
+        const text = `[LEARNED: ${learned.topic.toUpperCase()}] ${learned.fact}`;
+        return this._wrapAndRecord(text, normalized, sessionId, 'learned');
+      }
+    }
+
+    // 6. Research public sources after local knowledge misses.
+    try {
+      const researchQuery = normalized
+        .replace(/^(what is|who is|what are|who are|tell me about|define|explain)\s+/i, '')
+        .replace(/[?!.]+$/g, '')
+        .trim();
+
+      const research = await this.scraper.research(researchQuery || normalized);
+      if (research.confidence === 'high' && research.answer) {
+        if (this.learning && typeof this.learning.learnFact === 'function') {
+          this.learning.learnFact(
+            research.topic,
+            research.answer,
+            research.url || research.source || 'research'
+          );
+        }
+        const sourceUrl = research.url ? `Source: ${research.url}` : '';
+        const text = `[RESEARCH: ${research.topic.toUpperCase()}] ${research.answer}${sourceUrl}`;
+        return this._wrapAndRecord(text, normalized, sessionId, 'research');
+      }
+    } catch (err) {
+      console.error('[AI RESEARCH] Failed:', err.message);
+    }
+
+    // 7. Context-aware fallback only when local and public research miss.
+    const fallback = this._contextualFallback(normalized, sessionId);
+    return this._wrapAndRecord(fallback, normalized, sessionId, 'adaptive');
+  }
+
+  _handleTeaching(teaching, input, sessionId) {
+    const { type, match } = teaching;
+    
+    if (type === 'fact') {
+      const topic = match[2].trim();
+      const fact = match[3].trim();
+      this.learning.learnFact(topic, fact, 'user');
+      return `LEARNED: "${topic}" → "${fact}". Stored in sovereign memory. I will recall this in future sessions.`;
+    }
+    
+    if (type === 'raw') {
+      const raw = match[2].trim();
+      this.learning.learnFact('general', raw, 'user');
+      return `LEARNED: "${raw}". Stored in general knowledge.`;
+    }
+    
+    if (type === 'correction') {
+      const correction = match[1].trim();
+      this.learning.recordCorrection('last_response', correction, sessionId);
+      return `CORRECTION LOGGED: "${correction}". I will prioritize this in future reasoning.`;
+    }
+    
+    if (type === 'correction_trigger') {
+      return 'Acknowledged. Please provide the correct information and I will log it.';
+    }
+    
+    if (type === 'teach_request') {
+      const topic = match[1].trim();
+      const kb = this.knowledge.findRelevant(topic);
+      if (kb) {
+        return `TEACHING: ${topic}\n${kb.facts[0]}\n\nAsk follow-up questions to deepen your understanding.`;
+      }
+      return `I don't have data on "${topic}" yet. Teach me: "remember that ${topic} is [fact]"`;
+    }
+    
+    return null;
+  }
+
+  _contextualFallback(input) {
+    const inputHash = this.deterministicHash(input);
+    const seed = parseInt(inputHash.substring(0, 8), 16);
+    
+    // Check if we've seen similar queries before
+    let contextHint = '';
+    if (this.learning && this.learning.conversations.length > 10) {
+      contextHint = ' I am building a model of your interests from our conversation history.';
+    }
+
+    const responses = [
+      `ANALYSIS [${inputHash.substring(0, 6)}]: Novel input detected. I'm expanding my knowledge graph to accommodate this.${contextHint}`,
+      `QUERY: "${input}" — No direct match in my current knowledge base. You can teach me: "remember that [topic] is [fact]"`,
+      `THINKING: ${input} — This falls outside my current training set. My learning engine is recording this gap.${contextHint}`,
+      `RESPONSE [${inputHash.substring(0, 6)}]: I don't have specific data on "${input}" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.`
+    ];
+
+    return responses[seed % responses.length];
+  }
+
+  _wrapAndRecord(text, input, sessionId, source) {
+    const result = {
+      text: text,
+      input: input,
+      sessionId: sessionId,
+      source: source,
+      integrityHash: this.deterministicHash(input + text),
+      timestamp: new Date().toISOString()
+    };
+    
+    this._addToSession(sessionId, 'ai', text);
+    
+    if (this.learning) {
+      this.learning.record(sessionId, 'ai', text, { source });
+    }
+    
+    return result;
+  }
+
+  _addToSession(sessionId, role, text) {
+    if (!this.sessions.has(sessionId)) {
+      this.sessions.set(sessionId, []);
+    }
+    const history = this.sessions.get(sessionId);
+    history.push({ role, text, timestamp: Date.now() });
+    if (history.length > 50) history.shift();
+  }
+
+  getSessionHistory(sessionId) {
+    return this.sessions.get(sessionId) || [];
+  }
+
+  getAllSessions() {
+    const result = {};
+    for (const [id, history] of this.sessions) {
+      result[id] = history.length;
+    }
+    return result;
+  }
+
+  async callTool(toolName, params) {
+    return { tool: toolName, params, status: 'not_implemented' };
+  }
+}
+
+module.exports = AIEngine;
