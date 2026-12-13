@@ -21,3 +21,18 @@ checksummed archive. Do not port it to the desk without explicit owner order.
   mirror runs; pristine evidence stays in the archive tarballs.
 - SSH: `~/.ssh/github_ed25519` (deploy key) for github, `fortress_ed25519`
   for the fortress link (outbound-only; fortress accepts nothing inbound).
+
+## Brain bridge (captured state)
+
+`brain-bridge.js` wires the captured agent state (`ztpk-brain.vibe.json` —
+owner-calibrated voice, distilled from live sessions 2026-12-12) into the
+AIEngine:
+
+- wraps `_wrapAndRecord`: every emitted response passes the captured voice
+  scrubber (assistant-theater stripped, substance kept) BEFORE hashing and
+  recording — the ledger records what was actually said
+- registers a captured-data identity pattern (`brain status`, `your state`)
+
+Wire-in is exactly one line in `src/server.js`, marked `[ubuntu-desk]`.
+Canonical engine files stay unmodified; the fortress carries no bridge.
+Smoke test: `node ubuntu/brain-bridge.js`.

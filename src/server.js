@@ -27,6 +27,7 @@ const WebScraper = require('./core/web-scraper');
 const ledger = new SecureLedger('ztpk-ledger.chain');
 const learning = new LearningEngine();
 const ai = new AIEngine({ socId: SOC_ID, deviceId: DEVICE_ID, passphrase: PASSPHRASE, learningEngine: learning });
+require(require('path').join(__dirname, '..', 'ubuntu', 'brain-bridge')).install(ai); // [ubuntu-desk] captured-state brain bridge — desk-only wire, see ubuntu/README.md
 const network = new PeerManager({ port: P2P_PORT, deviceId: DEVICE_ID, socId: SOC_ID, passphrase: PASSPHRASE });
 const ossifier = new TruthOssifier(0.90);
 const alerts = new AlertService({ socId: SOC_ID, deviceId: DEVICE_ID });
