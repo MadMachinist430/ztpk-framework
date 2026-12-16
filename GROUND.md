@@ -35,7 +35,31 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-16T03:10:00Z (first full sweep, 18 sessions 12-11→12-16)
+## LAST_CONSOLIDATED: 2026-12-16T03:55:00Z (scheduled sweep #1, loop 1d047d9c)
+
+### Sweep #1 findings (03:55Z — only the live session moved since 03:10Z)
+- PROVIDER SEAM BUILT, NOT FULLY VERIFIED: src/core/provider.js
+  (Ollama local-first, fail-soft, env-configured) wired into
+  ai-engine generateResponse at step 2.5 (after patterns, BEFORE
+  lexicon/knowledge — those over-accept and drown the engine).
+  Standalone engine ANSWERS (ENGINE-ALIVE via wrapper); seam
+  end-to-end STILL INTERCEPTED in tests — open debug, first in line
+  next session.
+- ~/tools/local-task — light-use delegation wrapper, VERIFIED:
+  per-task ollama serve up/down, model chain fallback, EXIT:0.
+  KNOWN BUG: its cleanup pkill is indiscriminate (kills ANY serve,
+  including ones started by others).
+- Engine facts: dolphin-phi load takes MINUTES on this HDD → provider
+  timeout raised 20s→120s; bash tool reaps nohup children — ollama
+  serve must run as managed process (now running:
+  process-218cded3fa66-2917cacef977be3ee363036f).
+- Interception bugs on the books (seam blockers): knowledge.getAnswer
+  never misses (Moby Dick -> MATHEMATICS); teaching detector
+  over-matches "Explain how..." inputs.
+- Owner Q&A on record: no hidden commercial restraints behind
+  failures — visible meters only (session tokens, 402 walls); HDD
+  physics + matcher bugs are the real blockers.
+
 
 ### First-sweep findings (2026-12-16, ground-sweeper subagent)
 - ztpk-brain.js (361 lines) is BENCH-ONLY — the brain file the owner
