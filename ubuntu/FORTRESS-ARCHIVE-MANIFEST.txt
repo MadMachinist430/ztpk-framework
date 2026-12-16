@@ -1,0 +1,13 @@
+Fortress archive 2026-12-12 — READ/COPY/BACKUP ONLY per owner order
+Source: fox@FORTRESS-LAN (Termux, u0_a400) via ssh -p 8022
+Excluded (rebuildable or personal, flagged not judged):
+  ghidra-unpacked (1.1G, rebuilds from ghidra zip)
+  downloads (1.8G, personal)
+  ztpk-framework/node_modules (rebuilds from package-lock.json)
+Not yet pulled: none — ghidra-ztpk-known-good snapshots INCLUDED, hermes pull in flight
+
+tier3: ghidra RE project (reveng1project1.rep/.gpr, ghidra-lab, mapping) pulled 2026-12-12
+
+FANCY-BOOT-PRESERVED:
+  golden dragon boot (ztpk-ghidra -> dt4 -> dragon-boot.sh) lives in tier1 known-good snapshots, untouched, fortress-owned.
+  desk mirror runs normal orchestration only (mirror.sh start|stop|status).
