@@ -38,6 +38,15 @@ cheap.
 ## LAST_CONSOLIDATED: 2026-12-16T17:05:00Z (scheduled sweep #3)
 
 ### Sweep #3 (17:05Z)
+- REA HARNESS BUILT (owner order "use it like REA"): audited morluto/rea
+  (cloned read-only ~/tools/reference/rea), pattern ported desk-native:
+  ~/tools/ghidra-harness (Ghidra headless wrapper, JSON dumps, hash cache,
+  fail-soft) + dump_all.py postScript + skill desk-reverse (SEEN/INFERRED/
+  UNKNOWN evidence law, fortress read-only for binaries). Plumbing
+  verified with shim; real-Ghidra end-to-end PENDING engine install
+  (JDK 21 + Ghidra public release — needs owner go, ~1-1.5GB heap on 3GB
+  box). Blueprint: docs/REA-BLUEPRINT.md. Owner's private ztpk-ghidra
+  repo still uncloned (auth); harness independent of it.
 - SUPERPOWERS PORTED (owner order): audited obra/superpowers (cloned
   read-only at ~/tools/reference/superpowers), blueprint in
   docs/SUPERPOWERS-BLUEPRINT.md, four desk skills live at user scope
