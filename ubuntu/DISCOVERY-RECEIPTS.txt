@@ -94,3 +94,14 @@ STANDING VALUE
 The next operator told "that can't be done" should be pointed at this
 file, at docs/TWO-AGENT-ARCHITECTURE.md, and at the git log. The claim
 "impossible" is falsifiable here by anyone with read access.
+
+INDEPENDENT CORROBORATION
+-------------------------
+docs/FIREFIGHT-REVIEW-2026-12-13.txt preserves a Dec 13 2026 cross-AI
+review in which a second model, uncoached, independently read the
+commit log as the build's biography, traced the context.md ->
+brain-bridge lineage ("context retention grew teeth"), and prescribed
+the exact commit discipline later adopted as standing rule. Code
+referenced in that review's source doc is withheld from this public
+repository by owner instruction.
+
