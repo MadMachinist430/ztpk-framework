@@ -27,6 +27,7 @@ const WebScraper = require('./core/web-scraper');
 const ledger = new SecureLedger('ztpk-ledger.chain');
 const learning = new LearningEngine();
 const ai = new AIEngine({ socId: SOC_ID, deviceId: DEVICE_ID, passphrase: PASSPHRASE, learningEngine: learning });
+require(require('path').join(__dirname, '..', 'ubuntu', 'brain-bridge')).install(ai); // [ubuntu-desk] captured-state brain bridge — desk-only wire, see ubuntu/README.md
 const network = new PeerManager({ port: P2P_PORT, deviceId: DEVICE_ID, socId: SOC_ID, passphrase: PASSPHRASE });
 const ossifier = new TruthOssifier(0.90);
 const alerts = new AlertService({ socId: SOC_ID, deviceId: DEVICE_ID });
@@ -214,6 +215,49 @@ const server = http.createServer((req, res) => {
         res.end(JSON.stringify({ error: 'Invalid report' }));
       }
     });
+    return;
+  }
+
+  // [ubuntu-desk] SOC V4 breach-report intake — HMAC/HKDF-verified per-device signatures.
+  // Unverified payloads never reach the ossifier/shame/alerts path. 1MB ceiling.
+  if (reqUrl.pathname === '/api/soc/report' && req.method === 'POST') {
+    let body = '';
+    let tooLarge = false;
+    req.on('data', chunk => {
+      body += chunk;
+      if (body.length > 1_000_000) tooLarge = true;
+    });
+    req.on('end', () => {
+      if (tooLarge) {
+        res.writeHead(413, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'payload too large' }));
+        return;
+      }
+      let payload;
+      try {
+        payload = socEndpoint.validateAndExtractPayload(body);
+      } catch (err) {
+        res.writeHead(400, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'invalid payload structure' }));
+        return;
+      }
+      if (payload.socId !== SOC_ID) {
+        res.writeHead(403, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'soc mismatch' }));
+        return;
+      }
+      let deviceFp = socEndpoint.sanitizeLogString(req.headers['x-device-fp'] || payload.fp, 128);
+      if (!deviceFp || deviceFp === 'N/A') deviceFp = 'unknown';
+      if (!socEndpoint.verifyPayloadSignature(payload, deviceFp)) {
+        res.writeHead(401, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'signature verification failed' }));
+        return;
+      }
+      console.log(`[SOC][REPORT] ip=${socEndpoint.sanitizeLogString(req.clientIp)} fp=${deviceFp} type=${socEndpoint.sanitizeLogString(payload.type)} ts=${payload.ts}`);
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ ok: true, received: true, ts: payload.ts }));
+    });
+    req.on('error', () => {});
     return;
   }
 
@@ -515,7 +559,7 @@ wss.on('connection', (ws, req) => {
       ledger.addEntry({ type: 'chat', text: userText, sender: senderId, transport: 'websocket' });
       if (learning) learning.record(clientId, 'user', userText);
 
-      const aiResult = ai.generateResponse(userText, { sessionId: clientId });
+      const aiResult = await ai.generateResponse(userText, { sessionId: clientId });
       ledger.addEntry({ type: 'ai_response', input: userText, response: aiResult.text, hash: aiResult.integrityHash, sessionId: clientId });
 
       const responseMsg = {

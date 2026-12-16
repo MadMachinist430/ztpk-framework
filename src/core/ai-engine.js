@@ -1,5 +1,6 @@
 const crypto = require('crypto');
 const KnowledgeBase = require('./knowledge');
+const Lexicon = require('./lexicon');
 const WebScraper = require('./web-scraper');
 
 class AIEngine {
@@ -30,6 +31,7 @@ class AIEngine {
     ];
     this.patterns = new Map();
     this.knowledge = new KnowledgeBase();
+this.lexicon = new Lexicon();
 this.scraper = config.scraper || new WebScraper();
     this.learning = config.learningEngine || null; // Injected
     
@@ -106,6 +108,18 @@ this.scraper = config.scraper || new WebScraper();
     this.patterns.set(name, { regex, handler, priority: this.patterns.size });
   }
 
+  // [desk fix 2026-12-13] Merge-don't-exit: whatever path answers, the operator's
+  // own learned facts ride along instead of being skipped by early returns.
+  _withMemory(normalized, text, sourceTag, sessionId) {
+    if (this.learning) {
+      const extra = this.learning.relatedFacts(normalized, text, 2);
+      if (extra.length) {
+        text += '\n\nFrom sovereign memory:\n' + extra.map(f => `- ${f.fact.replace(/^:\s*/, '')}`).join('\n');
+      }
+    }
+    return this._wrapAndRecord(text, normalized, sessionId, sourceTag);
+  }
+
   async generateResponse(input, context = {}) {
     const sessionId = context.sessionId || 'global';
     const normalized = input.trim();
@@ -147,25 +161,59 @@ this.scraper = config.scraper || new WebScraper();
       );
     }
 
+    // 4. Try lexicon
+    for (const term of this.lexicon.terms(normalized)) {
+      const entry = this.lexicon.lookup(term);
+      if (entry) {
+        let text = `[LEXICON: ${entry.term.toUpperCase()}] ${entry.definition}`;
+        if (this.learning) text = this.learning.adaptStyle(sessionId, text);
+        return this._withMemory(normalized, text, 'lexicon', sessionId);
+      }
+    }
+
     // 4. Try knowledge base
     const knowledge = this.knowledge.getAnswer(normalized);
     if (knowledge) {
       let text = `[${knowledge.topic.toUpperCase()}] ${knowledge.answer}`;
       if (this.learning) text = this.learning.adaptStyle(sessionId, text);
-      return this._wrapAndRecord(text, normalized, sessionId, 'knowledge');
+      return this._withMemory(normalized, text, 'knowledge', sessionId);
     }
 
     // 5. Try learned facts
     if (this.learning) {
       const learned = this.learning.searchLearned(normalized);
       if (learned) {
-        learned.recallCount = (learned.recallCount || 0) + 1;
-        const text = `[LEARNED: ${learned.topic.toUpperCase()}] ${learned.fact}`;
+        this.learning.markRecalled(learned);
+        const text = `From sovereign memory: ${learned.fact.replace(/^:\s*/, '')}`;
         return this._wrapAndRecord(text, normalized, sessionId, 'learned');
       }
     }
 
-    // 6. Context-aware fallback
+    // 6. Research public sources after local knowledge misses.
+    try {
+      const researchQuery = normalized
+        .replace(/^(what is|who is|what are|who are|tell me about|define|explain)\s+/i, '')
+        .replace(/[?!.]+$/g, '')
+        .trim();
+
+      const research = await this.scraper.research(researchQuery || normalized);
+      if (research.confidence === 'high' && research.answer) {
+        if (this.learning && typeof this.learning.learnFact === 'function') {
+          this.learning.learnFact(
+            research.topic,
+            research.answer,
+            research.url || research.source || 'research'
+          );
+        }
+        const sourceUrl = research.url ? `Source: ${research.url}` : '';
+        const text = `[RESEARCH: ${research.topic.toUpperCase()}] ${research.answer}${sourceUrl}`;
+        return this._wrapAndRecord(text, normalized, sessionId, 'research');
+      }
+    } catch (err) {
+      console.error('[AI RESEARCH] Failed:', err.message);
+    }
+
+    // 7. Context-aware fallback only when local and public research miss.
     const fallback = this._contextualFallback(normalized, sessionId);
     return this._wrapAndRecord(fallback, normalized, sessionId, 'adaptive');
   }

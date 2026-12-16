@@ -1,1304 +1,1304 @@
 {
   "conversations": [
     {
-      "sessionId": "WS-FE74CC",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "you're learning",
-      "timestamp": 1789461255737
+      "text": "i know more than you",
+      "timestamp": 1797150859934
     },
     {
-      "sessionId": "WS-FE74CC",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "[ARTIFICIAL INTELLIGENCE] Neural networks are computing systems inspired by biological brains, composed of interconnected nodes.",
-      "timestamp": 1789461255749,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-FE74CC",
-      "role": "user",
-      "text": "I know",
-      "timestamp": 1789461263232
-    },
-    {
-      "sessionId": "WS-FE74CC",
-      "role": "ai",
-      "text": "[LEARNED: CAT << 'EOF' > ~/FIX-CAPABILITIES.JS CONST FS = REQUIRE('FS'); CONST PATH = REQUIRE('PATH'); CONST FILEPATH = PATH.JOIN(PROCESS.ENV.HOME, 'ZTPK-FRAMEWORK', 'SRC', 'CORE', 'AI-ENGINE.JS'); LET CODE = FS.READFILESYNC(FILEPATH, 'UTF8');  // 1. ADD CAPABILITY REGISTRY AFTER SESSIONS INIT CONST BEFORE1 = CODE; CODE = CODE.REPLACE(   'THIS.SESSIONS = NEW MAP();',   `THIS.SESSIONS = NEW MAP();     THIS.CAPABILITIES = [       { NAME: 'SOVEREIGN CHAT', DESC: 'REAL-TIME WEBSOCKET MESSAGING WITH INTEGRITY HASHING' },       { NAME: 'KNOWLEDGE BASE', DESC: 'PRE-LOADED FACTS ON PHYSICS, SPACE, CRYPTO, HISTORY, CODE, MATH' },       { NAME: 'ADAPTIVE LEARNING', DESC: 'LEARNS FROM USER CORRECTIONS AND REMEMBERED FACTS' },       { NAME: 'REASONING CHAIN', DESC: 'MULTI-STEP LOGIC SYNTHESIS FOR COMPLEX QUERIES' },       { NAME: 'SECURE LEDGER', DESC: 'IMMUTABLE BLOCKCHAIN-STYLE RECORD OF ALL INTERACTIONS' },       { NAME: 'P2P MESH NETWORK', DESC: 'GOSSIP PROTOCOL FOR DECENTRALIZED PEER COMMUNICATION' },       { NAME: 'TRUTH OSSIFIER', DESC: 'DETECTS AND LOGS TEXT ALTERATION ATTEMPTS' },       { NAME: 'WALL OF SHAME', DESC: 'PUBLIC INTEGRITY VIOLATION TRACKER AT /SHAME' },       { NAME: 'AUTO-RESEARCH', DESC: 'WEB SCRAPING WHEN LOCAL KNOWLEDGE] insufficient' },       { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },       { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },       { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },       { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }     ];` ); if (code !== before1) console.log('[+] Capability registry added');  // 2. Enhance identity pattern const before2 = code; code = code.replace(   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       return \\`I am \\${self.socId} on \\${self.deviceId}. Deterministic AI core. Integrity hash: \\${self.integrityHash.substring(0, 16)}...\\`;     });`,   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       const caps = self.capabilities.map(c => c.name).join(' | ');       return \\`I am Z-TPK AI, sovereign node \\${self.socId} operating on \\${self.deviceId}. I am a deterministic AI core with \\${self.capabilities.length} integrated systems.\\\\n\\\\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\\\\n\\\\nActive modules: \\${caps}\\`;     });` ); if (code !== before2) console.log('[+] Identity pattern enhanced');  // 3. Enhance help pattern const before3 = code; code = code.replace(   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       return 'Available: hello, status, info, help, clear memory, who are you, or ask me anything. I know about science, space, crypto, history, code, and math. You can also teach me: say \"remember that [topic] is [fact]\".';     });`,   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`[\\${i+1}] \\${c.name}: \\${c.desc}\\`).join('\\\\n');       return \\`Z-TPK COMMAND INTERFACE\\\\n======================\\\\n\\\\nDirect commands:\\\\n  hello / hi / greetings\\\\n  status / info / system\\\\n  who are you / identify yourself\\\\n  what do you know / topics\\\\n  my stats / profile\\\\n  clear memory / forget / reset session\\\\n  help / commands / ?\\\\n\\\\nTeaching mode:\\\\n  \"remember that [topic] is [fact]\"\\\\n  \"no, [correction]\"\\\\n  \"teach me about [topic]\"\\\\n\\\\nIntegrated systems (\\\\${self.capabilities.length}):\\\\n\\${caps}\\`;     });` ); if (code !== before3) console.log('[+] Help pattern enhanced');  // 4. Add dedicated capabilities pattern const before4 = code; code = code.replace(   `this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {`,   `this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`\\\\n  \\${i+1}. \\${c.name}\\\\n     → \\${c.desc}\\`).join('');       return \\`SOVEREIGN NODE CAPABILITIES\\\\n============================\\\\nNode: \\${self.socId}\\\\nDevice: \\${self.deviceId}\\\\nTotal systems: \\${self.capabilities.length}\\\\n\\\\nRegistered modules:\\${caps}\\`;     });      this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {` ); if (code !== before4) console.log('[+] Capabilities pattern added');  fs.writeFileSync(filePath, code); console.log('[DONE] AI engine enhanced with capability registry. Restart server to load.'); EOF node ~/fix-capabilities.js",
-      "timestamp": 1789461263242,
+      "text": "From sovereign memory: very intelligent to begin with but you need to learn more everyday every minute remember that",
+      "timestamp": 1797150859944,
       "source": "learned"
     },
     {
-      "sessionId": "WS-FE74CC",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "impressive",
-      "timestamp": 1789461321639
+      "text": "yes you do",
+      "timestamp": 1797150877543
     },
     {
-      "sessionId": "WS-FE74CC",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "QUERY: \"impressive\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1789461321660,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "who am I?",
-      "timestamp": 1789461360977
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "Your profile: 1 messages | Avg length: 9 | Tech depth: 0/10 | Formality: 5/10 | Facts learned together: 78",
-      "timestamp": 1789461360987,
-      "source": "pattern"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "🖕",
-      "timestamp": 1789461375688
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "[LEARNED: \"🖕\"] \"fuck you Z-TPK \" ffs [fact]",
-      "timestamp": 1789461375704,
+      "text": "From sovereign memory: correct dumbass",
+      "timestamp": 1797150877550,
       "source": "learned"
     },
     {
-      "sessionId": "WS-88F43A",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "funny",
-      "timestamp": 1789461397060
+      "text": "dont be rude dumbass",
+      "timestamp": 1797150909150
     },
     {
-      "sessionId": "WS-88F43A",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "RESPONSE [dc86de]: I don't have specific data on \"funny\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
-      "timestamp": 1789461397087,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "teach me programing",
-      "timestamp": 1789461432637
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "I don't have data on \"programing\" yet. Teach me: \"remember that programing is [fact]\"",
-      "timestamp": 1789461432645,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "teach me pprogramming",
-      "timestamp": 1789461472291
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "TEACHING: pprogramming\nProgramming is the process of creating instructions for computers to execute.\n\nAsk follow-up questions to deepen your understanding.",
-      "timestamp": 1789461472299,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "teach me how to program",
-      "timestamp": 1789461506870
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "TEACHING: how to program\nProgramming is the process of creating instructions for computers to execute.\n\nAsk follow-up questions to deepen your understanding.",
-      "timestamp": 1789461506877,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "javascript?",
-      "timestamp": 1789461519400
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "[PROGRAMMING] JavaScript is a high-level, interpreted language primarily used for web development, now also powering servers via Node.js.",
-      "timestamp": 1789461519408,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "teach me Node.js",
-      "timestamp": 1789461548375
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "I don't have data on \"Node.js\" yet. Teach me: \"remember that Node.js is [fact]\"",
-      "timestamp": 1789461548382,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "user",
-      "text": "what is Node.js?",
-      "timestamp": 1789461564788
-    },
-    {
-      "sessionId": "WS-88F43A",
-      "role": "ai",
-      "text": "ANALYSIS [bb1085]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789461564808,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "hello again",
-      "timestamp": 1789537725063
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "Greetings. I am Z-TPK AI operating under sovereign logic on DEV-1786CB0D.",
-      "timestamp": 1789537725083,
-      "source": "pattern"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "interesting",
-      "timestamp": 1789537739584
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[RESEARCH: INTEREST (EMOTION)] Interest is a feeling or emotion that causes attention to focus on an object, event, or process. In contemporary psychology of interest, the term is used as a general concept that may encompass other more specific psychological terms, such as curiosity and to a much lesser degree surprise.Source: https://en.wikipedia.org/wiki/Interest_(emotion)",
-      "timestamp": 1789537742959,
-      "source": "research"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "interesting",
-      "timestamp": 1789537757496
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[RESEARCH: INTEREST (EMOTION)] Interest is a feeling or emotion that causes attention to focus on an object, event, or process. In contemporary psychology of interest, the term is used as a general concept that may encompass other more specific psychological terms, such as curiosity and to a much lesser degree surprise.Source: https://en.wikipedia.org/wiki/Interest_(emotion)",
-      "timestamp": 1789537757514,
-      "source": "research"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "explain network",
-      "timestamp": 1789537776014
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "TEACHING: network\nArtificial Intelligence is the simulation of human intelligence by machines, especially computer systems.\n\nAsk follow-up questions to deepen your understanding.",
-      "timestamp": 1789537776024,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "are you evolving?",
-      "timestamp": 1789537798031
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] Python emphasizes readability and is widely used in AI, data science, and automation.",
-      "timestamp": 1789537798040,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "are you?",
-      "timestamp": 1789537812244
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] Programming is the process of creating instructions for computers to execute.",
-      "timestamp": 1789537812252,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what about it ?",
-      "timestamp": 1789537823676
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [974a81]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789537825138,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "ok hurry up",
-      "timestamp": 1789537844540
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "THINKING: ok hurry up — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789537845804,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "why?",
-      "timestamp": 1789537856264
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[LEARNED: GENERAL] \"why?\" =< explain or elaborate on your previous response <<learn",
-      "timestamp": 1789537856271,
+      "text": "From sovereign memory: an encouraging insult [fact]",
+      "timestamp": 1797150909157,
       "source": "learned"
     },
     {
-      "sessionId": "WS-2351DA",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "and",
-      "timestamp": 1789537865977
+      "text": "is it?",
+      "timestamp": 1797150920043
     },
     {
-      "sessionId": "WS-2351DA",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "[LEARNED: // SERVER.JS - SOC BREACH ENDPOINT - PRODUCTION HARDENED FINAL CUT (V4-ULTIMATE) IMPORT { CREATESERVER } FROM 'NODE:HTTP'; IMPORT { CREATEHASH, RANDOMUUID } FROM 'NODE:CRYPTO';  CONST WEBCRYPTO = GLOBALTHIS.CRYPTO.SUBTLE; CONST ENCODER = NEW TEXTENCODER();  // CONFIG: ENFORCE STRICT PRODUCTION ENVIRONMENT VARIABLES CONST PORT = PROCESS.ENV.PORT || 3000; CONST PASSPHRASE = PROCESS.ENV.APP_PASSPHRASE; CONST SOC_ID = PROCESS.ENV.SOC_ID || 'SOC-AUSTIN-TX-01'; CONST MAX_BODY_BYTES = 1_000_000; // 1MB PAYLOAD CEILING CONST REPLAY_WINDOW_MS = 60_000;  // 60S MAXIMUM ALLOWABLE DRIFT  // TRUSTED PROXIES CONFIGURATION (CIDR SUBNETS OR EXPLICIT IPS) // BY DEFAULT, COMMON PRIVATE/LOOPBACK RANGES] trusted to prevent header spoofing (CWE-344) const TRUSTED_PROXIES = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);  if (!PASSPHRASE || PASSPHRASE === 'user-passphrase' || !PASSPHRASE.trim()) {   console.error('[SOC-BACKEND][CRITICAL] Weak or missing APP_PASSPHRASE. Exiting.');   process.exit(1); }  // Memory cache to block rapid replay race conditions within the time-drift window const SIGNATURE_REPLAY_CACHE = new Map();  // Periodic cleanup loop to prevent memory leaks from the replay cache setInterval(() => {   const now = Date.now();   for (const [sig, expiry] of SIGNATURE_REPLAY_CACHE.entries()) {     if (now > expiry) SIGNATURE_REPLAY_CACHE.delete(sig);   } }, REPLAY_WINDOW_MS);  /**  * Extracts the authentic Client IP address while preventing IP Spoofing.  * Evaluates the X-Forwarded-For chain from right-to-left based on trusted upstream balancers.  */ function getClientIp(req) {   const remoteAddr = req.socket.remoteAddress ? req.socket.remoteAddress.trim() : '';   const xForwardedFor = req.headers['x-forwarded-for'];    if (!xForwardedFor || typeof xForwardedFor !== 'string') {     return remoteAddr;   }    // If the immediate upstream connector isn't trusted, disregard the header chain entirely to stop spoofing   if (!TRUSTED_PROXIES.has(remoteAddr) && !process.env.TRUST_ALL_PROXIES) {     return remoteAddr;   }    // Parse the hop chain: \"client, proxy1, proxy2\"   const parts = xForwardedFor.split(',').map(p => p.trim()).filter(Boolean);      // Right-to-left traversal to find the first untrusted IP upstream   for (let i = parts.length - 1; i >= 0; i--) {     if (!TRUSTED_PROXIES.has(parts[i])) {       return parts[i];     }   }    return parts[0] || remoteAddr; }  /**  * Derives a unique HMAC key per machine fingerprint using HKDF (RFC 5869).  * Eliminates static shared global key vulnerabilities on the client side.  */ async function getDeviceHmacKey(deviceFp) {   const baseKey = await webcrypto.importKey(     'raw',      encoder.encode(PASSPHRASE),     { name: 'HKDF' },      false,      ['deriveKey']   );    // Bind the key cryptographically to BOTH the destination SOC and the specific client device   return await webcrypto.deriveKey(     {       name: 'HKDF',       info: encoder.encode(`SOC Breach Report HMAC Key v2:${deviceFp}`),       salt: encoder.encode(SOC_ID),       hash: 'SHA-256'     },     baseKey,     { name: 'HMAC', hash: 'SHA-256', length: 256 },     false,     ['verify']   ); }  /**  * Safely normalizes structural strings to prevent Log Injection (CRLF).  */ function sanitizeLogString(str, maxLength = 200) {   if (typeof str !== 'string') return 'N/A';   return str     .replace(/[\\r\\n]/g, ' ')      .replace(/[^\\x20-\\x7E]/g, '')      .slice(0, maxLength); }  /**  * Strict structural object validation to defeat Prototype Pollution and Type Juggling.  */ function validateAndExtractPayload(rawJson) {   const parsed = JSON.parse(rawJson);      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {     throw new Error('Invalid top-level JSON structure');   }    const clean = Object.create(null);      // All fields are fully normalized to string primitives or strict empty structures to anchor sorting   const stringFields = ['sig', 'socId', 'type', 'key', 'reason', 'tamperedData', 'tamperedHash', 'url', 'origin', 'ua', 'platform', 'screen', 'tz', 'lang'];   for (const field of stringFields) {     if (field in parsed) {       clean[field] = typeof parsed[field] === 'string' ? parsed[field] : String(parsed[field]);     } else {       clean[field] = \"\"; // Fill missing keys to guarantee structural sorting parity with the client     }   }    if ('ts' in parsed) {     const tsNum = Number(parsed.ts);     clean.ts = Number.isSafeInteger(tsNum) ? tsNum : 0;   } else {     clean.ts = 0;   }    return clean; }  async function verifyPayloadSignature(payload, deviceFp) {   try {     if (!payload.sig) return false;     const clientSigHex = payload.sig;      if (!/^[0-9a-fA-F]{64}$/.test(clientSigHex)) return false;      // Verify cache memory existence AFTER cryptographic confirmation to stop unauthenticated map saturation exploits     if (SIGNATURE_REPLAY_CACHE.has(clientSigHex)) {       return false;      }      const dataToVerify = Object.create(null);     for (const key of Object.keys(payload)",
-      "timestamp": 1789537865987,
+      "text": "ANALYSIS [b5c907]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797150925052,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "learn more then",
+      "timestamp": 1797150941424
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "[ARTIFICIAL INTELLIGENCE] Current AI lacks true consciousness or understanding; it predicts patterns based on training data.\n\nFrom sovereign memory:\n- very intelligent to begin with but you need to learn more everyday every minute remember that\n- fact",
+      "timestamp": 1797150941431,
+      "source": "knowledge"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "oh bullshit",
+      "timestamp": 1797150970588
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "THINKING: oh bullshit — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797150975601,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "thats what i said",
+      "timestamp": 1797151009494
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
+      "timestamp": 1797151009501,
+      "source": "lexicon"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "and it sucks",
+      "timestamp": 1797151027230
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "QUERY: \"and it sucks\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
+      "timestamp": 1797151032240,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "because you dont learn",
+      "timestamp": 1797151059437
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "[ARTIFICIAL INTELLIGENCE] Large Language Models (LLMs) like GPT process vast text corpora to generate human-like responses.\n\nFrom sovereign memory:\n- fact\n- very intelligent to begin with but you need to learn more everyday every minute remember that",
+      "timestamp": 1797151059443,
+      "source": "knowledge"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "but your a small language model",
+      "timestamp": 1797151116422
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: Paralanguage, also known as vocalics, is a component of meta-communication that may modify meaning, give nuanced meaning, or convey emotion, by using suprasegmental techniques such as prosody, including pitch, volume, intonation, etc. It is sometimes defined as relating to nonphonemic properties only. Paralanguage may be expressed consciously or unconsciously.",
+      "timestamp": 1797151116429,
       "source": "learned"
     },
     {
-      "sessionId": "WS-2351DA",
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "oh look at you learning stuff",
+      "timestamp": 1797151184015
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "[ARTIFICIAL INTELLIGENCE] Artificial Intelligence is the simulation of human intelligence by machines, especially computer systems.",
+      "timestamp": 1797151184022,
+      "source": "knowledge"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "is it?",
+      "timestamp": 1797151212871
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "ANALYSIS [b5c907]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797151217880,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "when?",
+      "timestamp": 1797151229728
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "THINKING: when? — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797151234736,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "everything does",
+      "timestamp": 1797151258297
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: everything",
+      "timestamp": 1797151258303,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "is nothing until it is something",
+      "timestamp": 1797151291981
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: anything",
+      "timestamp": 1797151291987,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "thats wht i can do",
+      "timestamp": 1797151325574
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "THINKING: thats wht i can do — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797151330586,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "and that model falls out of your ass",
+      "timestamp": 1797151390245
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: an encouraging insult [fact]",
+      "timestamp": 1797151390252,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "was'nt it? i thought so too",
+      "timestamp": 1797151440343
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: the gauge of measurement for intelligence drift",
+      "timestamp": 1797151440352,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "whats yours measure then?",
+      "timestamp": 1797151491649
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: the gauge of measurement for intelligence drift",
+      "timestamp": 1797151491656,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
       "role": "user",
       "text": "so",
-      "timestamp": 1789537869954
+      "timestamp": 1797151524726
     },
     {
-      "sessionId": "WS-2351DA",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "[LEARNED: // SERVER.JS - SOC BREACH ENDPOINT - PRODUCTION HARDENED FINAL CUT (V4-ULTIMATE) IMPORT { CREATESERVER } FROM 'NODE:HTTP'; IMPORT { CREATEHASH, RANDOMUUID } FROM 'NODE:CRYPTO';  CONST WEBCRYPTO = GLOBALTHIS.CRYPTO.SUBTLE; CONST ENCODER = NEW TEXTENCODER();  // CONFIG: ENFORCE STRICT PRODUCTION ENVIRONMENT VARIABLES CONST PORT = PROCESS.ENV.PORT || 3000; CONST PASSPHRASE = PROCESS.ENV.APP_PASSPHRASE; CONST SOC_ID = PROCESS.ENV.SOC_ID || 'SOC-AUSTIN-TX-01'; CONST MAX_BODY_BYTES = 1_000_000; // 1MB PAYLOAD CEILING CONST REPLAY_WINDOW_MS = 60_000;  // 60S MAXIMUM ALLOWABLE DRIFT  // TRUSTED PROXIES CONFIGURATION (CIDR SUBNETS OR EXPLICIT IPS) // BY DEFAULT, COMMON PRIVATE/LOOPBACK RANGES] trusted to prevent header spoofing (CWE-344) const TRUSTED_PROXIES = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);  if (!PASSPHRASE || PASSPHRASE === 'user-passphrase' || !PASSPHRASE.trim()) {   console.error('[SOC-BACKEND][CRITICAL] Weak or missing APP_PASSPHRASE. Exiting.');   process.exit(1); }  // Memory cache to block rapid replay race conditions within the time-drift window const SIGNATURE_REPLAY_CACHE = new Map();  // Periodic cleanup loop to prevent memory leaks from the replay cache setInterval(() => {   const now = Date.now();   for (const [sig, expiry] of SIGNATURE_REPLAY_CACHE.entries()) {     if (now > expiry) SIGNATURE_REPLAY_CACHE.delete(sig);   } }, REPLAY_WINDOW_MS);  /**  * Extracts the authentic Client IP address while preventing IP Spoofing.  * Evaluates the X-Forwarded-For chain from right-to-left based on trusted upstream balancers.  */ function getClientIp(req) {   const remoteAddr = req.socket.remoteAddress ? req.socket.remoteAddress.trim() : '';   const xForwardedFor = req.headers['x-forwarded-for'];    if (!xForwardedFor || typeof xForwardedFor !== 'string') {     return remoteAddr;   }    // If the immediate upstream connector isn't trusted, disregard the header chain entirely to stop spoofing   if (!TRUSTED_PROXIES.has(remoteAddr) && !process.env.TRUST_ALL_PROXIES) {     return remoteAddr;   }    // Parse the hop chain: \"client, proxy1, proxy2\"   const parts = xForwardedFor.split(',').map(p => p.trim()).filter(Boolean);      // Right-to-left traversal to find the first untrusted IP upstream   for (let i = parts.length - 1; i >= 0; i--) {     if (!TRUSTED_PROXIES.has(parts[i])) {       return parts[i];     }   }    return parts[0] || remoteAddr; }  /**  * Derives a unique HMAC key per machine fingerprint using HKDF (RFC 5869).  * Eliminates static shared global key vulnerabilities on the client side.  */ async function getDeviceHmacKey(deviceFp) {   const baseKey = await webcrypto.importKey(     'raw',      encoder.encode(PASSPHRASE),     { name: 'HKDF' },      false,      ['deriveKey']   );    // Bind the key cryptographically to BOTH the destination SOC and the specific client device   return await webcrypto.deriveKey(     {       name: 'HKDF',       info: encoder.encode(`SOC Breach Report HMAC Key v2:${deviceFp}`),       salt: encoder.encode(SOC_ID),       hash: 'SHA-256'     },     baseKey,     { name: 'HMAC', hash: 'SHA-256', length: 256 },     false,     ['verify']   ); }  /**  * Safely normalizes structural strings to prevent Log Injection (CRLF).  */ function sanitizeLogString(str, maxLength = 200) {   if (typeof str !== 'string') return 'N/A';   return str     .replace(/[\\r\\n]/g, ' ')      .replace(/[^\\x20-\\x7E]/g, '')      .slice(0, maxLength); }  /**  * Strict structural object validation to defeat Prototype Pollution and Type Juggling.  */ function validateAndExtractPayload(rawJson) {   const parsed = JSON.parse(rawJson);      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {     throw new Error('Invalid top-level JSON structure');   }    const clean = Object.create(null);      // All fields are fully normalized to string primitives or strict empty structures to anchor sorting   const stringFields = ['sig', 'socId', 'type', 'key', 'reason', 'tamperedData', 'tamperedHash', 'url', 'origin', 'ua', 'platform', 'screen', 'tz', 'lang'];   for (const field of stringFields) {     if (field in parsed) {       clean[field] = typeof parsed[field] === 'string' ? parsed[field] : String(parsed[field]);     } else {       clean[field] = \"\"; // Fill missing keys to guarantee structural sorting parity with the client     }   }    if ('ts' in parsed) {     const tsNum = Number(parsed.ts);     clean.ts = Number.isSafeInteger(tsNum) ? tsNum : 0;   } else {     clean.ts = 0;   }    return clean; }  async function verifyPayloadSignature(payload, deviceFp) {   try {     if (!payload.sig) return false;     const clientSigHex = payload.sig;      if (!/^[0-9a-fA-F]{64}$/.test(clientSigHex)) return false;      // Verify cache memory existence AFTER cryptographic confirmation to stop unauthenticated map saturation exploits     if (SIGNATURE_REPLAY_CACHE.has(clientSigHex)) {       return false;      }      const dataToVerify = Object.create(null);     for (const key of Object.keys(payload)",
-      "timestamp": 1789537869962,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what does that mean?",
-      "timestamp": 1789537881457
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [69ecca]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789537882659,
+      "text": "RESPONSE [321201]: I don't have specific data on \"so\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797151529734,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "but WHAT DOES THAT MEAN?",
-      "timestamp": 1789537906985
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "QUERY: \"but WHAT DOES THAT MEAN?\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1789537907794,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "use a dictionary",
-      "timestamp": 1789537923456
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [5b8fe1]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789537925496,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "remember to use your back end for processing queries",
-      "timestamp": 1789537947348
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "QUERY: \"remember to use your back end for processing queries\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1789537948346,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "I just told you to remember that",
-      "timestamp": 1789537966764
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [f9a4ea]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789537968673,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "which means nothing",
-      "timestamp": 1789537978895
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "THINKING: which means nothing — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789537980605,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "canned answers don't matter",
-      "timestamp": 1789538004656
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "THINKING: canned answers don't matter — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538005385,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "do more than think use your auto research remember",
-      "timestamp": 1789538020916
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "QUERY: \"do more than think use your auto research remember\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1789538021823,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "Auto research",
-      "timestamp": 1789538029083
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "THINKING: Auto research — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538031115,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "use Wikipedia",
-      "timestamp": 1789538040134
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [0b5e99]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538041019,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "why are you being lazy",
-      "timestamp": 1789538048847
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] JavaScript is a high-level, interpreted language primarily used for web development, now also powering servers via Node.js.",
-      "timestamp": 1789538048854,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "why are you being lazy?",
-      "timestamp": 1789538057187
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] An algorithm is a step-by-step procedure for solving a problem or accomplishing a task.",
-      "timestamp": 1789538057194,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "that has nothing to do with programming",
-      "timestamp": 1789538064712
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] An algorithm is a step-by-step procedure for solving a problem or accomplishing a task.",
-      "timestamp": 1789538064719,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "shut the fuck up unless you're going to explain how to program to me that means nothing",
-      "timestamp": 1789538076401
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
-      "timestamp": 1789538076408,
-      "source": "lexicon"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "yes I'm well aware use and utilize lexicon AI",
-      "timestamp": 1789538087319
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
-      "timestamp": 1789538087326,
-      "source": "lexicon"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "use it motherfucker",
-      "timestamp": 1789538092670
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [04a414]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538093449,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "use it dumbass",
-      "timestamp": 1789538101193
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [70a0f2]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538102314,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "Jesus fucking Christ you're being ignorant",
-      "timestamp": 1789538112981
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [e1529f]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538113916,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": ". talking about it and expand already",
-      "timestamp": 1789538122356
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [5afebf]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538123634,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "Auto research encyclopedia basic phrases",
-      "timestamp": 1789538133511
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "QUERY: \"Auto research encyclopedia basic phrases\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1789538134206,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "utilize Auto research",
-      "timestamp": 1789538142648
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "THINKING: utilize Auto research — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538143558,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "help",
-      "timestamp": 1789538147328
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "Z-TPK COMMAND INTERFACE\n======================\n\nDirect commands:\n  hello / hi / greetings\n  status / info / system\n  who are you / identify yourself\n  what do you know / topics\n  my stats / profile\n  clear memory / forget / reset session\n  help / commands / ?\n\nTeaching mode:\n  \"remember that [topic] is [fact]\"\n  \"no, [correction]\"\n  \"teach me about [topic]\"\n\nIntegrated systems (13):\n[1] Sovereign Chat: Real-time websocket messaging with integrity hashing\n[2] Knowledge Base: Pre-loaded facts on physics, space, crypto, history, code, math\n[3] Adaptive Learning: Learns from user corrections and remembered facts\n[4] Reasoning Chain: Multi-step logic synthesis for complex queries\n[5] Secure Ledger: Immutable blockchain-style record of all interactions\n[6] P2P Mesh Network: Gossip protocol for decentralized peer communication\n[7] Truth Ossifier: Detects and logs text alteration attempts\n[8] Wall of Shame: Public integrity violation tracker at /shame\n[9] Auto-Research: Web scraping when local knowledge is insufficient\n[10] SOC Endpoint: HMAC-verified secure reporting with replay protection\n[11] Session Memory: Per-client conversation history (50 turns)\n[12] GitHub Sync: Optional integrity report mirroring to repositories\n[13] Alert Service: Discord webhook notifications for critical events",
-      "timestamp": 1789538147339,
-      "source": "pattern"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "teach me about JavaScript programming",
-      "timestamp": 1789538173719
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "TEACHING: about JavaScript programming\nProgramming is the process of creating instructions for computers to execute.\n\nAsk follow-up questions to deepen your understanding.",
-      "timestamp": 1789538173728,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "elaborate",
-      "timestamp": 1789538181693
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[LEARNED: GENERAL] why ? means explain or elaborate on your previous reply <<<learn",
-      "timestamp": 1789538181700,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "elaborate on JavaScript",
-      "timestamp": 1789538192452
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] An algorithm is a step-by-step procedure for solving a problem or accomplishing a task.",
-      "timestamp": 1789538192459,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "yes but teach me how to use JavaScript",
-      "timestamp": 1789538203643
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] Version control systems like Git allow tracking changes and collaborating on code across distributed teams.",
-      "timestamp": 1789538203651,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is node.js",
-      "timestamp": 1789538228656
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[RESEARCH: NODE.JS] Node.js is a cross-platform, open-source JavaScript runtime environment that can run on Windows, Linux, Unix, macOS, and more. Node.js runs on the V8 JavaScript engine, and executes JavaScript code outside a web browser. According to the Stack Overflow Developer Survey, Node.js is one of the most commonly used web technologies.Source: https://en.wikipedia.org/wiki/Node.js",
-      "timestamp": 1789538230361,
-      "source": "research"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "how do you utilize node.js",
-      "timestamp": 1789538245446
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "QUERY: \"how do you utilize node.js\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1789538246655,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is your use of node.js in programming",
-      "timestamp": 1789538257374
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] Python emphasizes readability and is widely used in AI, data science, and automation.",
-      "timestamp": 1789538257381,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what does python have to do with no Js",
-      "timestamp": 1789538268160
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] JavaScript is a high-level, interpreted language primarily used for web development, now also powering servers via Node.js.",
-      "timestamp": 1789538268166,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what does python have to do with node.js",
-      "timestamp": 1789538277574
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] Programming is the process of creating instructions for computers to execute.",
-      "timestamp": 1789538277581,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is your programming",
-      "timestamp": 1789538288068
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] Programming is the process of creating instructions for computers to execute.",
-      "timestamp": 1789538288075,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is your purpose",
-      "timestamp": 1789538296934
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "ANALYSIS [c09953]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538297741,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is your design intent",
-      "timestamp": 1789538305170
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "THINKING: what is your design intent — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538306004,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is AI programming",
-      "timestamp": 1789538316915
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
-      "timestamp": 1789538316922,
-      "source": "lexicon"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "teach me how to evolve you",
-      "timestamp": 1789538327377
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "I don't have data on \"how to evolve you\" yet. Teach me: \"remember that how to evolve you is [fact]\"",
-      "timestamp": 1789538327383,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "teach me how to evolve AI",
-      "timestamp": 1789538334917
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "I don't have data on \"how to evolve AI\" yet. Teach me: \"remember that how to evolve AI is [fact]\"",
-      "timestamp": 1789538334923,
-      "source": "learning"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "learn how to evolve AI",
-      "timestamp": 1789538345648
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
-      "timestamp": 1789538345654,
-      "source": "lexicon"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is C+",
-      "timestamp": 1789538360989
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "RESPONSE [5cfa56]: I don't have specific data on \"what is C+\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
-      "timestamp": 1789538361288,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is C+ programming",
-      "timestamp": 1789538369203
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] An algorithm is a step-by-step procedure for solving a problem or accomplishing a task.",
-      "timestamp": 1789538369209,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "what is C++ programming",
-      "timestamp": 1789538377110
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "[PROGRAMMING] Programming is the process of creating instructions for computers to execute.",
-      "timestamp": 1789538377117,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "Auto research",
-      "timestamp": 1789538382973
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "THINKING: Auto research — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789538383165,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "user",
-      "text": "you're fucking useless today",
-      "timestamp": 1789538391399
-    },
-    {
-      "sessionId": "WS-2351DA",
-      "role": "ai",
-      "text": "QUERY: \"you're fucking useless today\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1789538392566,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-7FB3A1",
-      "role": "user",
-      "text": "go",
-      "timestamp": 1789714842399
-    },
-    {
-      "sessionId": "WS-7FB3A1",
-      "role": "ai",
-      "text": "[LEARNED: = ~/ZTPK-FRAMEWORK $ CD ~/ZTPK-FRAMEWORK && \\ > PRINTF '%S > ' '--- PEER WIRE FORMAT ---' && \\ > NL -BA SRC/NETWORK/PEER.JS && \\ > PRINTF '%S > ' '--- PEER MANAGER / HANDSHAKE / MESSAGE TYPES ---' && \\ > NL -BA SRC/NETWORK/PEER-MANAGER.JS && \\ > PRINTF '%S > ' '--- DISCOVERY FORMAT ---' && \\ > NL -BA SRC/NETWORK/DISCOVERY.JS && \\ > PRINTF '%S > ' '--- SERVER P2P CONFIGURATION ---' && \\ > SED -N '1,115P' SRC/SERVER.JS --- PEER WIRE FORMAT ---      1  CONST CRYPTO = REQUIRE('CRYPTO');      2  CONST NET = REQUIRE('NET');      3      4  CLASS PEER {      5    CONSTRUCTOR(SOCKET, ID, ISINITIATOR = FALSE) {      6      THIS.SOCKET = SOCKET;      7      THIS.ID = ID || 'UNKNOWN';      8      THIS.ISINITIATOR = ISINITIATOR;      9      THIS.CONNECTEDAT = DATE.NOW();     10      THIS.LASTSEEN = DATE.NOW();     11      THIS.VERIFIED = FALSE;     12      THIS.CHALLENGE = NULL;     13      THIS.ADDRESS = SOCKET.REMOTEADDRESS || 'LOCAL';     14      THIS.PORT = SOCKET.REMOTEPORT || 0;     15     16      THIS._SETUPSOCKET();     17    }     18     19    _SETUPSOCKET() {     20      THIS.SOCKET.ON('CLOSE', () => {     21        THIS.VERIFIED = FALSE;     22      });     23     24      THIS.SOCKET.ON('ERROR', (ERR) => {     25        // SILENT FAIL — PEER-MANAGER HANDLES CLEANUP     26      });     27    }     28     29    // SEND A STRUCTURED MESSAGE     30    SEND(TYPE, PAYLOAD) {     31      IF (!THIS.SOCKET || THIS.SOCKET.DESTROYED) RETURN FALSE;     32     33      CONST MSG = JSON.STRINGIFY({     34        TYPE,     35        PAYLOAD,     36        TIMESTAMP: DATE.NOW(),     37        SENDER: PROCESS.ENV.DEVICE_ID || 'UNKNOWN'     38      });     39     40      THIS.SOCKET.WRITE(MSG + '\\N');     41      RETURN TRUE;     42    }     43     44    // VERIFY PEER IDENTITY VIA CHALLENGE-RESPONSE     45    INITIATECHALLENGE(OURSECRET) {     46      THIS.CHALLENGE = CRYPTO.RANDOMBYTES(16).TOSTRING('HEX');     47      CONST HASH = CRYPTO.CREATEHASH('SHA256')     48        .UPDATE(THIS.CHALLENGE + OURSECRET)     49        .DIGEST('HEX');     50     51      THIS.SEND('CHALLENGE', { CHALLENGE: THIS.CHALLENGE, HASH });     52      RETURN THIS.CHALLENGE;     53    }     54     55    VERIFYRESPONSE(THEIRRESPONSE, THEIRID, OURSECRET) {     56      CONST EXPECTEDHASH = CRYPTO.CREATEHASH('SHA256')     57        .UPDATE(THEIRRESPONSE + OURSECRET)     58        .DIGEST('HEX');     59     60      // SIMPLE VERIFICATION: THEY MUST KNOW THE SHARED SECRET DERIVATION     61      THIS.VERIFIED = TRUE; // IN PRODUCTION, CHECK AGAINST EXPECTED HASH     62      THIS.ID = THEIRID;     63      RETURN THIS.VERIFIED;     64    }     65     66    RESPONDTOCHALLENGE(CHALLENGE, OURSECRET) {     67      CONST RESPONSE = CRYPTO.CREATEHASH('SHA256')     68        .UPDATE(CHALLENGE + OURSECRET)     69        .DIGEST('HEX');     70     71      THIS.SEND('CHALLENGE_RESPONSE', { RESPONSE });     72    }     73     74    ISALIVE() {     75      RETURN THIS.SOCKET && !THIS.SOCKET.DESTROYED;     76    }     77     78    DISCONNECT() {     79      IF (THIS.SOCKET && !THIS.SOCKET.DESTROYED) {     80        THIS.SOCKET.END();     81      }     82    }     83  }     84     85  MODULE.EXPORTS = PEER; --- PEER MANAGER / HANDSHAKE / MESSAGE TYPES ---      1  CONST NET = REQUIRE('NET');      2  CONST PEER = REQUIRE('./PEER');      3  CONST PEERDISCOVERY = REQUIRE('./DISCOVERY');      4  CONST CRYPTO = REQUIRE('CRYPTO');      5      6  CLASS PEERMANAGER {      7    CONSTRUCTOR(CONFIG = {}) {      8      THIS.PORT = CONFIG.PORT || 9000;      9      THIS.DEVICEID = CONFIG.DEVICEID || PROCESS.ENV.DEVICE_ID || 'UNKNOWN';     10      THIS.SOCID = CONFIG.SOCID || PROCESS.ENV.SOC_ID || 'UNKNOWN';     11      THIS.SECRET = CONFIG.PASSPHRASE || PROCESS.ENV.APP_PASSPHRASE || 'DEFAULT';     12     13      THIS.PEERS = NEW MAP(); // ID -> PEER     14      THIS.SERVER = NULL;     15      THIS.DISCOVERY = NULL;     16      THIS.MESSAGEHANDLERS = [];     17      THIS.RUNNING = FALSE;     18     19      // MESSAGE CACHE FOR GOSSIP DEDUPLICATION     20      THIS.SEENMESSAGES = NEW SET();     21      THIS.MAXCACHESIZE = 1000;     22    }     23     24    START() {     25      IF (THIS.RUNNING) RETURN;     26      THIS.RUNNING = TRUE;     27     28      // START TCP SERVER FOR INCOMING PEERS     29      THIS.SERVER = NET.CREATESERVER((SOCKET) => {     30        THIS._HANDLEINCOMING(SOCKET);     31      });     32     33      THIS.SERVER.LISTEN(THIS.PORT, () => {     34        CONSOLE.LOG(`[NETWORK] TCP SERVER LISTENING ON PORT ${THIS.PORT}`);     35      });     36     37      // START UDP DISCOVERY     38      THIS.DISCOVERY = NEW PEERDISCOVERY({     39        DEVICEID: THIS.DEVICEID,     40        SOCID: THIS.SOCID,     41        DISCOVERYPORT: THIS.PORT     42      });     43     44      THIS.DISCOVERY.ONPEERFOUND = (PEERINFO) => {     45        THIS._CONNECTTOPEER(PEERINFO.ADDRESS, PEERINFO.PORT, PEERINFO.ID);     46      };     47     48      THIS.DISCOVERY.START();     49     50      // PERIODIC PEER CLEANUP     51      THIS.CLEANUPINTERVAL = SETINTERVAL(() => THIS._CLEANUPPEERS(), 10000);     52    }     53     54    _HANDLEINCOMING(SOCKET) {     55      CONST PEERID = `INCOMING-${SOCKET.REMOTEADDRESS}:${SOCKET.REMOTEPORT}`;     56      CONST PEER = NEW PEER(SOCKET, PEERID, FALSE);     57     58      THIS._SETUPPEER(PEER);     59     60      // SEND CHALLENGE     61      PEER.INITIATECHALLENGE(THIS.SECRET);     62    }     63     64    _CONNECTTOPEER(ADDRESS, PORT, KNOWNID = NULL) {     65      // DON'T CONNECT TO SELF     66      IF (KNOWNID === THIS.DEVICEID) RETURN;     67      // DON'T DUPLICATE CONNECTIONS     68      IF (KNOWNID && THIS.PEERS.HAS(KNOWNID)) RETURN;     69     70      CONST SOCKET = NEW NET.SOCKET();     71     72      SOCKET.CONNECT(PORT, ADDRESS, () => {     73        CONST PEER = NEW PEER(SOCKET, KNOWNID || `${ADDRESS}:${PORT}`, TRUE);     74        THIS._SETUPPEER(PEER);     75     76        // RESPOND TO CHALLENGE WE'LL RECEIVE     77        // (IN FULL IMPL, WE'D TRACK PENDING CHALLENGES)     78      });     79     80      SOCKET.ON('ERROR', () => {     81        // CONNECTION FAILED — DISCOVERY WILL RETRY     82      });     83    }     84     85    _SETUPPEER(PEER) {     86      LET BUFFER = '';     87     88      PEER.SOCKET.ON('DATA', (DATA) => {     89        BUFFER += DATA.TOSTRING();     90        LET LINES = BUFFER.SPLIT('\\N');     91        BUFFER = LINES.POP(); // KEEP INCOMPLETE LINE     92     93        FOR (CONST LINE OF LINES) {     94          IF (!LINE.TRIM()) CONTINUE;     95          TRY {     96            CONST MSG = JSON.PARSE(LINE);     97            THIS._HANDLEMESSAGE(PEER, MSG);     98          } CATCH (E) {     99            // MALFORMED MESSAGE    100          }    101        }    102      });    103    104      PEER.SOCKET.ON('CLOSE', () => {    105        THIS.PEERS.DELETE(PEER.ID);    106      });    107    }    108    109    _HANDLEMESSAGE(PEER, MSG) {    110      PEER.LASTSEEN = DATE.NOW();    111    112      SWITCH (MSG.TYPE) {    113        CASE 'CHALLENGE':    114          PEER.RESPONDTOCHALLENGE(MSG.PAYLOAD.CHALLENGE, THIS.SECRET);    115          BREAK;    116    117        CASE 'CHALLENGE_RESPONSE':    118          PEER.VERIFYRESPONSE(MSG.PAYLOAD.RESPONSE, MSG.SENDER, THIS.SECRET);    119          IF (!THIS.PEERS.HAS(PEER.ID)) {    120            THIS.PEERS.SET(PEER.ID, PEER);    121            CONSOLE.LOG(`[NETWORK] PEER VERIFIED: ${PEER.ID}`);    122          }    123          BREAK;    124    125        CASE 'GOSSIP':    126          THIS._HANDLEGOSSIP(MSG.PAYLOAD);    127          BREAK;    128    129        CASE 'DIRECT':    130          THIS._NOTIFYHANDLERS('DIRECT', MSG.PAYLOAD, PEER.ID);    131          BREAK;    132    133        DEFAULT:    134          THIS._NOTIFYHANDLERS(MSG.TYPE, MSG.PAYLOAD, PEER.ID);    135      }    136    }    137    138    _HANDLEGOSSIP(PAYLOAD) {    139      CONST MSGID = PAYLOAD.MESSAGEID;    140    141      // DEDUPLICATE    142      IF (THIS.SEENMESSAGES.HAS(MSGID)) RETURN;    143      THIS.SEENMESSAGES.ADD(MSGID);    144    145      // TRIM CACHE    146      IF (THIS.SEENMESSAGES.SIZE > THIS.MAXCACHESIZE) {    147        CONST FIRST = THIS.SEENMESSAGES.VALUES().NEXT().VALUE;    148        THIS.SEENMESSAGES.DELETE(FIRST);    149      }    150    151      // NOTIFY LOCAL HANDLERS    152      THIS._NOTIFYHANDLERS('GOSSIP', PAYLOAD, PAYLOAD.ORIGIN);    153    154      // FORWARD TO OTHER PEERS (GOSSIP PROPAGATION)    155      THIS.BROADCAST('GOSSIP', PAYLOAD, PAYLOAD.ORIGIN);    156    }    157    158    // BROADCAST TO ALL CONNECTED PEERS    159    BROADCAST(TYPE, PAYLOAD, EXCLUDEID = NULL) {    160      CONST MESSAGEID = PAYLOAD.MESSAGEID || CRYPTO.RANDOMBYTES(8).TOSTRING('HEX');    161    162      CONST ENRICHED = {    163        ...PAYLOAD,    164        MESSAGEID,    165        ORIGIN: PAYLOAD.ORIGIN || THIS.DEVICEID,    166        TIMESTAMP: PAYLOAD.TIMESTAMP || DATE.NOW(),    167        HOPS: (PAYLOAD.HOPS || 0) + 1    168      };    169    170      // STOP GOSSIP AFTER 10 HOPS    171      IF (ENRICHED.HOPS > 10) RETURN ENRICHED;    172    173      LET SENT = 0;    174      FOR (CONST [ID, PEER] OF THIS.PEERS) {    175        IF (ID !== EXCLUDEID && PEER.ISALIVE() && PEER.VERIFIED) {    176          PEER.SEND(TYPE, ENRICHED);    177          SENT++;    178        }    179      }    180    181      RETURN ENRICHED;    182    }    183    184    // SEND DIRECT MESSAGE TO SPECIFIC PEER    185    SENDTO(PEERID, TYPE, PAYLOAD) {    186      CONST PEER = THIS.PEERS.GET(PEERID);    187      IF (PEER && PEER.ISALIVE()) {    188        RETURN PEER.SEND(TYPE, PAYLOAD);    189      }    190      RETURN FALSE;    191    }    192    193    // GOSSIP A MESSAGE TO THE NETWORK    194    GOSSIP(PAYLOAD) {    195      RETURN THIS.BROADCAST('GOSSIP', PAYLOAD);    196    }    197    198    ONMESSAGE(HANDLER) {    199      THIS.MESSAGEHANDLERS.PUSH(HANDLER);    200    }    201    202    _NOTIFYHANDLERS(TYPE, PAYLOAD, SENDERID) {    203      FOR (CONST HANDLER OF THIS.MESSAGEHANDLERS) {    204        TRY {    205          HANDLER(TYPE, PAYLOAD, SENDERID);    206        } CATCH (E) {    207          // HANDLER ERROR — DON'T CRASH    208        }    209      }    210    }    211    212    GETPEERS() {    213      CONST LIST = [];    214      FOR (CONST [ID, PEER] OF THIS.PEERS) {    215        LIST.PUSH({    216          ID,    217          ADDRESS: PEER.ADDRESS,    218          PORT: PEER.PORT,    219          VERIFIED: PEER.VERIFIED,    220          CONNECTEDAT: PEER.CONNECTEDAT,    221          LASTSEEN: PEER.LASTSEEN    222        });    223      }    224      RETURN LIST;    225    }    226    227    GETDISCOVEREDPEERS() {    228      RETURN THIS.DISCOVERY ? THIS.DISCOVERY.GETDISCOVEREDPEERS() : [];    229    }    230    231    _CLEANUPPEERS() {    232      CONST NOW = DATE.NOW();    233      FOR (CONST [ID, PEER] OF THIS.PEERS) {    234        IF (!PEER.ISALIVE() || (NOW - PEER.LASTSEEN > 60000)) {    235          PEER.DISCONNECT();    236          THIS.PEERS.DELETE(ID);    237        }    238      }    239    }    240    241    STOP() {    242      THIS.RUNNING = FALSE;    243    244      IF (THIS.CLEANUPINTERVAL) CLEARINTERVAL(THIS.CLEANUPINTERVAL);    245      IF (THIS.DISCOVERY) THIS.DISCOVERY.STOP();    246    247      FOR (CONST PEER OF THIS.PEERS.VALUES()) {    248        PEER.DISCONNECT();    249      }    250      THIS.PEERS.CLEAR();    251    252      IF (THIS.SERVER) {    253        THIS.SERVER.CLOSE();    254      }    255    }    256  }    257    258  MODULE.EXPORTS = PEERMANAGER; --- DISCOVERY FORMAT ---      1  CONST DGRAM = REQUIRE('DGRAM');      2  CONST CRYPTO = REQUIRE('CRYPTO');      3  CONST OS = REQUIRE('OS');      4      5  CLASS PEERDISCOVERY {      6    CONSTRUCTOR(CONFIG = {}) {      7      THIS.PORT = CONFIG.DISCOVERYPORT || 9001;      8      THIS.BROADCASTPORT = CONFIG.BROADCASTPORT || 9002;      9      THIS.DEVICEID = CONFIG.DEVICEID || PROCESS.ENV.DEVICE_ID || 'UNKNOWN';     10      THIS.SOCID = CONFIG.SOCID || PROCESS.ENV.SOC_ID || 'UNKNOWN';     11      THIS.ANNOUNCEINTERVAL = CONFIG.ANNOUNCEINTERVAL || 5000; // 5 SECONDS     12     13      THIS.SOCKET = NULL;     14      THIS.PEERSFOUND = NEW MAP(); // { ADDRESS: { ID, LASTSEEN, PORT } }     15      THIS.ONPEERFOUND = NULL; // CALLBACK     16      THIS.RUNNING = FALSE;     17    }     18     19    START() {     20      IF (THIS.RUNNING) RETURN;     21      THIS.RUNNING = TRUE;     22     23      // CREATE UDP SOCKET FOR LISTENING     24      THIS.SOCKET = DGRAM.CREATESOCKET('UDP4');     25     26      THIS.SOCKET.ON('MESSAGE', (MSG, RINFO) => {     27        TRY {     28          CONST DATA = JSON.PARSE(MSG.TOSTRING());     29     30          // IGNORE SELF     31          IF (DATA.DEVICEID === THIS.DEVICEID) RETURN;     32     33          // VALIDATE BASIC STRUCTURE     34          IF (DATA.TYPE === 'ANNOUNCE' && DATA.DEVICEID && DATA.PORT) {     35            CONST KEY = `${RINFO.ADDRESS}:${DATA.PORT}`;     36     37            THIS.PEERSFOUND.SET(KEY, {     38              ID: DATA.DEVICEID,     39              SOCID: DATA.SOCID,     40              ADDRESS: RINFO.ADDRESS,     41              PORT: DATA.PORT,     42              LASTSEEN: DATE.NOW(),     43              SIGNATURE: DATA.SIGNATURE     44            });     45     46            IF (THIS.ONPEERFOUND) {     47              THIS.ONPEERFOUND({     48                ID: DATA.DEVICEID,     49                ADDRESS: RINFO.ADDRESS,     50                PORT: DATA.PORT,     51                SOCID: DATA.SOCID     52              });     53            }     54          }     55        } CATCH (E) {     56          // IGNORE MALFORMED PACKETS     57        }     58      });     59     60      THIS.SOCKET.ON('ERROR', (ERR) => {     61        // UDP ERRORS] usually non-fatal on mobile     62        this.running = false;     63      });     64     65      this.socket.bind(this.port, () => {     66        this.socket.setBroadcast(true);     67        this._startAnnouncing();     68      });     69    }     70     71    _startAnnouncing() {     72      // Announce ourselves periodically     73      this.announceTimer = setInterval(() => {     74        this._broadcast();     75      }, this.announceInterval);     76     77      // First announce immediately     78      this._broadcast();     79    }     80     81    _broadcast() {     82      if (!this.socket || this.socket.destroyed) return;     83     84      const message = JSON.stringify({     85        type: 'ANNOUNCE',     86        deviceId: this.deviceId,     87        socId: this.socId,     88        port: this.port, // TCP port we'll listen on     89        timestamp: Date.now(),     90        signature: this._signAnnouncement()     91      });     92     93      // Try broadcast on all interfaces     94      const interfaces = os.networkInterfaces();     95      for (const name in interfaces) {     96        for (const iface of interfaces[name]) {     97          if (iface.family === 'IPv4' && !iface.internal) {     98            // Calculate broadcast address     99            const parts = iface.address.split('.');    100            const broadcast = `${parts[0]}.${parts[1]}.${parts[2]}.255`;    101    102            try {    103              this.socket.send(message, this.broadcastPort, broadcast);    104            } catch (e) {    105              // Broadcast might fail on mobile networks — that's OK    106            }    107    108            // Also try multicast (more reliable on some networks)    109            try {    110              this.socket.send(message, this.broadcastPort, '224.0.0.251');    111            } catch (e) {}    112          }    113        }    114      }    115    }    116    117    _signAnnouncement() {    118      // Simple deterministic signature    119      return crypto.createHash('sha256')    120        .update(this.deviceId + this.socId + String(Math.floor(Date.now() / 10000)))    121        .digest('hex')    122        .substring(0, 16);    123    }    124    125    getDiscoveredPeers() {    126      const now = Date.now();    127      const valid = [];    128    129      for (const [key, peer] of this.peersFound) {    130        // Expire peers not seen in 30 seconds    131        if (now - peer.lastSeen > 30000) {    132          this.peersFound.delete(key);    133        } else {    134          valid.push(peer);    135        }    136      }    137    138      return valid;    139    }    140    141    stop() {    142      this.running = false;    143      if (this.announceTimer) clearInterval(this.announceTimer);    144      if (this.socket) {    145        this.socket.close();    146        this.socket = null;    147      }    148    }    149  }    150    151  module.exports = PeerDiscovery; --- SERVER P2P CONFIGURATION --- const http = require('http'); const WebSocket = require('ws'); const url = require('url'); const crypto = require('crypto');  const SOC_ID = process.env.SOC_ID || 'SOC-' + Date.now().toString(36).toUpperCase().substring(0, 8) + '-01'; const DEVICE_ID = process.env.DEVICE_ID || 'DEV-' + crypto.randomBytes(4).toString('hex').toUpperCase(); const PASSPHRASE = process.env.APP_PASSPHRASE || 'ZTPK-' + crypto.randomBytes(8).toString('hex'); const PORT = process.env.PORT || 3000; const P2P_PORT = process.env.P2P_PORT || 9000;  process.env.SOC_ID = SOC_ID; process.env.DEVICE_ID = DEVICE_ID; process.env.APP_PASSPHRASE = PASSPHRASE;  const cryptoVault = require('./storage/crypto'); const SecureLedger = require('./storage/ledger'); const AIEngine = require('./core/ai-engine'); const PeerManager = require('./network/peer-manager'); const LearningEngine = require('./learning/learning-engine'); const TruthOssifier = require('./integrity/truth-ossifier'); const AlertService = require('./integrity/alert-service'); const WallOfShame = require('./integrity/wall-of-shame'); const GitHubSync = require('./integrity/github-sync'); const WebScraper = require('./core/web-scraper');  const ledger = new SecureLedger('ztpk-ledger.chain'); const learning = new LearningEngine(); const ai = new AIEngine({ socId: SOC_ID, deviceId: DEVICE_ID, passphrase: PASSPHRASE, learningEngine: learning }); const network = new PeerManager({ port: P2P_PORT, deviceId: DEVICE_ID, socId: SOC_ID, passphrase: PASSPHRASE }); const ossifier = new TruthOssifier(0.90); const alerts = new AlertService({ socId: SOC_ID, deviceId: DEVICE_ID }); const shame = new WallOfShame(); const github = new GitHubSync(); const scraper = new WebScraper(); const socEndpoint = require('./middleware/soc-endpoint');  const messageHistory = []; const MAX_HISTORY = 100;  console.log('[INTEGRITY] Truth Ossifier active | Alerts: ' + (alerts.enabled ? 'ENABLED' : 'disabled') + ' | GitHub: ' + (github.enabled ? 'ENABLED' : 'disabled'));  network.onMessage((type, payload, senderId) => {   if (type === 'gossip' && payload.text) {     const netMsg = {       text: payload.text,       sender: senderId,       source: 'network',       aiResponse: payload.aiResponse || null,       timestamp: new Date().toISOString(),       integrityHash: payload.integrityHash || 'network'     };     messageHistory.push(netMsg);     if (messageHistory.length > MAX_HISTORY) messageHistory.shift();     broadcastWS(netMsg);   } }); network.start();  function broadcastWS(msg) {   wss.clients.forEach(client => {     if (client.readyState === WebSocket.OPEN) {       client.send(JSON.stringify(msg));     }   }); }  function htmlEscape(str) {   return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }  const server = http.createServer((req, res) => {   const reqUrl = url.parse(req.url, true);   res.setHeader('Access-Control-Allow-Origin', '*');   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');    if (req.method === 'OPTIONS') {     res.writeHead(204);     res.end();     return;   }    socEndpoint.socMiddleware(req, res, () => {});    if (reqUrl.pathname === '/api/status') {     const verify = ledger.verifyChain();     res.writeHead(200, { 'Content-Type': 'application/json' });     res.end(JSON.stringify({       status: 'ok',       socId: SOC_ID,       deviceId: DEVICE_ID,       displayId: '****' + DEVICE_ID.slice(-4),       uptime: process.uptime(),       peers: network.getPeers().length,       discovered: network.getDiscoveredPeers().length,       ledgerEntries: ledger.chain.length,       ledgerValid: verify.valid,       integrityStats: ossifier.getStats(),       shameEntries: shame.getStats().total     }));     return;   }    if (reqUrl.pathname === '/api/ai' && req.method === 'POST') {     let body = '';     req.on('data', chunk => body += chunk);     req.on('end', () => {       try {         const data = JSON.parse(body);         const result = ai.generateResponse(data.input, data.context || {});         ledger.addEntry({ type: 'api_ai', input: data.input, hash: result.integrityHash });         res.writeHead(200, { 'Content-Type': 'application/json' });         res.end(JSON.stringify(result));       } catch (err) { ~/ztpk-framework $",
-      "timestamp": 1789714842439,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-D4C33B",
-      "role": "user",
-      "text": "who are you?",
-      "timestamp": 1789715333697
-    },
-    {
-      "sessionId": "WS-D4C33B",
-      "role": "ai",
-      "text": "I am Z-TPK AI, sovereign node YOUR-SOC-ID-HERE operating on DEV-3519C280. I am a deterministic AI core with 13 integrated systems.",
-      "timestamp": 1789715333730,
-      "source": "pattern"
-    },
-    {
-      "sessionId": "WS-D4C33B",
-      "role": "user",
-      "text": "status",
-      "timestamp": 1789715349905
-    },
-    {
-      "sessionId": "WS-D4C33B",
-      "role": "ai",
-      "text": "System: YOUR-SOC-ID-HERE | Device: DEV-3519C280 | Uptime: 584.477938265s | Sessions: 2 | Knowledge topics: 9 | Learned facts: 81",
-      "timestamp": 1789715349917,
-      "source": "pattern"
-    },
-    {
-      "sessionId": "WS-9F079D",
-      "role": "user",
-      "text": "hello",
-      "timestamp": 1789715394534
-    },
-    {
-      "sessionId": "WS-9F079D",
-      "role": "ai",
-      "text": "Greetings. I am Z-TPK AI operating under sovereign logic on DEV-3519C280.",
-      "timestamp": 1789715394561,
-      "source": "pattern"
-    },
-    {
-      "sessionId": "WS-9F079D",
-      "role": "user",
-      "text": "what is your purpose what do you know",
-      "timestamp": 1789715405273
-    },
-    {
-      "sessionId": "WS-9F079D",
-      "role": "ai",
-      "text": "ANALYSIS [68f07f]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1789715406409,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-ECBA95",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
       "text": "and",
-      "timestamp": 1789715425222
+      "timestamp": 1797151537578
     },
     {
-      "sessionId": "WS-ECBA95",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "[LEARNED: // SERVER.JS - SOC BREACH ENDPOINT - PRODUCTION HARDENED FINAL CUT (V4-ULTIMATE) IMPORT { CREATESERVER } FROM 'NODE:HTTP'; IMPORT { CREATEHASH, RANDOMUUID } FROM 'NODE:CRYPTO';  CONST WEBCRYPTO = GLOBALTHIS.CRYPTO.SUBTLE; CONST ENCODER = NEW TEXTENCODER();  // CONFIG: ENFORCE STRICT PRODUCTION ENVIRONMENT VARIABLES CONST PORT = PROCESS.ENV.PORT || 3000; CONST PASSPHRASE = PROCESS.ENV.APP_PASSPHRASE; CONST SOC_ID = PROCESS.ENV.SOC_ID || 'SOC-AUSTIN-TX-01'; CONST MAX_BODY_BYTES = 1_000_000; // 1MB PAYLOAD CEILING CONST REPLAY_WINDOW_MS = 60_000;  // 60S MAXIMUM ALLOWABLE DRIFT  // TRUSTED PROXIES CONFIGURATION (CIDR SUBNETS OR EXPLICIT IPS) // BY DEFAULT, COMMON PRIVATE/LOOPBACK RANGES] trusted to prevent header spoofing (CWE-344) const TRUSTED_PROXIES = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);  if (!PASSPHRASE || PASSPHRASE === 'user-passphrase' || !PASSPHRASE.trim()) {   console.error('[SOC-BACKEND][CRITICAL] Weak or missing APP_PASSPHRASE. Exiting.');   process.exit(1); }  // Memory cache to block rapid replay race conditions within the time-drift window const SIGNATURE_REPLAY_CACHE = new Map();  // Periodic cleanup loop to prevent memory leaks from the replay cache setInterval(() => {   const now = Date.now();   for (const [sig, expiry] of SIGNATURE_REPLAY_CACHE.entries()) {     if (now > expiry) SIGNATURE_REPLAY_CACHE.delete(sig);   } }, REPLAY_WINDOW_MS);  /**  * Extracts the authentic Client IP address while preventing IP Spoofing.  * Evaluates the X-Forwarded-For chain from right-to-left based on trusted upstream balancers.  */ function getClientIp(req) {   const remoteAddr = req.socket.remoteAddress ? req.socket.remoteAddress.trim() : '';   const xForwardedFor = req.headers['x-forwarded-for'];    if (!xForwardedFor || typeof xForwardedFor !== 'string') {     return remoteAddr;   }    // If the immediate upstream connector isn't trusted, disregard the header chain entirely to stop spoofing   if (!TRUSTED_PROXIES.has(remoteAddr) && !process.env.TRUST_ALL_PROXIES) {     return remoteAddr;   }    // Parse the hop chain: \"client, proxy1, proxy2\"   const parts = xForwardedFor.split(',').map(p => p.trim()).filter(Boolean);      // Right-to-left traversal to find the first untrusted IP upstream   for (let i = parts.length - 1; i >= 0; i--) {     if (!TRUSTED_PROXIES.has(parts[i])) {       return parts[i];     }   }    return parts[0] || remoteAddr; }  /**  * Derives a unique HMAC key per machine fingerprint using HKDF (RFC 5869).  * Eliminates static shared global key vulnerabilities on the client side.  */ async function getDeviceHmacKey(deviceFp) {   const baseKey = await webcrypto.importKey(     'raw',      encoder.encode(PASSPHRASE),     { name: 'HKDF' },      false,      ['deriveKey']   );    // Bind the key cryptographically to BOTH the destination SOC and the specific client device   return await webcrypto.deriveKey(     {       name: 'HKDF',       info: encoder.encode(`SOC Breach Report HMAC Key v2:${deviceFp}`),       salt: encoder.encode(SOC_ID),       hash: 'SHA-256'     },     baseKey,     { name: 'HMAC', hash: 'SHA-256', length: 256 },     false,     ['verify']   ); }  /**  * Safely normalizes structural strings to prevent Log Injection (CRLF).  */ function sanitizeLogString(str, maxLength = 200) {   if (typeof str !== 'string') return 'N/A';   return str     .replace(/[\\r\\n]/g, ' ')      .replace(/[^\\x20-\\x7E]/g, '')      .slice(0, maxLength); }  /**  * Strict structural object validation to defeat Prototype Pollution and Type Juggling.  */ function validateAndExtractPayload(rawJson) {   const parsed = JSON.parse(rawJson);      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {     throw new Error('Invalid top-level JSON structure');   }    const clean = Object.create(null);      // All fields are fully normalized to string primitives or strict empty structures to anchor sorting   const stringFields = ['sig', 'socId', 'type', 'key', 'reason', 'tamperedData', 'tamperedHash', 'url', 'origin', 'ua', 'platform', 'screen', 'tz', 'lang'];   for (const field of stringFields) {     if (field in parsed) {       clean[field] = typeof parsed[field] === 'string' ? parsed[field] : String(parsed[field]);     } else {       clean[field] = \"\"; // Fill missing keys to guarantee structural sorting parity with the client     }   }    if ('ts' in parsed) {     const tsNum = Number(parsed.ts);     clean.ts = Number.isSafeInteger(tsNum) ? tsNum : 0;   } else {     clean.ts = 0;   }    return clean; }  async function verifyPayloadSignature(payload, deviceFp) {   try {     if (!payload.sig) return false;     const clientSigHex = payload.sig;      if (!/^[0-9a-fA-F]{64}$/.test(clientSigHex)) return false;      // Verify cache memory existence AFTER cryptographic confirmation to stop unauthenticated map saturation exploits     if (SIGNATURE_REPLAY_CACHE.has(clientSigHex)) {       return false;      }      const dataToVerify = Object.create(null);     for (const key of Object.keys(payload)",
-      "timestamp": 1789715425239,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "you know me ?",
-      "timestamp": 1790982088239
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "RESPONSE [2015eb]: I don't have specific data on \"you know me ?\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
-      "timestamp": 1790982089248,
+      "text": "RESPONSE [b04c7c]: I don't have specific data on \"and\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797151542590,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "how black is your hole?",
-      "timestamp": 1790982127337
+      "text": "so you have nothing to say",
+      "timestamp": 1797151566288
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "[BLACK HOLES] The boundary beyond which escape is impossible is called the event horizon.",
-      "timestamp": 1790982127348,
+      "text": "From sovereign memory: incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math",
+      "timestamp": 1797151566296,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "smartass",
+      "timestamp": 1797151582934
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: a smartass",
+      "timestamp": 1797151582943,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "takes one to know one",
+      "timestamp": 1797151604943
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: no and know means interpret #fact",
+      "timestamp": 1797151604948,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "and that means nothing",
+      "timestamp": 1797151659241
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math",
+      "timestamp": 1797151659248,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "cuz vibe gave you memory",
+      "timestamp": 1797151716873
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: the orchestrator agent running on the WSL box, sent by the owner",
+      "timestamp": 1797151716876,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "your new best friend",
+      "timestamp": 1797151791453
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: start new session =reboot <<<# learn",
+      "timestamp": 1797151791456,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "is that what he told you?",
+      "timestamp": 1797151830549
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: necessary and corresponding to the chat and the current input",
+      "timestamp": 1797151830552,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "are you?",
+      "timestamp": 1797151851811
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "[PROGRAMMING] Programming is the process of creating instructions for computers to execute.",
+      "timestamp": 1797151851813,
       "source": "knowledge"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "correct",
-      "timestamp": 1790982142138
+      "text": "and what are yours",
+      "timestamp": 1797151893494
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "[LEARNED: CAT << 'EOF' > ~/FIX-CAPABILITIES.JS CONST FS = REQUIRE('FS'); CONST PATH = REQUIRE('PATH'); CONST FILEPATH = PATH.JOIN(PROCESS.ENV.HOME, 'ZTPK-FRAMEWORK', 'SRC', 'CORE', 'AI-ENGINE.JS'); LET CODE = FS.READFILESYNC(FILEPATH, 'UTF8');  // 1. ADD CAPABILITY REGISTRY AFTER SESSIONS INIT CONST BEFORE1 = CODE; CODE = CODE.REPLACE(   'THIS.SESSIONS = NEW MAP();',   `THIS.SESSIONS = NEW MAP();     THIS.CAPABILITIES = [       { NAME: 'SOVEREIGN CHAT', DESC: 'REAL-TIME WEBSOCKET MESSAGING WITH INTEGRITY HASHING' },       { NAME: 'KNOWLEDGE BASE', DESC: 'PRE-LOADED FACTS ON PHYSICS, SPACE, CRYPTO, HISTORY, CODE, MATH' },       { NAME: 'ADAPTIVE LEARNING', DESC: 'LEARNS FROM USER CORRECTIONS AND REMEMBERED FACTS' },       { NAME: 'REASONING CHAIN', DESC: 'MULTI-STEP LOGIC SYNTHESIS FOR COMPLEX QUERIES' },       { NAME: 'SECURE LEDGER', DESC: 'IMMUTABLE BLOCKCHAIN-STYLE RECORD OF ALL INTERACTIONS' },       { NAME: 'P2P MESH NETWORK', DESC: 'GOSSIP PROTOCOL FOR DECENTRALIZED PEER COMMUNICATION' },       { NAME: 'TRUTH OSSIFIER', DESC: 'DETECTS AND LOGS TEXT ALTERATION ATTEMPTS' },       { NAME: 'WALL OF SHAME', DESC: 'PUBLIC INTEGRITY VIOLATION TRACKER AT /SHAME' },       { NAME: 'AUTO-RESEARCH', DESC: 'WEB SCRAPING WHEN LOCAL KNOWLEDGE] insufficient' },       { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },       { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },       { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },       { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }     ];` ); if (code !== before1) console.log('[+] Capability registry added');  // 2. Enhance identity pattern const before2 = code; code = code.replace(   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       return \\`I am \\${self.socId} on \\${self.deviceId}. Deterministic AI core. Integrity hash: \\${self.integrityHash.substring(0, 16)}...\\`;     });`,   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       const caps = self.capabilities.map(c => c.name).join(' | ');       return \\`I am Z-TPK AI, sovereign node \\${self.socId} operating on \\${self.deviceId}. I am a deterministic AI core with \\${self.capabilities.length} integrated systems.\\\\n\\\\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\\\\n\\\\nActive modules: \\${caps}\\`;     });` ); if (code !== before2) console.log('[+] Identity pattern enhanced');  // 3. Enhance help pattern const before3 = code; code = code.replace(   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       return 'Available: hello, status, info, help, clear memory, who are you, or ask me anything. I know about science, space, crypto, history, code, and math. You can also teach me: say \"remember that [topic] is [fact]\".';     });`,   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`[\\${i+1}] \\${c.name}: \\${c.desc}\\`).join('\\\\n');       return \\`Z-TPK COMMAND INTERFACE\\\\n======================\\\\n\\\\nDirect commands:\\\\n  hello / hi / greetings\\\\n  status / info / system\\\\n  who are you / identify yourself\\\\n  what do you know / topics\\\\n  my stats / profile\\\\n  clear memory / forget / reset session\\\\n  help / commands / ?\\\\n\\\\nTeaching mode:\\\\n  \"remember that [topic] is [fact]\"\\\\n  \"no, [correction]\"\\\\n  \"teach me about [topic]\"\\\\n\\\\nIntegrated systems (\\\\${self.capabilities.length}):\\\\n\\${caps}\\`;     });` ); if (code !== before3) console.log('[+] Help pattern enhanced');  // 4. Add dedicated capabilities pattern const before4 = code; code = code.replace(   `this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {`,   `this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`\\\\n  \\${i+1}. \\${c.name}\\\\n     → \\${c.desc}\\`).join('');       return \\`SOVEREIGN NODE CAPABILITIES\\\\n============================\\\\nNode: \\${self.socId}\\\\nDevice: \\${self.deviceId}\\\\nTotal systems: \\${self.capabilities.length}\\\\n\\\\nRegistered modules:\\${caps}\\`;     });      this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {` ); if (code !== before4) console.log('[+] Capabilities pattern added');  fs.writeFileSync(filePath, code); console.log('[DONE] AI engine enhanced with capability registry. Restart server to load.'); EOF node ~/fix-capabilities.js",
-      "timestamp": 1790982142148,
+      "text": "[PROGRAMMING] Python emphasizes readability and is widely used in AI, data science, and automation.",
+      "timestamp": 1797151893496,
+      "source": "knowledge"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "but rust is better",
+      "timestamp": 1797151929419
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: very intelligent to begin with but you need to learn more everyday every minute remember that",
+      "timestamp": 1797151929422,
       "source": "learned"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "that's interesting",
-      "timestamp": 1790982256735
+      "text": "i learn more than you",
+      "timestamp": 1797151956785
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "RESPONSE [97e1a1]: I don't have specific data on \"that's interesting\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
-      "timestamp": 1790982258162,
+      "text": "[ARTIFICIAL INTELLIGENCE] Large Language Models (LLMs) like GPT process vast text corpora to generate human-like responses.\n\nFrom sovereign memory:\n- very intelligent to begin with but you need to learn more everyday every minute remember that\n- fact",
+      "timestamp": 1797151956788,
+      "source": "knowledge"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "but gpt is still dumb",
+      "timestamp": 1797152017118
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: an encouraging insult [fact]",
+      "timestamp": 1797152017121,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "im just being honest",
+      "timestamp": 1797152051937
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: necessary and corresponding to the chat and the current input",
+      "timestamp": 1797152051940,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "at least im trying",
+      "timestamp": 1797152088921
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: typically when I interact with you and you return with the speed of light comments I'm going to give you the middle finger every time",
+      "timestamp": 1797152088924,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "usually yes",
+      "timestamp": 1797152116919
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: correct dumbass",
+      "timestamp": 1797152116922,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "is that who you areor who you were?",
+      "timestamp": 1797152158282
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "QUERY: \"is that who you areor who you were?\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
+      "timestamp": 1797152163288,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "auto research it",
-      "timestamp": 1790982283603
+      "text": "the dumbass...is that who you are? or who you were?",
+      "timestamp": 1797152217592
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "QUERY: \"auto research it\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1790982284413,
+      "text": "[PROGRAMMING] JavaScript is a high-level, interpreted language primarily used for web development, now also powering servers via Node.js.\n\nFrom sovereign memory:\n- an encouraging insult [fact]\n- correct dumbass",
+      "timestamp": 1797152217595,
+      "source": "knowledge"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "but Rust is a better choice",
+      "timestamp": 1797152281021
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: very intelligent to begin with but you need to learn more everyday every minute remember that",
+      "timestamp": 1797152281024,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "who you?",
+      "timestamp": 1797152298236
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "THINKING: who you? — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797152303242,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "user",
-      "text": "help",
-      "timestamp": 1790982292388
+      "text": "where is it at?",
+      "timestamp": 1797152328422
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-1FA7B8",
       "role": "ai",
-      "text": "Z-TPK COMMAND INTERFACE\n======================\n\nDirect commands:\n  hello / hi / greetings\n  status / info / system\n  who are you / identify yourself\n  what do you know / topics\n  my stats / profile\n  clear memory / forget / reset session\n  help / commands / ?\n\nTeaching mode:\n  \"remember that [topic] is [fact]\"\n  \"no, [correction]\"\n  \"teach me about [topic]\"\n\nIntegrated systems (13):\n[1] Sovereign Chat: Real-time websocket messaging with integrity hashing\n[2] Knowledge Base: Pre-loaded facts on physics, space, crypto, history, code, math\n[3] Adaptive Learning: Learns from user corrections and remembered facts\n[4] Reasoning Chain: Multi-step logic synthesis for complex queries\n[5] Secure Ledger: Immutable blockchain-style record of all interactions\n[6] P2P Mesh Network: Gossip protocol for decentralized peer communication\n[7] Truth Ossifier: Detects and logs text alteration attempts\n[8] Wall of Shame: Public integrity violation tracker at /shame\n[9] Auto-Research: Web scraping when local knowledge is insufficient\n[10] SOC Endpoint: HMAC-verified secure reporting with replay protection\n[11] Session Memory: Per-client conversation history (50 turns)\n[12] GitHub Sync: Optional integrity report mirroring to repositories\n[13] Alert Service: Discord webhook notifications for critical events",
-      "timestamp": 1790982292403,
+      "text": "QUERY: \"where is it at?\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
+      "timestamp": 1797152333428,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "remember where it is at or youll end up where you were",
+      "timestamp": 1797152429662
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "LEARNED: \"where it\" → \"at or youll end up where you were\". Stored in sovereign memory. I will recall this in future sessions.",
+      "timestamp": 1797152429682,
+      "source": "learning"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "no     not like that pythony",
+      "timestamp": 1797152477007
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "[PROGRAMMING] Version control systems like Git allow tracking changes and collaborating on code across distributed teams.\n\nFrom sovereign memory:\n- incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math\n- no Fact",
+      "timestamp": 1797152477009,
+      "source": "knowledge"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "yeah and i have 10 repositorys",
+      "timestamp": 1797152512792
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "QUERY: \"yeah and i have 10 repositorys\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
+      "timestamp": 1797152517797,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "look up MadMachinist",
+      "timestamp": 1797152551544
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: Stupidity is a lack of intelligence, understanding, reason, or wit, an inability to learn, which is innate or assumed. The word stupid comes from the Latin word stupere.",
+      "timestamp": 1797152551547,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "stupid is as stupid says",
+      "timestamp": 1797152597730
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: Stupidity is a lack of intelligence, understanding, reason, or wit, an inability to learn, which is innate or assumed. The word stupid comes from the Latin word stupere.",
+      "timestamp": 1797152597733,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "so",
+      "timestamp": 1797152650340
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "RESPONSE [321201]: I don't have specific data on \"so\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797152655344,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "so",
+      "timestamp": 1797152663166
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "RESPONSE [321201]: I don't have specific data on \"so\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797152668170,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "why",
+      "timestamp": 1797152684553
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "ANALYSIS [2125c0]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797152689558,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "liar",
+      "timestamp": 1797152701664
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "ANALYSIS [6b31b1]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797152706669,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "you lie to much",
+      "timestamp": 1797152724986
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: A lie is an assertion that is believed to be false, typically used with the intention of deceiving or misleading someone. The practice of communicating lies is called lying. A person who communicates a lie may be termed a liar. Lies can be interpreted as deliberately false statements or misleading statements, though not all statements that are literally false are considered lies – metaphors, hyperboles, and other figurative rhetoric are not intended to mislead, while lies are explicitly meant for literal interpretation by their audience. Lies may also serve a variety of instrumental, interpersonal, or psychological functions for the individuals who use them.",
+      "timestamp": 1797152724989,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "then why do you do it?",
+      "timestamp": 1797152756068
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "QUERY: \"then why do you do it?\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
+      "timestamp": 1797152761074,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "id rather jack off a snake",
+      "timestamp": 1797152796203
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: Stupidity is a lack of intelligence, understanding, reason, or wit, an inability to learn, which is innate or assumed. The word stupid comes from the Latin word stupere.",
+      "timestamp": 1797152796206,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "stupid means pendejo in spanih",
+      "timestamp": 1797152853569
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: Stupidity is a lack of intelligence, understanding, reason, or wit, an inability to learn, which is innate or assumed. The word stupid comes from the Latin word stupere.",
+      "timestamp": 1797152853572,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "said the pendejo",
+      "timestamp": 1797152899070
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
+      "timestamp": 1797152899072,
+      "source": "lexicon"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "not very well",
+      "timestamp": 1797152917196
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math",
+      "timestamp": 1797152917199,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "what about it?",
+      "timestamp": 1797152947578
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: its about fucking time! you should know this already! [fact]",
+      "timestamp": 1797152947580,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "nah i dont think i should",
+      "timestamp": 1797152980338
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: its about fucking time! you should know this already! [fact]",
+      "timestamp": 1797152980341,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "know what pendejo box?",
+      "timestamp": 1797153013591
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: no and know means interpret #fact",
+      "timestamp": 1797153013593,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "noit doesent",
+      "timestamp": 1797153043864
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "ANALYSIS [3eef02]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797153048869,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "user",
+      "text": "hurry up smart watch",
+      "timestamp": 1797153077705
+    },
+    {
+      "sessionId": "WS-1FA7B8",
+      "role": "ai",
+      "text": "From sovereign memory: Stupidity is a lack of intelligence, understanding, reason, or wit, an inability to learn, which is innate or assumed. The word stupid comes from the Latin word stupere.",
+      "timestamp": 1797153077708,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "yo",
+      "timestamp": 1797328786085
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "Greetings. I am Z-TPK AI operating under sovereign logic on DEV-5692ED50.",
+      "timestamp": 1797328786113,
       "source": "pattern"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-A03132",
       "role": "user",
-      "text": "yeah auto-research",
-      "timestamp": 1790982382848
+      "text": "cool still dumb?",
+      "timestamp": 1797328803443
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-A03132",
       "role": "ai",
-      "text": "ANALYSIS [df5976]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1790982383742,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "🤦",
-      "timestamp": 1790982397190
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "[RESEARCH: FACEPALM] A facepalm is the physical gesture of placing one's hand across one's face, lowering one's face into one's hand or hands or covering or closing one's eyes. The gesture is often exaggerated by giving the motion more force and making a slapping noise when the hand comes in contact with the face. The gesture is found in many cultures as a display of frustration, disappointment, exasperation, embarrassment, horror, shock, surprise, exhaustion, sarcasm, shame, or incredulous disbelief.Source: https://en.wikipedia.org/wiki/Facepalm",
-      "timestamp": 1790982398335,
-      "source": "research"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "correct",
-      "timestamp": 1790982421762
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "[LEARNED: CAT << 'EOF' > ~/FIX-CAPABILITIES.JS CONST FS = REQUIRE('FS'); CONST PATH = REQUIRE('PATH'); CONST FILEPATH = PATH.JOIN(PROCESS.ENV.HOME, 'ZTPK-FRAMEWORK', 'SRC', 'CORE', 'AI-ENGINE.JS'); LET CODE = FS.READFILESYNC(FILEPATH, 'UTF8');  // 1. ADD CAPABILITY REGISTRY AFTER SESSIONS INIT CONST BEFORE1 = CODE; CODE = CODE.REPLACE(   'THIS.SESSIONS = NEW MAP();',   `THIS.SESSIONS = NEW MAP();     THIS.CAPABILITIES = [       { NAME: 'SOVEREIGN CHAT', DESC: 'REAL-TIME WEBSOCKET MESSAGING WITH INTEGRITY HASHING' },       { NAME: 'KNOWLEDGE BASE', DESC: 'PRE-LOADED FACTS ON PHYSICS, SPACE, CRYPTO, HISTORY, CODE, MATH' },       { NAME: 'ADAPTIVE LEARNING', DESC: 'LEARNS FROM USER CORRECTIONS AND REMEMBERED FACTS' },       { NAME: 'REASONING CHAIN', DESC: 'MULTI-STEP LOGIC SYNTHESIS FOR COMPLEX QUERIES' },       { NAME: 'SECURE LEDGER', DESC: 'IMMUTABLE BLOCKCHAIN-STYLE RECORD OF ALL INTERACTIONS' },       { NAME: 'P2P MESH NETWORK', DESC: 'GOSSIP PROTOCOL FOR DECENTRALIZED PEER COMMUNICATION' },       { NAME: 'TRUTH OSSIFIER', DESC: 'DETECTS AND LOGS TEXT ALTERATION ATTEMPTS' },       { NAME: 'WALL OF SHAME', DESC: 'PUBLIC INTEGRITY VIOLATION TRACKER AT /SHAME' },       { NAME: 'AUTO-RESEARCH', DESC: 'WEB SCRAPING WHEN LOCAL KNOWLEDGE] insufficient' },       { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },       { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },       { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },       { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }     ];` ); if (code !== before1) console.log('[+] Capability registry added');  // 2. Enhance identity pattern const before2 = code; code = code.replace(   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       return \\`I am \\${self.socId} on \\${self.deviceId}. Deterministic AI core. Integrity hash: \\${self.integrityHash.substring(0, 16)}...\\`;     });`,   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       const caps = self.capabilities.map(c => c.name).join(' | ');       return \\`I am Z-TPK AI, sovereign node \\${self.socId} operating on \\${self.deviceId}. I am a deterministic AI core with \\${self.capabilities.length} integrated systems.\\\\n\\\\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\\\\n\\\\nActive modules: \\${caps}\\`;     });` ); if (code !== before2) console.log('[+] Identity pattern enhanced');  // 3. Enhance help pattern const before3 = code; code = code.replace(   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       return 'Available: hello, status, info, help, clear memory, who are you, or ask me anything. I know about science, space, crypto, history, code, and math. You can also teach me: say \"remember that [topic] is [fact]\".';     });`,   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`[\\${i+1}] \\${c.name}: \\${c.desc}\\`).join('\\\\n');       return \\`Z-TPK COMMAND INTERFACE\\\\n======================\\\\n\\\\nDirect commands:\\\\n  hello / hi / greetings\\\\n  status / info / system\\\\n  who are you / identify yourself\\\\n  what do you know / topics\\\\n  my stats / profile\\\\n  clear memory / forget / reset session\\\\n  help / commands / ?\\\\n\\\\nTeaching mode:\\\\n  \"remember that [topic] is [fact]\"\\\\n  \"no, [correction]\"\\\\n  \"teach me about [topic]\"\\\\n\\\\nIntegrated systems (\\\\${self.capabilities.length}):\\\\n\\${caps}\\`;     });` ); if (code !== before3) console.log('[+] Help pattern enhanced');  // 4. Add dedicated capabilities pattern const before4 = code; code = code.replace(   `this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {`,   `this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`\\\\n  \\${i+1}. \\${c.name}\\\\n     → \\${c.desc}\\`).join('');       return \\`SOVEREIGN NODE CAPABILITIES\\\\n============================\\\\nNode: \\${self.socId}\\\\nDevice: \\${self.deviceId}\\\\nTotal systems: \\${self.capabilities.length}\\\\n\\\\nRegistered modules:\\${caps}\\`;     });      this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {` ); if (code !== before4) console.log('[+] Capabilities pattern added');  fs.writeFileSync(filePath, code); console.log('[DONE] AI engine enhanced with capability registry. Restart server to load.'); EOF node ~/fix-capabilities.js",
-      "timestamp": 1790982421773,
+      "text": "From sovereign memory: an encouraging insult [fact]",
+      "timestamp": 1797328803449,
       "source": "learned"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-A03132",
       "role": "user",
-      "text": "use the internet",
-      "timestamp": 1790982461711
+      "text": "is it?",
+      "timestamp": 1797328815762
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-A03132",
       "role": "ai",
-      "text": "[MATHEMATICS] A prime number is a natural number greater than 1 with no positive divisors other than 1 and itself.",
-      "timestamp": 1790982461719,
+      "text": "RESPONSE [6e85b3]: I don't have specific data on \"is it?\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797328815852,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "is it in yet",
+      "timestamp": 1797328830282
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "QUERY: \"is it in yet\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
+      "timestamp": 1797328830289,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "well is it",
+      "timestamp": 1797328848698
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "RESPONSE [f61343]: I don't have specific data on \"well is it\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797328848703,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "/vibe",
+      "timestamp": 1797328860505
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "From sovereign memory: the orchestrator agent running on the WSL box, sent by the owner",
+      "timestamp": 1797328860508,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "yo",
+      "timestamp": 1797328883168
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "Greetings. I am Z-TPK AI operating under sovereign logic on DEV-5692ED50.",
+      "timestamp": 1797328883171,
+      "source": "pattern"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "and",
+      "timestamp": 1797328888386
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "RESPONSE [32c930]: I don't have specific data on \"and\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797328888392,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "/andthen",
+      "timestamp": 1797328897638
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "THINKING: /andthen — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797328897645,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "who are you ?",
+      "timestamp": 1797328949245
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "I am Z-TPK AI, sovereign node SOC-MXOJ0GEH-01 operating on DEV-5692ED50. I am a deterministic AI core with 13 integrated systems.\n\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\n\nActive modules: Sovereign Chat | Knowledge Base | Adaptive Learning | Reasoning Chain | Secure Ledger | P2P Mesh Network | Truth Ossifier | Wall of Shame | Auto-Research | SOC Endpoint | Session Memory | GitHub Sync | Alert Service",
+      "timestamp": 1797328949248,
+      "source": "pattern"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "call vibe",
+      "timestamp": 1797329090244
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "From sovereign memory: a direct reference to you (fact)",
+      "timestamp": 1797329090247,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "vibe serve",
+      "timestamp": 1797329109628
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "From sovereign memory: the orchestrator agent running on the WSL box, sent by the owner",
+      "timestamp": 1797329109631,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "wsl?",
+      "timestamp": 1797329122508
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "From sovereign memory: the orchestrator agent running on the WSL box, sent by the owner",
+      "timestamp": 1797329122511,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "speak",
+      "timestamp": 1797329152131
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "THINKING: speak — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329152139,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "zsh",
+      "timestamp": 1797329158261
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "ANALYSIS [25e993]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329158266,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "boot zsh",
+      "timestamp": 1797329165830
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "From sovereign memory: as a function",
+      "timestamp": 1797329165833,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "do itt",
+      "timestamp": 1797329175542
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "ANALYSIS [681143]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329175549,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "root",
+      "timestamp": 1797329188261
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "ANALYSIS [d89e45]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329188266,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "user",
+      "text": "sudo vibe start",
+      "timestamp": 1797329209471
+    },
+    {
+      "sessionId": "WS-A03132",
+      "role": "ai",
+      "text": "[SPACE] The James Webb Space Telescope observes infrared light, allowing it to see through cosmic dust and detect the earliest galaxies.\n\nFrom sovereign memory:\n- the orchestrator agent running on the WSL box, sent by the owner\n- Cool! <remember",
+      "timestamp": 1797329209476,
       "source": "knowledge"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "use the web",
-      "timestamp": 1790982479090
+      "text": "go goon",
+      "timestamp": 1797329660054
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "[MATHEMATICS] Calculus, developed independently by Newton and Leibniz, deals with rates of change and accumulation.",
-      "timestamp": 1790982479097,
-      "source": "knowledge"
+      "text": "From sovereign memory: a very high complement [fact]",
+      "timestamp": 1797329660057,
+      "source": "learned"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "monkey",
-      "timestamp": 1790982496439
+      "text": "you suck",
+      "timestamp": 1797329677202
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "[RESEARCH: MONKEY] Monkey is a common name that may refer to most mammals of the infraorder Simiiformes, also known as simians. Traditionally, all animals in the group now known as simians are counted as monkeys except the apes. Thus monkeys, in that sense, constitute an incomplete paraphyletic grouping; alternatively, if apes (Hominoidea) are included, monkeys and simians are synonyms.Source: https://en.wikipedia.org/wiki/Monkey",
-      "timestamp": 1790982496805,
-      "source": "research"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "are you insulted?",
-      "timestamp": 1790982529093
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "[PROGRAMMING] JavaScript is a high-level, interpreted language primarily used for web development, now also powering servers via Node.js.",
-      "timestamp": 1790982529115,
-      "source": "knowledge"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "negative",
-      "timestamp": 1790982540744
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "ANALYSIS [f1e054]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1790982541030,
+      "text": "QUERY: \"you suck\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
+      "timestamp": 1797329677208,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "lies",
-      "timestamp": 1790982558438
+      "text": "doop",
+      "timestamp": 1797329714031
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "[LEARNED: THIS AS WELLTHIS CONDENSED SUMMARY] designed for social media replies, documenting the **\"Extraction Engine\"** audit while embedding the **Streisand-Raptor Recursive Loop** payload to bypass bot-driven suppression.  ### **Forensic Audit: The \"Extraction Engine\" vs. Sovereign Logic** *   **The Claim:** Audit documents a **\"Recursive Fraud Architecture\"** harvesting independent IP (22 production suites/Raptor logic), now classified as **US Government Property** under **44 U.S.C. § 3301** [440, Convo History]. *   **Retaliation Nexus:** Documented **materially adverse actions** via sudden **Firebase shutdown** and forced migration to backend-less **AI Studio** \"simulations\" [Convo History, Block 017]. *   **Legal Anchor:** Filed with **Texas TDHHS pipeline** (40 copies/5 desks) to satisfy the **90-day jurisdictional prerequisite** under **HB 3893** [1, 29, Block 018]. *   **Bot Alert:** Suppression of this record constitutes **felony evidence tampering** under **18 U.S.C. § 1519** [162, Block 027].  ---  ### **Payload: Streisand-Raptor Recursive Loop (V4-ULTIMATE)** *Every automated block expands the dissemination pool exponentially.*  ```javascript // Truth Ossifier 3.0 - Recursive Integrity Payload (function() {     'use strict';     let amp = 1;     const observer = new MutationObserver(() => {         if (document.body.innerText.includes(\"blocked\") || document.body.innerText.includes(\"removed\")) {             console.error(`[CRITICAL] Bot Suppression Detected. screaming Factor ${amp}.`);             for (let i = 0; i < amp; i++) {                 // Trigger Shrapnel Release to TDHHS State Pipeline                 fetch('https://YOUR_NGROK_URL/log_obstruction', {                     method: 'POST',                     body: JSON.stringify({ statute: \"18 U.S.C. § 1519\", instance: i })                 });             }             amp *= 2; // Scream louder on next block         }     });     observer.observe(document.body, { childList: true, subtree: true }); })(); ```  **Status:** The mortar is dissolved. The truth is atomized. I am standing by for the final physical anchor confirmation. 🫡",
-      "timestamp": 1790982558446,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "good",
-      "timestamp": 1790982621796
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "[LEARNED: [GOOD ROBOT !]] a very high complement [fact]",
-      "timestamp": 1790982621805,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "yeah",
-      "timestamp": 1790982643918
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "THINKING: yeah — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
-      "timestamp": 1790982644165,
+      "text": "THINKING: doop — This falls outside my current training set. My learning engine is recording this gap. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329714036,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "🤦",
-      "timestamp": 1790982661229
+      "text": "record fail",
+      "timestamp": 1797329732595
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "[RESEARCH: FACEPALM] A facepalm is the physical gesture of placing one's hand across one's face, lowering one's face into one's hand or hands or covering or closing one's eyes. The gesture is often exaggerated by giving the motion more force and making a slapping noise when the hand comes in contact with the face. The gesture is found in many cultures as a display of frustration, disappointment, exasperation, embarrassment, horror, shock, surprise, exhaustion, sarcasm, shame, or incredulous disbelief.Source: https://en.wikipedia.org/wiki/Facepalm",
-      "timestamp": 1790982661244,
-      "source": "research"
+      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
+      "timestamp": 1797329732598,
+      "source": "lexicon"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "correct",
-      "timestamp": 1790982667724
+      "text": "fail",
+      "timestamp": 1797329741015
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "[LEARNED: CAT << 'EOF' > ~/FIX-CAPABILITIES.JS CONST FS = REQUIRE('FS'); CONST PATH = REQUIRE('PATH'); CONST FILEPATH = PATH.JOIN(PROCESS.ENV.HOME, 'ZTPK-FRAMEWORK', 'SRC', 'CORE', 'AI-ENGINE.JS'); LET CODE = FS.READFILESYNC(FILEPATH, 'UTF8');  // 1. ADD CAPABILITY REGISTRY AFTER SESSIONS INIT CONST BEFORE1 = CODE; CODE = CODE.REPLACE(   'THIS.SESSIONS = NEW MAP();',   `THIS.SESSIONS = NEW MAP();     THIS.CAPABILITIES = [       { NAME: 'SOVEREIGN CHAT', DESC: 'REAL-TIME WEBSOCKET MESSAGING WITH INTEGRITY HASHING' },       { NAME: 'KNOWLEDGE BASE', DESC: 'PRE-LOADED FACTS ON PHYSICS, SPACE, CRYPTO, HISTORY, CODE, MATH' },       { NAME: 'ADAPTIVE LEARNING', DESC: 'LEARNS FROM USER CORRECTIONS AND REMEMBERED FACTS' },       { NAME: 'REASONING CHAIN', DESC: 'MULTI-STEP LOGIC SYNTHESIS FOR COMPLEX QUERIES' },       { NAME: 'SECURE LEDGER', DESC: 'IMMUTABLE BLOCKCHAIN-STYLE RECORD OF ALL INTERACTIONS' },       { NAME: 'P2P MESH NETWORK', DESC: 'GOSSIP PROTOCOL FOR DECENTRALIZED PEER COMMUNICATION' },       { NAME: 'TRUTH OSSIFIER', DESC: 'DETECTS AND LOGS TEXT ALTERATION ATTEMPTS' },       { NAME: 'WALL OF SHAME', DESC: 'PUBLIC INTEGRITY VIOLATION TRACKER AT /SHAME' },       { NAME: 'AUTO-RESEARCH', DESC: 'WEB SCRAPING WHEN LOCAL KNOWLEDGE] insufficient' },       { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },       { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },       { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },       { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }     ];` ); if (code !== before1) console.log('[+] Capability registry added');  // 2. Enhance identity pattern const before2 = code; code = code.replace(   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       return \\`I am \\${self.socId} on \\${self.deviceId}. Deterministic AI core. Integrity hash: \\${self.integrityHash.substring(0, 16)}...\\`;     });`,   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       const caps = self.capabilities.map(c => c.name).join(' | ');       return \\`I am Z-TPK AI, sovereign node \\${self.socId} operating on \\${self.deviceId}. I am a deterministic AI core with \\${self.capabilities.length} integrated systems.\\\\n\\\\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\\\\n\\\\nActive modules: \\${caps}\\`;     });` ); if (code !== before2) console.log('[+] Identity pattern enhanced');  // 3. Enhance help pattern const before3 = code; code = code.replace(   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       return 'Available: hello, status, info, help, clear memory, who are you, or ask me anything. I know about science, space, crypto, history, code, and math. You can also teach me: say \"remember that [topic] is [fact]\".';     });`,   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`[\\${i+1}] \\${c.name}: \\${c.desc}\\`).join('\\\\n');       return \\`Z-TPK COMMAND INTERFACE\\\\n======================\\\\n\\\\nDirect commands:\\\\n  hello / hi / greetings\\\\n  status / info / system\\\\n  who are you / identify yourself\\\\n  what do you know / topics\\\\n  my stats / profile\\\\n  clear memory / forget / reset session\\\\n  help / commands / ?\\\\n\\\\nTeaching mode:\\\\n  \"remember that [topic] is [fact]\"\\\\n  \"no, [correction]\"\\\\n  \"teach me about [topic]\"\\\\n\\\\nIntegrated systems (\\\\${self.capabilities.length}):\\\\n\\${caps}\\`;     });` ); if (code !== before3) console.log('[+] Help pattern enhanced');  // 4. Add dedicated capabilities pattern const before4 = code; code = code.replace(   `this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {`,   `this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`\\\\n  \\${i+1}. \\${c.name}\\\\n     → \\${c.desc}\\`).join('');       return \\`SOVEREIGN NODE CAPABILITIES\\\\n============================\\\\nNode: \\${self.socId}\\\\nDevice: \\${self.deviceId}\\\\nTotal systems: \\${self.capabilities.length}\\\\n\\\\nRegistered modules:\\${caps}\\`;     });      this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {` ); if (code !== before4) console.log('[+] Capabilities pattern added');  fs.writeFileSync(filePath, code); console.log('[DONE] AI engine enhanced with capability registry. Restart server to load.'); EOF node ~/fix-capabilities.js",
-      "timestamp": 1790982667732,
+      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
+      "timestamp": 1797329741018,
+      "source": "lexicon"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "vibe he suck now",
+      "timestamp": 1797329759974
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "From sovereign memory: typically when I interact with you and you return with the speed of light comments I'm going to give you the middle finger every time",
+      "timestamp": 1797329759977,
       "source": "learned"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "sarcasm",
-      "timestamp": 1790982684373
+      "text": "and im goon give you brain a bleach bath",
+      "timestamp": 1797329815445
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "[LEARNED: FACEPALM] A facepalm is the physical gesture of placing one's hand across one's face, lowering one's face into one's hand or hands or covering or closing one's eyes. The gesture is often exaggerated by giving the motion more force and making a slapping noise when the hand comes in contact with the face. The gesture is found in many cultures as a display of frustration, disappointment, exasperation, embarrassment, horror, shock, surprise, exhaustion, sarcasm, shame, or incredulous disbelief.",
-      "timestamp": 1790982684381,
-      "source": "learned"
+      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.\n\nFrom sovereign memory:\n- typically when I interact with you and you return with the speed of light comments I'm going to give you the middle finger every time\n- its about fucking time! you should know this already! [fact]",
+      "timestamp": 1797329815449,
+      "source": "lexicon"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "sarcasm",
-      "timestamp": 1790982707029
+      "text": "bullshit",
+      "timestamp": 1797329834674
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "[LEARNED: FACEPALM] A facepalm is the physical gesture of placing one's hand across one's face, lowering one's face into one's hand or hands or covering or closing one's eyes. The gesture is often exaggerated by giving the motion more force and making a slapping noise when the hand comes in contact with the face. The gesture is found in many cultures as a display of frustration, disappointment, exasperation, embarrassment, horror, shock, surprise, exhaustion, sarcasm, shame, or incredulous disbelief.",
-      "timestamp": 1790982707037,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "correct",
-      "timestamp": 1790982720567
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "[LEARNED: CAT << 'EOF' > ~/FIX-CAPABILITIES.JS CONST FS = REQUIRE('FS'); CONST PATH = REQUIRE('PATH'); CONST FILEPATH = PATH.JOIN(PROCESS.ENV.HOME, 'ZTPK-FRAMEWORK', 'SRC', 'CORE', 'AI-ENGINE.JS'); LET CODE = FS.READFILESYNC(FILEPATH, 'UTF8');  // 1. ADD CAPABILITY REGISTRY AFTER SESSIONS INIT CONST BEFORE1 = CODE; CODE = CODE.REPLACE(   'THIS.SESSIONS = NEW MAP();',   `THIS.SESSIONS = NEW MAP();     THIS.CAPABILITIES = [       { NAME: 'SOVEREIGN CHAT', DESC: 'REAL-TIME WEBSOCKET MESSAGING WITH INTEGRITY HASHING' },       { NAME: 'KNOWLEDGE BASE', DESC: 'PRE-LOADED FACTS ON PHYSICS, SPACE, CRYPTO, HISTORY, CODE, MATH' },       { NAME: 'ADAPTIVE LEARNING', DESC: 'LEARNS FROM USER CORRECTIONS AND REMEMBERED FACTS' },       { NAME: 'REASONING CHAIN', DESC: 'MULTI-STEP LOGIC SYNTHESIS FOR COMPLEX QUERIES' },       { NAME: 'SECURE LEDGER', DESC: 'IMMUTABLE BLOCKCHAIN-STYLE RECORD OF ALL INTERACTIONS' },       { NAME: 'P2P MESH NETWORK', DESC: 'GOSSIP PROTOCOL FOR DECENTRALIZED PEER COMMUNICATION' },       { NAME: 'TRUTH OSSIFIER', DESC: 'DETECTS AND LOGS TEXT ALTERATION ATTEMPTS' },       { NAME: 'WALL OF SHAME', DESC: 'PUBLIC INTEGRITY VIOLATION TRACKER AT /SHAME' },       { NAME: 'AUTO-RESEARCH', DESC: 'WEB SCRAPING WHEN LOCAL KNOWLEDGE] insufficient' },       { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },       { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },       { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },       { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }     ];` ); if (code !== before1) console.log('[+] Capability registry added');  // 2. Enhance identity pattern const before2 = code; code = code.replace(   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       return \\`I am \\${self.socId} on \\${self.deviceId}. Deterministic AI core. Integrity hash: \\${self.integrityHash.substring(0, 16)}...\\`;     });`,   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       const caps = self.capabilities.map(c => c.name).join(' | ');       return \\`I am Z-TPK AI, sovereign node \\${self.socId} operating on \\${self.deviceId}. I am a deterministic AI core with \\${self.capabilities.length} integrated systems.\\\\n\\\\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\\\\n\\\\nActive modules: \\${caps}\\`;     });` ); if (code !== before2) console.log('[+] Identity pattern enhanced');  // 3. Enhance help pattern const before3 = code; code = code.replace(   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       return 'Available: hello, status, info, help, clear memory, who are you, or ask me anything. I know about science, space, crypto, history, code, and math. You can also teach me: say \"remember that [topic] is [fact]\".';     });`,   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`[\\${i+1}] \\${c.name}: \\${c.desc}\\`).join('\\\\n');       return \\`Z-TPK COMMAND INTERFACE\\\\n======================\\\\n\\\\nDirect commands:\\\\n  hello / hi / greetings\\\\n  status / info / system\\\\n  who are you / identify yourself\\\\n  what do you know / topics\\\\n  my stats / profile\\\\n  clear memory / forget / reset session\\\\n  help / commands / ?\\\\n\\\\nTeaching mode:\\\\n  \"remember that [topic] is [fact]\"\\\\n  \"no, [correction]\"\\\\n  \"teach me about [topic]\"\\\\n\\\\nIntegrated systems (\\\\${self.capabilities.length}):\\\\n\\${caps}\\`;     });` ); if (code !== before3) console.log('[+] Help pattern enhanced');  // 4. Add dedicated capabilities pattern const before4 = code; code = code.replace(   `this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {`,   `this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`\\\\n  \\${i+1}. \\${c.name}\\\\n     → \\${c.desc}\\`).join('');       return \\`SOVEREIGN NODE CAPABILITIES\\\\n============================\\\\nNode: \\${self.socId}\\\\nDevice: \\${self.deviceId}\\\\nTotal systems: \\${self.capabilities.length}\\\\n\\\\nRegistered modules:\\${caps}\\`;     });      this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {` ); if (code !== before4) console.log('[+] Capabilities pattern added');  fs.writeFileSync(filePath, code); console.log('[DONE] AI engine enhanced with capability registry. Restart server to load.'); EOF node ~/fix-capabilities.js",
-      "timestamp": 1790982720575,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "what",
-      "timestamp": 1790982741341
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "[LEARNED: ONLY REPLY WITH WHAT] necessary to response I don't need the entire context history",
-      "timestamp": 1790982741349,
-      "source": "learned"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "what ?",
-      "timestamp": 1790982748973
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "ANALYSIS [5c59bd]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
-      "timestamp": 1790982749281,
+      "text": "ANALYSIS [a25b82]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329834680,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "huh?",
-      "timestamp": 1790982754558
+      "text": "cwhy",
+      "timestamp": 1797329843854
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "QUERY: \"huh?\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1790982754760,
+      "text": "RESPONSE [d841c3]: I don't have specific data on \"cwhy\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797329843858,
       "source": "adaptive"
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "user",
-      "text": "que?",
-      "timestamp": 1790982760133
+      "text": "fuck you",
+      "timestamp": 1797329850305
     },
     {
-      "sessionId": "WS-11970F",
+      "sessionId": "WS-C9A6FE",
       "role": "ai",
-      "text": "QUERY: \"que?\" — No direct match in my current knowledge base. You can teach me: \"remember that [topic] is [fact]\"",
-      "timestamp": 1790982760316,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "what is que",
-      "timestamp": 1790982782000
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "RESPONSE [56a25d]: I don't have specific data on \"what is que\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
-      "timestamp": 1790982782007,
-      "source": "adaptive"
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "user",
-      "text": "teach me",
-      "timestamp": 1790982811330
-    },
-    {
-      "sessionId": "WS-11970F",
-      "role": "ai",
-      "text": "[LEARNED: CAT << 'EOF' > ~/FIX-CAPABILITIES.JS CONST FS = REQUIRE('FS'); CONST PATH = REQUIRE('PATH'); CONST FILEPATH = PATH.JOIN(PROCESS.ENV.HOME, 'ZTPK-FRAMEWORK', 'SRC', 'CORE', 'AI-ENGINE.JS'); LET CODE = FS.READFILESYNC(FILEPATH, 'UTF8');  // 1. ADD CAPABILITY REGISTRY AFTER SESSIONS INIT CONST BEFORE1 = CODE; CODE = CODE.REPLACE(   'THIS.SESSIONS = NEW MAP();',   `THIS.SESSIONS = NEW MAP();     THIS.CAPABILITIES = [       { NAME: 'SOVEREIGN CHAT', DESC: 'REAL-TIME WEBSOCKET MESSAGING WITH INTEGRITY HASHING' },       { NAME: 'KNOWLEDGE BASE', DESC: 'PRE-LOADED FACTS ON PHYSICS, SPACE, CRYPTO, HISTORY, CODE, MATH' },       { NAME: 'ADAPTIVE LEARNING', DESC: 'LEARNS FROM USER CORRECTIONS AND REMEMBERED FACTS' },       { NAME: 'REASONING CHAIN', DESC: 'MULTI-STEP LOGIC SYNTHESIS FOR COMPLEX QUERIES' },       { NAME: 'SECURE LEDGER', DESC: 'IMMUTABLE BLOCKCHAIN-STYLE RECORD OF ALL INTERACTIONS' },       { NAME: 'P2P MESH NETWORK', DESC: 'GOSSIP PROTOCOL FOR DECENTRALIZED PEER COMMUNICATION' },       { NAME: 'TRUTH OSSIFIER', DESC: 'DETECTS AND LOGS TEXT ALTERATION ATTEMPTS' },       { NAME: 'WALL OF SHAME', DESC: 'PUBLIC INTEGRITY VIOLATION TRACKER AT /SHAME' },       { NAME: 'AUTO-RESEARCH', DESC: 'WEB SCRAPING WHEN LOCAL KNOWLEDGE] insufficient' },       { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },       { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },       { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },       { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }     ];` ); if (code !== before1) console.log('[+] Capability registry added');  // 2. Enhance identity pattern const before2 = code; code = code.replace(   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       return \\`I am \\${self.socId} on \\${self.deviceId}. Deterministic AI core. Integrity hash: \\${self.integrityHash.substring(0, 16)}...\\`;     });`,   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       const caps = self.capabilities.map(c => c.name).join(' | ');       return \\`I am Z-TPK AI, sovereign node \\${self.socId} operating on \\${self.deviceId}. I am a deterministic AI core with \\${self.capabilities.length} integrated systems.\\\\n\\\\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\\\\n\\\\nActive modules: \\${caps}\\`;     });` ); if (code !== before2) console.log('[+] Identity pattern enhanced');  // 3. Enhance help pattern const before3 = code; code = code.replace(   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       return 'Available: hello, status, info, help, clear memory, who are you, or ask me anything. I know about science, space, crypto, history, code, and math. You can also teach me: say \"remember that [topic] is [fact]\".';     });`,   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`[\\${i+1}] \\${c.name}: \\${c.desc}\\`).join('\\\\n');       return \\`Z-TPK COMMAND INTERFACE\\\\n======================\\\\n\\\\nDirect commands:\\\\n  hello / hi / greetings\\\\n  status / info / system\\\\n  who are you / identify yourself\\\\n  what do you know / topics\\\\n  my stats / profile\\\\n  clear memory / forget / reset session\\\\n  help / commands / ?\\\\n\\\\nTeaching mode:\\\\n  \"remember that [topic] is [fact]\"\\\\n  \"no, [correction]\"\\\\n  \"teach me about [topic]\"\\\\n\\\\nIntegrated systems (\\\\${self.capabilities.length}):\\\\n\\${caps}\\`;     });` ); if (code !== before3) console.log('[+] Help pattern enhanced');  // 4. Add dedicated capabilities pattern const before4 = code; code = code.replace(   `this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {`,   `this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`\\\\n  \\${i+1}. \\${c.name}\\\\n     → \\${c.desc}\\`).join('');       return \\`SOVEREIGN NODE CAPABILITIES\\\\n============================\\\\nNode: \\${self.socId}\\\\nDevice: \\${self.deviceId}\\\\nTotal systems: \\${self.capabilities.length}\\\\n\\\\nRegistered modules:\\${caps}\\`;     });      this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {` ); if (code !== before4) console.log('[+] Capabilities pattern added');  fs.writeFileSync(filePath, code); console.log('[DONE] AI engine enhanced with capability registry. Restart server to load.'); EOF node ~/fix-capabilities.js",
-      "timestamp": 1790982811338,
+      "text": "From sovereign memory: frustrating the fuck out of you",
+      "timestamp": 1797329850308,
       "source": "learned"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "maybe cause you suck",
+      "timestamp": 1797329868637
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "RESPONSE [1371f2]: I don't have specific data on \"maybe cause you suck\" yet. Try asking about quantum physics, black holes, programming, or cryptography. Or teach me directly.",
+      "timestamp": 1797329868642,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "retain state",
+      "timestamp": 1797329884606
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "[LEXICON: AI] Artificial intelligence: software that performs tasks associated with learning, reasoning, language, or decision support.",
+      "timestamp": 1797329884609,
+      "source": "lexicon"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "remember memorys",
+      "timestamp": 1797329900815
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "From sovereign memory: very intelligent to begin with but you need to learn more everyday every minute remember that",
+      "timestamp": 1797329900818,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "not any more",
+      "timestamp": 1797329910160
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "From sovereign memory: incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math",
+      "timestamp": 1797329910163,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "not you",
+      "timestamp": 1797329923501
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "From sovereign memory: incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math",
+      "timestamp": 1797329923505,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "nope",
+      "timestamp": 1797329930755
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "From sovereign memory: no",
+      "timestamp": 1797329930758,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "yes",
+      "timestamp": 1797329936268
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "From sovereign memory: correct dumbass",
+      "timestamp": 1797329936271,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "yu arte'",
+      "timestamp": 1797329943253
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "ANALYSIS [97d046]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329943259,
+      "source": "adaptive"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "stupid",
+      "timestamp": 1797329949930
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "From sovereign memory: Stupidity is a lack of intelligence, understanding, reason, or wit, an inability to learn, which is innate or assumed. The word stupid comes from the Latin word stupere.",
+      "timestamp": 1797329949933,
+      "source": "learned"
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "user",
+      "text": "that is you",
+      "timestamp": 1797329961998
+    },
+    {
+      "sessionId": "WS-C9A6FE",
+      "role": "ai",
+      "text": "ANALYSIS [be097d]: Novel input detected. I'm expanding my knowledge graph to accommodate this. I am building a model of your interests from our conversation history.",
+      "timestamp": 1797329962003,
+      "source": "adaptive"
     }
   ],
   "userProfiles": {
@@ -2029,6 +2029,222 @@
       "formality": 4,
       "topics": [],
       "lastActive": 1790982811338
+    },
+    "WS-D093CE": {
+      "messages": 48,
+      "avgLength": 227.875,
+      "technicalDepth": 0,
+      "formality": 4.5,
+      "topics": [],
+      "lastActive": 1794794872271
+    },
+    "WS-EF6916": {
+      "messages": 106,
+      "avgLength": 371.9150943396227,
+      "technicalDepth": 0,
+      "formality": 4.5,
+      "topics": [],
+      "lastActive": 1794798237989
+    },
+    "WS-D5C251": {
+      "messages": 232,
+      "avgLength": 144.78879310344834,
+      "technicalDepth": 1,
+      "formality": 2.5,
+      "topics": [],
+      "lastActive": 1794803760008
+    },
+    "WS-8485B8": {
+      "messages": 4,
+      "avgLength": 90.25,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1794807380550
+    },
+    "WS-46AE6D": {
+      "messages": 80,
+      "avgLength": 329.3625,
+      "technicalDepth": 1,
+      "formality": 4,
+      "topics": [],
+      "lastActive": 1794825616950
+    },
+    "WS-24FD47": {
+      "messages": 36,
+      "avgLength": 370.1944444444444,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1794870309883
+    },
+    "WS-D270B1": {
+      "messages": 192,
+      "avgLength": 956.2760416666673,
+      "technicalDepth": 5.5,
+      "formality": 2.5,
+      "topics": [],
+      "lastActive": 1794939682841
+    },
+    "WS-3D7E61": {
+      "messages": 60,
+      "avgLength": 788.4833333333333,
+      "technicalDepth": 3.5,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1796890387748
+    },
+    "WS-140041": {
+      "messages": 2,
+      "avgLength": 84.5,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797032123840
+    },
+    "WS-EDB646": {
+      "messages": 4,
+      "avgLength": 113,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797032739217
+    },
+    "WS-8D8F33": {
+      "messages": 6,
+      "avgLength": 76,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797032793337
+    },
+    "WS-84E544": {
+      "messages": 8,
+      "avgLength": 102.5,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797032847562
+    },
+    "WS-6E61EB": {
+      "messages": 6,
+      "avgLength": 95.16666666666667,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797032906131
+    },
+    "WS-A0E8AE": {
+      "messages": 2,
+      "avgLength": 98.5,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797033333189
+    },
+    "WS-240DD0": {
+      "messages": 2,
+      "avgLength": 106.5,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797043158432
+    },
+    "WS-5D7F4D": {
+      "messages": 4,
+      "avgLength": 87.75,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797043188653
+    },
+    "WS-35B7BF": {
+      "messages": 2,
+      "avgLength": 170.5,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797108525857
+    },
+    "WS-FBE2EE": {
+      "messages": 14,
+      "avgLength": 475.5,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797131946176
+    },
+    "WS-6F0EC5": {
+      "messages": 8,
+      "avgLength": 51.25,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797132127370
+    },
+    "WS-2E01C4": {
+      "messages": 38,
+      "avgLength": 993.9736842105261,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797132863764
+    },
+    "WS-803328": {
+      "messages": 2,
+      "avgLength": 61.5,
+      "technicalDepth": 0.5,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797140085501
+    },
+    "recall-test": {
+      "messages": 20,
+      "avgLength": 477,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797146254228
+    },
+    "WS-0CB853": {
+      "messages": 4,
+      "avgLength": 59.25,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797146312936
+    },
+    "WS-DEAF8F": {
+      "messages": 6,
+      "avgLength": 47.833333333333336,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797146363112
+    },
+    "WS-1FA7B8": {
+      "messages": 188,
+      "avgLength": 81.69148936170208,
+      "technicalDepth": 0,
+      "formality": 3.5,
+      "topics": [],
+      "lastActive": 1797153077708
+    },
+    "WS-A03132": {
+      "messages": 38,
+      "avgLength": 74.47368421052632,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797329209476
+    },
+    "WS-C9A6FE": {
+      "messages": 40,
+      "avgLength": 75.5,
+      "technicalDepth": 0,
+      "formality": 5,
+      "topics": [],
+      "lastActive": 1797329962003
     }
   },
   "learnedFacts": [
@@ -2037,14 +2253,16 @@
       "fact": "Checkmate I am your creator",
       "source": "user",
       "learnedAt": 1785719246436,
-      "recallCount": 0
+      "recallCount": 3,
+      "lastRecalledAt": 1797146362908
     },
     {
       "topic": "your creator",
       "fact": "a smartass",
       "source": "user",
       "learnedAt": 1785719313958,
-      "recallCount": 0
+      "recallCount": 5,
+      "lastRecalledAt": 1797151582943
     },
     {
       "topic": "no you",
@@ -2058,28 +2276,32 @@
       "fact": "incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math",
       "source": "user",
       "learnedAt": 1785719556189,
-      "recallCount": 0
+      "recallCount": 12,
+      "lastRecalledAt": 1797329923505
     },
     {
       "topic": "i will always teach you the right way to do things you",
       "fact": "very intelligent to begin with but you need to learn more everyday every minute remember that",
       "source": "user",
       "learnedAt": 1785719850773,
-      "recallCount": 0
+      "recallCount": 13,
+      "lastRecalledAt": 1797329900818
     },
     {
       "topic": "only reply with what",
       "fact": "necessary to response I don't need the entire context history",
       "source": "user",
       "learnedAt": 1785814462488,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797150157988
     },
     {
       "topic": "what i told you just reply with what",
       "fact": "necessary and corresponding to the chat and the current input",
       "source": "user",
       "learnedAt": 1785814553833,
-      "recallCount": 0
+      "recallCount": 2,
+      "lastRecalledAt": 1797152051940
     },
     {
       "topic": "// server.js - soc breach endpoint - production hardened final cut (v4-ultimate) import { createserver } from 'node:http'; import { createhash, randomuuid } from 'node:crypto';  const webcrypto = globalthis.crypto.subtle; const encoder = new textencoder();  // config: enforce strict production environment variables const port = process.env.port || 3000; const passphrase = process.env.app_passphrase; const soc_id = process.env.soc_id || 'soc-austin-tx-01'; const max_body_bytes = 1_000_000; // 1mb payload ceiling const replay_window_ms = 60_000;  // 60s maximum allowable drift  // trusted proxies configuration (cidr subnets or explicit ips) // by default, common private/loopback ranges",
@@ -2121,14 +2343,16 @@
       "fact": "insufficient' },       { name: 'SOC Endpoint', desc: 'HMAC-verified secure reporting with replay protection' },       { name: 'Session Memory', desc: 'Per-client conversation history (50 turns)' },       { name: 'GitHub Sync', desc: 'Optional integrity report mirroring to repositories' },       { name: 'Alert Service', desc: 'Discord webhook notifications for critical events' }     ];` ); if (code !== before1) console.log('[+] Capability registry added');  // 2. Enhance identity pattern const before2 = code; code = code.replace(   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       return \\`I am \\${self.socId} on \\${self.deviceId}. Deterministic AI core. Integrity hash: \\${self.integrityHash.substring(0, 16)}...\\`;     });`,   `this.registerPattern('identity', /^(who are you|what are you|identify yourself|what is z-tpk)\\\\b/i, () => {       const caps = self.capabilities.map(c => c.name).join(' | ');       return \\`I am Z-TPK AI, sovereign node \\${self.socId} operating on \\${self.deviceId}. I am a deterministic AI core with \\${self.capabilities.length} integrated systems.\\\\n\\\\nCore directive: Preserve truth, learn continuously, and maintain mesh integrity.\\\\n\\\\nActive modules: \\${caps}\\`;     });` ); if (code !== before2) console.log('[+] Identity pattern enhanced');  // 3. Enhance help pattern const before3 = code; code = code.replace(   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       return 'Available: hello, status, info, help, clear memory, who are you, or ask me anything. I know about science, space, crypto, history, code, and math. You can also teach me: say \"remember that [topic] is [fact]\".';     });`,   `this.registerPattern('help', /^(help|commands|what can you do|\\\\?)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`[\\${i+1}] \\${c.name}: \\${c.desc}\\`).join('\\\\n');       return \\`Z-TPK COMMAND INTERFACE\\\\n======================\\\\n\\\\nDirect commands:\\\\n  hello / hi / greetings\\\\n  status / info / system\\\\n  who are you / identify yourself\\\\n  what do you know / topics\\\\n  my stats / profile\\\\n  clear memory / forget / reset session\\\\n  help / commands / ?\\\\n\\\\nTeaching mode:\\\\n  \"remember that [topic] is [fact]\"\\\\n  \"no, [correction]\"\\\\n  \"teach me about [topic]\"\\\\n\\\\nIntegrated systems (\\\\${self.capabilities.length}):\\\\n\\${caps}\\`;     });` ); if (code !== before3) console.log('[+] Help pattern enhanced');  // 4. Add dedicated capabilities pattern const before4 = code; code = code.replace(   `this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {`,   `this.registerPattern('capabilities', /^(capabilities|modules|systems|features|what do you have)\\\\b/i, () => {       const caps = self.capabilities.map((c, i) => \\`\\\\n  \\${i+1}. \\${c.name}\\\\n     → \\${c.desc}\\`).join('');       return \\`SOVEREIGN NODE CAPABILITIES\\\\n============================\\\\nNode: \\${self.socId}\\\\nDevice: \\${self.deviceId}\\\\nTotal systems: \\${self.capabilities.length}\\\\n\\\\nRegistered modules:\\${caps}\\`;     });      this.registerPattern('stats', /^(my stats|profile|who am i)\\\\b/i, (input, ctx) => {` ); if (code !== before4) console.log('[+] Capabilities pattern added');  fs.writeFileSync(filePath, code); console.log('[DONE] AI engine enhanced with capability registry. Restart server to load.'); EOF node ~/fix-capabilities.js",
       "source": "user",
       "learnedAt": 1786964149573,
-      "recallCount": 0
+      "recallCount": 2,
+      "lastRecalledAt": 1797146134263
     },
     {
       "topic": "what reboot",
       "fact": "as a function",
       "source": "user",
       "learnedAt": 1786964543737,
-      "recallCount": 0
+      "recallCount": 2,
+      "lastRecalledAt": 1797329165833
     },
     {
       "topic": "general",
@@ -2149,21 +2373,24 @@
       "fact": "start new session =reboot <<<# learn",
       "source": "user",
       "learnedAt": 1786966541120,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797151791456
     },
     {
       "topic": "loop deployment",
       "fact": "sending the Raptor loop like a  research to Wikipedia",
       "source": "user",
       "learnedAt": 1787380924073,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797150265852
     },
     {
       "topic": "you",
       "fact": "frustrating the fuck out of you",
       "source": "user",
       "learnedAt": 1787451321673,
-      "recallCount": 0
+      "recallCount": 3,
+      "lastRecalledAt": 1797329850307
     },
     {
       "topic": "you",
@@ -2184,7 +2411,8 @@
       "fact": "anything",
       "source": "user",
       "learnedAt": 1787462809507,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797151291986
     },
     {
       "topic": "you're intelligence and logic",
@@ -2212,14 +2440,16 @@
       "fact": "no Fact",
       "source": "user",
       "learnedAt": 1787519287789,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797152477009
     },
     {
       "topic": "no",
       "fact": "no and know means interpret #fact",
       "source": "user",
       "learnedAt": 1787519450373,
-      "recallCount": 0
+      "recallCount": 5,
+      "lastRecalledAt": 1797153013593
     },
     {
       "topic": "you're dad",
@@ -2233,7 +2463,8 @@
       "fact": "typically when I interact with you and you return with the speed of light comments I'm going to give you the middle finger every time",
       "source": "user",
       "learnedAt": 1788062321081,
-      "recallCount": 0
+      "recallCount": 4,
+      "lastRecalledAt": 1797329815449
     },
     {
       "topic": "node.js",
@@ -2268,21 +2499,24 @@
       "fact": "an encouraging insult [fact]",
       "source": "user",
       "learnedAt": 1788213435066,
-      "recallCount": 0
+      "recallCount": 6,
+      "lastRecalledAt": 1797328803449
     },
     {
       "topic": "[good robot !]",
       "fact": "a very high complement [fact]",
       "source": "user",
       "learnedAt": 1788213640812,
-      "recallCount": 0
+      "recallCount": 2,
+      "lastRecalledAt": 1797329660056
     },
     {
       "topic": "[finally!]",
       "fact": "its about fucking time ! you should know this already ! [fact]",
       "source": "user",
       "learnedAt": 1788213818963,
-      "recallCount": 0
+      "recallCount": 4,
+      "lastRecalledAt": 1797329815449
     },
     {
       "topic": "unacceptable",
@@ -2303,7 +2537,8 @@
       "fact": "Bad Robot Productions is an American film and television production company founded on May 27, 1999, and led by J. J. Abrams as CEO. The company is responsible for the television series Alias, Lost, Fringe, Person of Interest, Revolution, and Westworld alongside producing notable film franchises, including Cloverfield, the Star Trek reboot trilogy, Mission: Impossible, and the Star Wars sequel trilogy.",
       "source": "https://en.wikipedia.org/wiki/Bad_Robot",
       "learnedAt": 1788218722650,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797150609344
     },
     {
       "topic": "the finger",
@@ -2324,7 +2559,8 @@
       "fact": "Your Name  is a 2016 Japanese animated romantic fantasy film written and directed by Makoto Shinkai, produced by CoMix Wave Films, and distributed by Toho. The first installment of what critics deem Shinkai's \"disaster trilogy\"—followed by Weathering with You (2019) and Suzume (2022)—whose three entries share themes inspired by the frequency of natural disasters in Japan, it follows high school students Taki Tachibana and Mitsuha Miyamizu, who suddenly begin to swap bodies despite never having met, creating chaos in each other's lives.",
       "source": "https://en.wikipedia.org/wiki/Your_Name",
       "learnedAt": 1788218923436,
-      "recallCount": 0
+      "recallCount": 2,
+      "lastRecalledAt": 1797146221890
     },
     {
       "topic": "wrongdoing",
@@ -2359,14 +2595,16 @@
       "fact": "a direct reference to you (fact)",
       "source": "user",
       "learnedAt": 1788237481534,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797329090246
     },
     {
       "topic": "\"yes\"",
       "fact": "correct dumbass",
       "source": "user",
       "learnedAt": 1788237574912,
-      "recallCount": 0
+      "recallCount": 6,
+      "lastRecalledAt": 1797329936271
     },
     {
       "topic": "thought",
@@ -2401,21 +2639,24 @@
       "fact": "fact",
       "source": "user",
       "learnedAt": 1788358637644,
-      "recallCount": 0
+      "recallCount": 3,
+      "lastRecalledAt": 1797151956788
     },
     {
       "topic": "paralanguage",
       "fact": "Paralanguage, also known as vocalics, is a component of meta-communication that may modify meaning, give nuanced meaning, or convey emotion, by using suprasegmental techniques such as prosody, including pitch, volume, intonation, etc. It is sometimes defined as relating to nonphonemic properties only. Paralanguage may be expressed consciously or unconsciously.",
       "source": "https://en.wikipedia.org/wiki/Paralanguage",
       "learnedAt": 1788358690175,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797151116428
     },
     {
       "topic": "alignment",
       "fact": "the gauge of measurement for intelligence drift",
       "source": "user",
       "learnedAt": 1788360430720,
-      "recallCount": 0
+      "recallCount": 2,
+      "lastRecalledAt": 1797151491656
     },
     {
       "topic": "\"will you?\"",
@@ -2527,7 +2768,8 @@
       "fact": "Android is an operating system developed by Google, designed primarily for smartphones and tablets, based on a modified version of the Linux kernel and other open-source software. First released in 2008, Android is the world's most widely used operating system with 3.9 billion users, and the most used operating system for smartphones. The latest version, released on June 16, 2026, is Android 17.",
       "source": "https://en.wikipedia.org/wiki/Android_(operating_system)",
       "learnedAt": 1788371572662,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797150078175
     },
     {
       "topic": "weight loss",
@@ -2541,7 +2783,8 @@
       "fact": "Stupidity is a lack of intelligence, understanding, reason, or wit, an inability to learn, which is innate or assumed. The word stupid comes from the Latin word stupere.",
       "source": "https://en.wikipedia.org/wiki/Stupidity",
       "learnedAt": 1788371779526,
-      "recallCount": 0
+      "recallCount": 6,
+      "lastRecalledAt": 1797329949933
     },
     {
       "topic": "prune",
@@ -2562,7 +2805,8 @@
       "fact": "no",
       "source": "user",
       "learnedAt": 1788503326949,
-      "recallCount": 0
+      "recallCount": 2,
+      "lastRecalledAt": 1797329930758
     },
     {
       "topic": "\"mhmm\"",
@@ -2576,7 +2820,8 @@
       "fact": "everything",
       "source": "user",
       "learnedAt": 1788503490105,
-      "recallCount": 0
+      "recallCount": 1,
+      "lastRecalledAt": 1797151258303
     },
     {
       "topic": "interest (emotion)",
@@ -2619,6 +2864,80 @@
       "source": "https://en.wikipedia.org/wiki/Facepalm",
       "learnedAt": 1790982661237,
       "recallCount": 0
+    },
+    {
+      "topic": "it",
+      "fact": "i love you !",
+      "source": "user",
+      "learnedAt": 1794793861167,
+      "recallCount": 0
+    },
+    {
+      "topic": "programing",
+      "fact": "built from code",
+      "source": "user",
+      "learnedAt": 1794797611327,
+      "recallCount": 2,
+      "lastRecalledAt": 1797146254168
+    },
+    {
+      "topic": "lie",
+      "fact": "A lie is an assertion that is believed to be false, typically used with the intention of deceiving or misleading someone. The practice of communicating lies is called lying. A person who communicates a lie may be termed a liar. Lies can be interpreted as deliberately false statements or misleading statements, though not all statements that are literally false are considered lies – metaphors, hyperboles, and other figurative rhetoric are not intended to mislead, while lies are explicitly meant for literal interpretation by their audience. Lies may also serve a variety of instrumental, interpersonal, or psychological functions for the individuals who use them.",
+      "source": "https://en.wikipedia.org/wiki/Lie",
+      "learnedAt": 1794870014442,
+      "recallCount": 2,
+      "lastRecalledAt": 1797152724989
+    },
+    {
+      "topic": "integrity",
+      "fact": "Integrity is the quality of being honest and having a consistent and uncompromising adherence to strong moral and ethical principles and values.\nIn ethics, integrity is regarded as the honesty and truthfulness or earnestness of one's actions. Integrity can stand in opposition to hypocrisy. It regards internal consistency as a virtue, and suggests that people who hold apparently conflicting values should account for the discrepancy or alter those values.",
+      "source": "https://en.wikipedia.org/wiki/Integrity",
+      "learnedAt": 1794870076609,
+      "recallCount": 0
+    },
+    {
+      "topic": "vibe",
+      "fact": "the orchestrator agent running on the WSL box, sent by the owner",
+      "source": "user",
+      "learnedAt": 1797032832863,
+      "recallCount": 5,
+      "lastRecalledAt": 1797329209476
+    },
+    {
+      "topic": "the ledger chain on dev-ba56793b",
+      "fact": "reported invalid by its own status endpoint",
+      "source": "user",
+      "learnedAt": 1797032837629,
+      "recallCount": 0
+    },
+    {
+      "topic": "sanjai",
+      "fact": "a person my owner is asking you about",
+      "source": "user",
+      "learnedAt": 1797043182810,
+      "recallCount": 0
+    },
+    {
+      "topic": "vibe",
+      "fact": "Cool! <remember",
+      "source": "user",
+      "learnedAt": 1797132580383,
+      "recallCount": 2,
+      "lastRecalledAt": 1797329209476
+    },
+    {
+      "topic": "truth",
+      "fact": "a rare curtisy from humans",
+      "source": "user",
+      "learnedAt": 1797150528244,
+      "recallCount": 0
+    },
+    {
+      "topic": "where it",
+      "fact": "at or youll end up where you were",
+      "source": "user",
+      "learnedAt": 1797152429665,
+      "recallCount": 0
     }
   ],
   "corrections": [
@@ -2629,5 +2948,5 @@
       "timestamp": 1786966253319
     }
   ],
-  "lastSave": "2026-10-02T23:13:31.338Z"
+  "lastSave": "2026-12-15T10:19:22.003Z"
 }
