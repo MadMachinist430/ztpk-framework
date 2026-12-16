@@ -51,7 +51,7 @@ function logEvent(evt) {
 
 function attach(server, nodeInfo = {}) {
   const wss = new WebSocket.Server({ noServer: true });
-  const TOKEN = watchword();
+  const WATCHWORD = watchword();
   const agents = new Map(); // ws -> {fp, role, since}
 
   server.on('upgrade', (req, socket, head) => {
