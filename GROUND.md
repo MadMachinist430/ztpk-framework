@@ -38,6 +38,26 @@ cheap.
 ## LAST_CONSOLIDATED: 2026-12-16T17:05:00Z (scheduled sweep #3)
 
 ### Sweep #3 (17:05Z)
+- SECURITY SCRUB (owner order, angry and right): LAN IPs were in 8
+  tracked files incl. skills mirror + ztpk-brain.json — scrubbed to
+  placeholders (FORTRESS-LAN/LAN-NODE-B/LAN-GATEWAY), pushed. No MACs
+  found. HISTORY STILL CONTAMINATED — filter-repo + force-push offered,
+  owner ruling pending. New convention: real addresses NEVER in repo;
+  they live in gitignored ubuntu/mesh-nodes.local.json (heartbeat
+  prefers it; canonical registry keeps placeholders). .gitignore
+  rewritten from base64-era one-liner to plain text + local/watchword
+  entries. node_modules (4114 files) still tracked — junk cleanup
+  parked pending owner.
+- FORTRESS BACK ONLINE at new DHCP lease (.152; .173 dead). sshd 8022
+  + ZTPK server 3000 both live, verified; heartbeat probe HIT 94ms.
+  Heartbeat loop restarted as managed process (post-reap park ended).
+- PHONE VIBE DIAGNOSIS (read-only SSH): NO Vibe CLI on phone at all —
+  no ~/.vibe, no binary, no uv/pip package, no Vibe app in this
+  Android profile (work-profile invisible from Termux). The "vibe cli
+  issues" were a missing install, not auth rot. Owner running
+  pip install himself; desk monitoring. Desk-side Vibe auth verified
+  healthy (OIDC fresh, model path proven end-to-end; boot-time
+  AccountGatewayUnavailable is a cosmetic status-fetch race).
 - REA HARNESS BUILT (owner order "use it like REA"): audited morluto/rea
   (cloned read-only ~/tools/reference/rea), pattern ported desk-native:
   ~/tools/ghidra-harness (Ghidra headless wrapper, JSON dumps, hash cache,
