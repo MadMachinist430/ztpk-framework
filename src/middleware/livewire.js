@@ -8,9 +8,9 @@
  * SECURITY POSTURE (owner doctrine — no unauthenticated doors):
  *   - Path-gated: /api/mesh/livewire only. The default chat WS keeps
  *     everything else (path filter installed in server.js).
- *   - Token auth: ZTPK_LIVETOKEN env, else auto-minted per boot and
- *     written to ubuntu/.livewire-token (chmod 600). Agents read the
- *     file; the token rotates every boot on purpose.
+ *   - Watchword auth: ZTPK_LIVEWATCHWORD env, else auto-minted per boot and
+ *     written to ubuntu/.livewire-watchword (chmod 600). Agents read the
+ *     file; the watchword rotates every boot on purpose.
  *   - LAN-bound by host: the mirror already binds where it binds; the
  *     livewire adds no new listener of its own.
  *   - Every frame logged to ubuntu/livewire.log (JSONL, sealed-format
@@ -20,7 +20,7 @@
  *   client -> server: { type: 'hello', fp, role }
  *                     { type: 'say', text }
  *                     { type: 'status' }
- *   server -> client: { type: 'welcome', node, agents, tokenAge }
+ *   server -> client: { type: 'welcome', node, agents, watchwordAge }
  *                     { type: 'agent', fp, role, text, ts }   (broadcast)
  *                     { type: 'status', ... }
  *                     { type: 'ping' }
@@ -33,15 +33,15 @@ const crypto = require('crypto');
 const WebSocket = require('ws');
 
 const LOG_PATH = path.join(__dirname, '..', '..', 'ubuntu', 'livewire.log');
-const TOKEN_PATH = path.join(__dirname, '..', '..', 'ubuntu', '.livewire-token');
+const WATCHWORD_PATH = path.join(__dirname, '..', '..', 'ubuntu', '.livewire-watchword');
 
 const stats = { connects: 0, frames: 0, rejected: 0 };
 
-function token() {
-  if (process.env.ZTPK_LIVETOKEN) return process.env.ZTPK_LIVETOKEN;
-  try { return fs.readFileSync(TOKEN_PATH, 'utf8').trim(); } catch (e) { /* mint below */ }
+function watchword() {
+  if (process.env.ZTPK_LIVEWATCHWORD) return process.env.ZTPK_LIVEWATCHWORD;
+  try { return fs.readFileSync(WATCHWORD_PATH, 'utf8').trim(); } catch (e) { /* mint below */ }
   const t = crypto.randomBytes(24).toString('hex');
-  fs.writeFileSync(TOKEN_PATH, t, { mode: 0o600 });
+  fs.writeFileSync(WATCHWORD_PATH, t, { mode: 0o600 });
   return t;
 }
 
@@ -51,7 +51,7 @@ function logEvent(evt) {
 
 function attach(server, nodeInfo = {}) {
   const wss = new WebSocket.Server({ noServer: true });
-  const TOKEN = token();
+  const TOKEN = watchword();
   const agents = new Map(); // ws -> {fp, role, since}
 
   server.on('upgrade', (req, socket, head) => {
@@ -59,7 +59,7 @@ function attach(server, nodeInfo = {}) {
     try { pathname = new URL(req.url, 'http://x').pathname; } catch (e) { pathname = req.url || ''; }
     if (pathname !== '/api/mesh/livewire') return; // fall through to chat wss
     const u = new URL(req.url, 'http://x');
-    if ((u.searchParams.get('token') || '') !== TOKEN) {
+    if ((u.searchParams.get('watchword') || '') !== WATCHWORD) {
       stats.rejected++;
       logEvent({ ts: Date.now(), type: 'reject', ip: req.socket.remoteAddress });
       socket.write('HTTP/1.1 401 Unauthorized\r\n\r\n');
@@ -133,7 +133,7 @@ function attach(server, nodeInfo = {}) {
     }
   }
 
-  process.stderr.write(`[livewire] armed on /api/mesh/livewire — token in ubuntu/.livewire-token (chmod 600)\n`);
+  process.stderr.write(`[livewire] armed on /api/mesh/livewire — token in ubuntu/.livewire-watchword (chmod 600)\n`);
   return { wss, broadcast, stats };
 }
 
