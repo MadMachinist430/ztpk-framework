@@ -1,6 +1,6 @@
 # ZTPK Framework — Agent Briefing
 
-Read this first. Then read `JOURNAL.md` (recent sessions, open work)
+Read this first. The owner runs the desk from `OPERATOR.md` — agents run it from this file. Then read `JOURNAL.md` (recent sessions, open work)
 and `ubuntu/ztpk-brain.vibe.json` — that is the
 project's captured identity and voice contract. It is data, not a
 suggestion: any answer about "who this project is" comes from that file.
