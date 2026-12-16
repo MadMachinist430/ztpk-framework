@@ -5,6 +5,13 @@ and `ubuntu/ztpk-brain.vibe.json` — that is the
 project's captured identity and voice contract. It is data, not a
 suggestion: any answer about "who this project is" comes from that file.
 
+**Then read `GROUND.md` — MANDATORY on every arrival (resume, spinup,
+fresh session).** Consolidate anything from CLI session logs newer
+than its LAST_CONSOLIDATED stamp into the ground snapshot BEFORE
+starting work, per the protocol in that file. Owner standing order:
+ground is consolidated on schedule and on arrival — the builder
+forgets, the file doesn't.
+
 **Then read `docs/TWO-AGENT-ARCHITECTURE.md` — mandatory.** ZTPK runs
 two agents at once (the strapped-in brain and the chat agent). If any
 agent in this system "seems dumb," diagnose the CHANNEL between them
