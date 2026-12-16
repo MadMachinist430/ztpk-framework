@@ -34,6 +34,7 @@ const WebSocket = require('ws');
 
 const LOG_PATH = path.join(__dirname, '..', '..', 'ubuntu', 'livewire.log');
 const WATCHWORD_PATH = path.join(__dirname, '..', '..', 'ubuntu', '.livewire-watchword');
+const OFF_FLAG = path.join(__dirname, '..', '..', 'ubuntu', '.livewire-off');
 
 const stats = { connects: 0, frames: 0, rejected: 0 };
 
@@ -49,6 +50,23 @@ function logEvent(evt) {
   try { fs.appendFileSync(LOG_PATH, JSON.stringify(evt) + '\n'); } catch (e) { /* never crash the door */ }
 }
 
+/* Owner kill-switch: the OFF flag file is checked on EVERY upgrade, so
+ * `touch ubuntu/.livewire-off` darkens the wire without a restart and
+ * `rm` re-lights it. SIGUSR2 flips it too. Default = ON. */
+function isEnabled() { return !fs.existsSync(OFF_FLAG); }
+function setEnabled(on) {
+  try {
+    if (on) fs.rmSync(OFF_FLAG, { force: true });
+    else fs.writeFileSync(OFF_FLAG, `livewire darkened ${new Date().toISOString()}\n`);
+  } catch (e) { return false; }
+  return true;
+}
+process.on('SIGUSR2', () => {
+  const now = isEnabled();
+  setEnabled(!now);
+  process.stderr.write(`[livewire] SIGUSR2 toggle -> ${!now ? 'ON' : 'OFF'}\n`);
+});
+
 function attach(server, nodeInfo = {}) {
   const wss = new WebSocket.Server({ noServer: true });
   const WATCHWORD = watchword();
@@ -58,6 +76,13 @@ function attach(server, nodeInfo = {}) {
     let pathname = '';
     try { pathname = new URL(req.url, 'http://x').pathname; } catch (e) { pathname = req.url || ''; }
     if (pathname !== '/api/mesh/livewire') return; // fall through to chat wss
+    if (!isEnabled()) {
+      stats.rejected++;
+      logEvent({ ts: Date.now(), type: 'darkened', ip: req.socket.remoteAddress });
+      socket.write('HTTP/1.1 503 Service Unavailable\r\n\r\n');
+      socket.destroy();
+      return;
+    }
     const u = new URL(req.url, 'http://x');
     if ((u.searchParams.get('watchword') || '') !== WATCHWORD) {
       stats.rejected++;
