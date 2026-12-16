@@ -20,7 +20,7 @@
       "role": "sovereign-node",
       "agent": "ztpk-fortress",
       "status": "dormant",
-      "note": "Termux phone, 13+GB kit, brain archive. READ/COPY/BACKUP ONLY per standing orders. A listener here requires owner ruling."
+      "note": "Termux phone, 13+GB kit, brain archive. READ/COPY/BACKUP ONLY per standing orders. A listener here requires owner ruling. Probe history: TIMEOUT, then EHOSTUNREACH at 2026-12-16T02:24Z (route failure or drop-off — router ALPHA proposal, watch 2-3 cycles before any status change)."
     },
     {
       "id": "GATEWAY",
@@ -38,7 +38,7 @@
       "role": "windows-host",
       "agent": null,
       "status": "passive",
-      "note": "Windows host under WSL2. Probe target, not a mesh member."
+      "note": "Windows host under WSL2. Probe target, not a mesh member. TIMEOUT across 6+ consecutive beats as of 2026-12-16 — asleep, off, or 443 filtered (router ALPHA proposal adopted)."
     }
   ]
 }
