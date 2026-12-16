@@ -35,7 +35,19 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-16T03:55:00Z (scheduled sweep #1, loop 1d047d9c)
+## LAST_CONSOLIDATED: 2026-12-16T04:30:00Z (scheduled sweep #2)
+
+### Sweep #2 (04:30Z)
+- Runtime reaped by app-server restart (mirror + ollama + heartbeat
+  loop all orphaned) — restacked as managed processes: mirror
+  process-218cded3fa66-f5c9b5d726c1ef48fba75267, ollama
+  process-218cded3fa66-2983403d90d074f23049f220. HTTP 200 verified.
+- OWNER RAN test:all — test:ai failed: one-liner predates the async
+  engine seam. FIXED in package.json (await + exit code). Suite green:
+  Crypto PASS, Ledger PASS, AI PASS. Lesson on record: package.json
+  test scripts must survive async generateResponse.
+- Heartbeat loop NOT yet restarted post-reap (runs 300s beats;
+  restart on owner request or next session).
 
 ### Sweep #1 findings (03:55Z — only the live session moved since 03:10Z)
 - PROVIDER SEAM BUILT, NOT FULLY VERIFIED: src/core/provider.js

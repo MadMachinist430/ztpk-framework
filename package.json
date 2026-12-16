@@ -7,7 +7,7 @@
     "start": "node src/server.js",
     "test:crypto": "node -e \"const c=require('./src/storage/crypto'); const k=c.generateKey(); const e=c.encrypt(k,'test'); console.log('Crypto:', c.decrypt(k,e)==='test'?'PASS':'FAIL')\"",
     "test:ledger": "node -e \"const L=require('./src/storage/ledger'); const l=new L('test.chain'); l.addEntry('t1'); l.addEntry('t2'); console.log('Ledger:', l.verifyChain().valid?'PASS':'FAIL'); require('fs').unlinkSync('test.chain')\"",
-    "test:ai": "node -e \"const AI=require('./src/core/ai-engine'); const ai=new AI({socId:'S',deviceId:'D',passphrase:'P'}); console.log('AI:', ai.generateResponse('hello').text.includes('Greetings')?'PASS':'FAIL')\"",
+    "test:ai": "node -e \"const AI=require('./src/core/ai-engine'); const ai=new AI({socId:'S',deviceId:'D',passphrase:'P'}); ai.generateResponse('hello').then(r=>{console.log('AI:', r && r.text && r.text.includes('Greetings')?'PASS':'FAIL'); process.exit(r && r.text && r.text.includes('Greetings')?0:1)})\"",
     "test:all": "npm run test:crypto && npm run test:ledger && npm run test:ai"
   },
   "dependencies": {
