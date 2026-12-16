@@ -119,7 +119,12 @@ cheap.
 ### Still open (dated)
 - Fortress listener (the second neuron) — owner ruling required.
 - Ledger federation + fork rebuild — owner ruling required.
-- src/core/provider.js — model engine seam (Ollama first): nerve has
+- src/core/provider.js — WIRED AND VERIFIED 2026-12-16 04:00Z: engine answers
+  through the one door (SOURCE: engine, memory woven, scrub+ledger
+  apply). Mirror restarted with ZTPK_PROVIDER=ollama. Remaining: keep
+  serve alive (managed process); knowledge/teaching matcher bugs
+  (over-accept) still on the books.
+- OLD-SEAM-NOTE (resolved):
   knowledge, reasoning ceiling still deterministic core.
 - subjectKey() from recall-fix.js → candidate improvement to
   searchLearned() — deliberate future edit.
