@@ -35,7 +35,27 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-16T04:30:00Z (scheduled sweep #2)
+## LAST_CONSOLIDATED: 2026-12-16T17:05:00Z (scheduled sweep #3)
+
+### Sweep #3 (17:05Z)
+- OWNER AUTHORED DOCTRINE: owner pushed 82163b7 himself —
+  ubuntu/BOUNDARY.md, "the boundary is the review — judgment was
+  moved into the pipeline, not applied after generation." One-file
+  manifesto covering capture spec, constrained edge models, the
+  bridge, the ledger, and the operational guardrails (validate-then-
+  swap SIGHUP, livewire kill-switch/SIGUSR2, per-boot watchword,
+  fortress archive as timeline). Own words, own push. No agent action
+  needed — it is doctrine, appended to ground permanently.
+- Rebase+push CONFIRMED: local commits rebased cleanly onto
+  82163b7; origin/main now at 946c5cc (async test:ai fix + sweep #2
+  GROUND update + BOUNDARY.md, all stacked). Working tree clean.
+- Runtime verified alive at sweep time: mirror HTTP 200 :3000,
+  ollama process alive. Heartbeat loop still not restarted (owner
+  request / next session).
+- Log scan 04:30Z→17:05Z: one stray session (37cdcb3b, "cd /dev"
+  probe only, no work performed). Nothing else to consolidate.
+
+## Previous marker: 2026-12-16T04:30:00Z (scheduled sweep #2)
 
 ### Sweep #2 (04:30Z)
 - Runtime reaped by app-server restart (mirror + ollama + heartbeat
