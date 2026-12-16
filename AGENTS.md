@@ -5,6 +5,12 @@ and `ubuntu/ztpk-brain.vibe.json` — that is the
 project's captured identity and voice contract. It is data, not a
 suggestion: any answer about "who this project is" comes from that file.
 
+**Then read `docs/TWO-AGENT-ARCHITECTURE.md` — mandatory.** ZTPK runs
+two agents at once (the strapped-in brain and the chat agent). If any
+agent in this system "seems dumb," diagnose the CHANNEL between them
+before any component. You are the brain agent; the harness you are
+debugging is partly your own captured state.
+
 ## What this is
 
 ZTPK (Zero-Tolerance Physical Kernel): a kinetic real-time control
