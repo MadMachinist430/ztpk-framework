@@ -1,6 +1,7 @@
 # ZTPK Framework — Agent Briefing
 
-Read this first. Then read `ubuntu/ztpk-brain.vibe.json` — that is the
+Read this first. Then read `JOURNAL.md` (recent sessions, open work)
+and `ubuntu/ztpk-brain.vibe.json` — that is the
 project's captured identity and voice contract. It is data, not a
 suggestion: any answer about "who this project is" comes from that file.
 
@@ -51,6 +52,10 @@ never break the bridge to fix a canonical problem.
    brain file, not by re-deriving personality from scratch.
 
 ## Operational notes
+
+- Cross-session continuity: you have NO native memory between sessions.
+  The relay is JOURNAL.md — read it on arrival, append your session's
+  entry before you finish. Never assume a previous agent's context.
 
 - Repo history has been re-synced at least twice; trust committed state
   over chat recollection, and prefer `git log` over memory.
