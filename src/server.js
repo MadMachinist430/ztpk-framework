@@ -596,7 +596,20 @@ const server = http.createServer((req, res) => {
   res.end('Z-TPK Sovereign Node');
 });
 
-const wss = new WebSocket.Server({ server });
+// Nyx livewire: agent-service live channel, path-gated. Installed
+// BEFORE the chat wss so the upgrade router can split paths — the
+// chat WS keeps every other path untouched.
+const livewire = require('./middleware/livewire');
+const livewireBus = livewire.attach(server, {
+  id: DEVICE_ID, soc: SOC_ID, role: 'desk-mirror', agent: 'ztpk',
+});
+const wss = new WebSocket.Server({ noServer: true });
+server.on('upgrade', (req, socket, head) => {
+  let pathname = '';
+  try { pathname = new URL(req.url, 'http://x').pathname; } catch (e) { pathname = req.url || ''; }
+  if (pathname === '/api/mesh/livewire') return; // handled by livewire's own upgrade listener
+  wss.handleUpgrade(req, socket, head, ws => wss.emit('connection', ws, req));
+});
 
 wss.on('connection', (ws, req) => {
   const clientIp = req.socket.remoteAddress;
