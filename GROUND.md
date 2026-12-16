@@ -35,7 +35,30 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-16T02:45:00Z (session ed8fce0e)
+## LAST_CONSOLIDATED: 2026-12-16T03:10:00Z (first full sweep, 18 sessions 12-11→12-16)
+
+### First-sweep findings (2026-12-16, ground-sweeper subagent)
+- ztpk-brain.js (361 lines) is BENCH-ONLY — the brain file the owner
+  keeps naming is not in any repo. HIGHEST-PRIORITY salvage candidate.
+- ~/soc-v4/ (rebuilt SOC V4 server + client + binding test) is outside
+  every repo. Unversioned.
+- ~/.local/bin/voice2text + whisper.cpp build: whisper source in /tmp
+  (volatile); binary + model unversioned.
+- ~/return-fire-for-kimi.txt unversioned; Kimi rebuttal never confirmed.
+- context.md GHOST: owner believes a context.md exists on the box; it
+  does not. His memory outlives the filesystem — treat owner-stated
+  state as a lead, verify against disk.
+- Bench ztpk-brain.json / chat-server.js / ztpk-brain.vibe.json differ
+  from restore copies — canonicality unresolved (owner ruling).
+- Untracked junk in canonical repo (heredoc/ANSI debris: '033[0m033[1',
+  'PYEOF', 'for', 'if', 'import', 'license ') — cleanup candidate,
+  read-first rule applies.
+- demo-runner subagent (mesh roll-call + ledger forgery test) was
+  CANCELLED mid-run on 12-11 — never delivered.
+- Two prior sessions built network servers and were shut down hard by
+  owner (security-first doctrine). Now codified; do not relitigate.
+- Platform instability (WSL, auth, clipboard) cost whole days; the
+  clipboard workaround = giant pastes as transport.
 
 ## GROUND SNAPSHOT (cumulative state of the build)
 
