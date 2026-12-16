@@ -38,6 +38,13 @@ cheap.
 ## LAST_CONSOLIDATED: 2026-12-16T17:05:00Z (scheduled sweep #3)
 
 ### Sweep #3 (17:05Z)
+- SUPERPOWERS PORTED (owner order): audited obra/superpowers (cloned
+  read-only at ~/tools/reference/superpowers), blueprint in
+  docs/SUPERPOWERS-BLUEPRINT.md, four desk skills live at user scope
+  ~/.vibe/skills/ (desk-verification, desk-systematic-debugging,
+  desk-subagent-tasks, desk-ground-arrival), mirrored in
+  docs/skills-desk/. Commit 300553d pushed. Active this session only
+  after /reload or next session start.
 - OWNER AUTHORED DOCTRINE: owner pushed 82163b7 himself —
   ubuntu/BOUNDARY.md, "the boundary is the review — judgment was
   moved into the pipeline, not applied after generation." One-file
