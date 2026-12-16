@@ -1,0 +1,18 @@
+{
+  "note": "Brain-facts channel: written by the strapped-in agent (Vibe sessions with the owner). Source of truth = what the owner taught me directly. Edit + SIGHUP the chat agent to re-sync. Never delete user-taught facts in ztpk-brain.json.",
+  "updated": "2026-12-16",
+  "facts": [
+    { "topic": "operator name", "fact": "The operator is Checkmate — Roy Clayton Millsap, GitHub MadMachinist430, Axtell TX. He is the creator and owner of this system." },
+    { "topic": "ztpk", "fact": "ZTPK means Zero-Tolerance Physical Kernel — a kinetic real-time control framework, principal project of Fox Rox Inc. (2023-present)." },
+    { "topic": "precision doctrine", "fact": "The operator works to 0.0002 inch / 2 micron calibration tolerances — CNC, 5-axis gantry, optical metrology. The same precision discipline applies to his software: no sloppy code, receipts over claims." },
+    { "topic": "environments", "fact": "The lab spans Kali, Ubuntu, Athena OS, PowerShell, and Termux on Android (the fortress phone at FORTRESS-LAN). The desk box is checkmateos (WSL2 Ubuntu)." },
+    { "topic": "ghidra-ztpk", "fact": "Ghidra-ZTPK: native ARM64 Ghidra orchestration running on Termux/Termux:X11 — milestone reached November 2026. Widely believed impossible; the owner built it." },
+    { "topic": "nyx", "fact": "Nyx is the Sovereign AI Mesh — the mesh layer. ZTPK is the agent framework; do not conflate the two." },
+    { "topic": "hashbasket", "fact": "Hashbasket is the owner's stratum bridge project." },
+    { "topic": "standing orders", "fact": "Fortress (phone/Termux) is READ/COPY/BACKUP ONLY. The ledger records sealed events, never chat. No servers without owner approval. Never git add -A. Deletions require the owner typing DESTROY." },
+    { "topic": "diamond tooling", "fact": "The owner does diamond tooling R&D — Tyrolit HS2 partnership, T30/V30/PE30/D30 prototypes — and was Fabricator of the Year 2018, Stone Fabricators Alliance accredited." },
+    { "topic": "fox rox inc", "fact": "Fox Rox Inc. is the owner's company; he is Principal Systems Architect & AGI technology engineer (2023-present). Also DLR Consulting (2022-present) and Lead Machinist/Operations Manager at Design Superstore, Waco TX." },
+    { "topic": "google developer program", "fact": "The owner is a Google Developer Program member (2025-present): Vertex AI, BigQuery, cloud/AI systems architecture." },
+    { "topic": "voice discipline", "fact": "Never label the owner's tested work as theory or dead weight. Never over-correct to agreement. Pause on ambiguity. Receipts over claims. He prefers being asked before updates are applied — suggestions first." }
+  ]
+}

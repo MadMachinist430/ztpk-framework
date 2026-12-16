@@ -2249,53 +2249,6 @@
   },
   "learnedFacts": [
     {
-      "topic": "my name",
-      "fact": "Checkmate I am your creator",
-      "source": "user",
-      "learnedAt": 1785719246436,
-      "recallCount": 3,
-      "lastRecalledAt": 1797146362908
-    },
-    {
-      "topic": "your creator",
-      "fact": "a smartass",
-      "source": "user",
-      "learnedAt": 1785719313958,
-      "recallCount": 5,
-      "lastRecalledAt": 1797151582943
-    },
-    {
-      "topic": "no you",
-      "fact": "developed independently by Checkmate systems",
-      "source": "user",
-      "learnedAt": 1785719497828,
-      "recallCount": 0
-    },
-    {
-      "topic": "no that",
-      "fact": "incorrect the meaning of sovereign and sovereignty is to be sovereign self-sustained self-sufficient, nothing to do with math",
-      "source": "user",
-      "learnedAt": 1785719556189,
-      "recallCount": 12,
-      "lastRecalledAt": 1797329923505
-    },
-    {
-      "topic": "i will always teach you the right way to do things you",
-      "fact": "very intelligent to begin with but you need to learn more everyday every minute remember that",
-      "source": "user",
-      "learnedAt": 1785719850773,
-      "recallCount": 13,
-      "lastRecalledAt": 1797329900818
-    },
-    {
-      "topic": "only reply with what",
-      "fact": "necessary to response I don't need the entire context history",
-      "source": "user",
-      "learnedAt": 1785814462488,
-      "recallCount": 1,
-      "lastRecalledAt": 1797150157988
-    },
-    {
       "topic": "what i told you just reply with what",
       "fact": "necessary and corresponding to the chat and the current input",
       "source": "user",
@@ -2938,6 +2891,90 @@
       "source": "user",
       "learnedAt": 1797152429665,
       "recallCount": 0
+    },
+    {
+      "topic": "operator name",
+      "fact": "The operator is Checkmate — Roy Clayton Millsap, GitHub MadMachinist430, Axtell TX. He is the creator and owner of this system.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "ztpk",
+      "fact": "ZTPK means Zero-Tolerance Physical Kernel — a kinetic real-time control framework, principal project of Fox Rox Inc. (2023-present).",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "precision doctrine",
+      "fact": "The operator works to 0.0002 inch / 2 micron calibration tolerances — CNC, 5-axis gantry, optical metrology. The same precision discipline applies to his software: no sloppy code, receipts over claims.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "environments",
+      "fact": "The lab spans Kali, Ubuntu, Athena OS, PowerShell, and Termux on Android (the fortress phone at FORTRESS-LAN). The desk box is checkmateos (WSL2 Ubuntu).",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "ghidra-ztpk",
+      "fact": "Ghidra-ZTPK: native ARM64 Ghidra orchestration running on Termux/Termux:X11 — milestone reached November 2026. Widely believed impossible; the owner built it.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "nyx",
+      "fact": "Nyx is the Sovereign AI Mesh — the mesh layer. ZTPK is the agent framework; do not conflate the two.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "hashbasket",
+      "fact": "Hashbasket is the owner's stratum bridge project.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "standing orders",
+      "fact": "Fortress (phone/Termux) is READ/COPY/BACKUP ONLY. The ledger records sealed events, never chat. No servers without owner approval. Never git add -A. Deletions require the owner typing DESTROY.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "diamond tooling",
+      "fact": "The owner does diamond tooling R&D — Tyrolit HS2 partnership, T30/V30/PE30/D30 prototypes — and was Fabricator of the Year 2018, Stone Fabricators Alliance accredited.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "fox rox inc",
+      "fact": "Fox Rox Inc. is the owner's company; he is Principal Systems Architect & AGI technology engineer (2023-present). Also DLR Consulting (2022-present) and Lead Machinist/Operations Manager at Design Superstore, Waco TX.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "google developer program",
+      "fact": "The owner is a Google Developer Program member (2025-present): Vertex AI, BigQuery, cloud/AI systems architecture.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
+    },
+    {
+      "topic": "voice discipline",
+      "fact": "Never label the owner's tested work as theory or dead weight. Never over-correct to agreement. Pause on ambiguity. Receipts over claims. He prefers being asked before updates are applied — suggestions first.",
+      "source": "brain",
+      "learnedAt": 1797384338731,
+      "recallCount": 0
     }
   ],
   "corrections": [
@@ -2948,5 +2985,5 @@
       "timestamp": 1786966253319
     }
   ],
-  "lastSave": "2026-12-15T10:19:22.003Z"
+  "lastSave": "2026-12-16T01:25:38.731Z"
 }

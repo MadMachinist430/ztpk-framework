@@ -41,6 +41,7 @@
 const fs = require('fs');
 const path = require('path');
 const DEFAULT_STATE = path.join(__dirname, 'ztpk-brain.vibe.json');
+const DEFAULT_FACTS = path.join(__dirname, 'brain-facts.json');
 const EXPECTED_FORMAT = 'ztpk-brain/1';
 
 /* ------------------------------------------------------------------ */
@@ -55,7 +56,16 @@ const stats = {
   identityHits: 0,
   reloads: 0,
   reloadFailures: 0,
+  factsSynced: 0,      // lifetime count of facts pushed/updated into the learning engine
+  factsSyncAdds: 0,
+  factsSyncUpdates: 0,
+  lastFactsSync: null,
 };
+
+/* The armed engine + facts path, kept so a SIGHUP state swap can also
+ * re-sync facts without install() running twice (idempotence guard). */
+let armedEngine = null;
+let armedFactsPath = null;
 
 /* ------------------------------------------------------------------ */
 /* State loading                                                      */
@@ -103,6 +113,18 @@ function swapState(statePath) {
   const next = loadValidated(statePath || DEFAULT_STATE);
   captured = next; // old state unreachable from here on
   stats.reloads++;
+  /* Re-sync the facts channel too: the owner (or the strapped-in agent)
+   * may have edited brain-facts.json alongside the state file. */
+  if (armedEngine && armedFactsPath) {
+    try {
+      const sync = syncFacts(armedEngine, loadFacts(armedFactsPath));
+      process.stderr.write(
+        `[brain-bridge] facts re-sync on swap: +${sync.added} new, ~${sync.updated} updated\n`
+      );
+    } catch (e) {
+      process.stderr.write(`[brain-bridge] facts re-sync FAILED (state swap kept): ${e.message}\n`);
+    }
+  }
   process.stderr.write(
     `[brain-bridge] state swapped (captured ${(next.captured && next.captured.at) || 'undated'})\n`
   );
@@ -183,6 +205,72 @@ function scrub(text, state) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Brain-facts channel: how the strapped-in agent (Vibe/captured      */
+/* state) teaches the chat agent. A flat JSON file of {topic, fact}   */
+/* pairs. loadFacts is strict when the file EXISTS (bad JSON throws — */
+/* FAIL LOUD doctrine); an absent file is a one-line note, not a      */
+/* crash, so identity/voice still arm on a fresh clone.               */
+/* ------------------------------------------------------------------ */
+function loadFacts(factsPath) {
+  if (!fs.existsSync(factsPath)) {
+    process.stderr.write(`[brain-bridge] no facts file at ${factsPath} — brain->agent learning channel idle\n`);
+    return [];
+  }
+  const parsed = JSON.parse(fs.readFileSync(factsPath, 'utf8'));
+  const arr = Array.isArray(parsed) ? parsed : parsed.facts;
+  if (!Array.isArray(arr)) throw new Error(`facts file ${factsPath}: expected an array of {topic, fact} or {facts:[...]}`);
+  const clean = [];
+  for (const f of arr) {
+    if (!f || typeof f.topic !== 'string' || typeof f.fact !== 'string' ||
+        !f.topic.trim() || !f.fact.trim()) {
+      throw new Error(`facts file ${factsPath}: malformed entry ${JSON.stringify(f).slice(0, 80)}`);
+    }
+    clean.push({ topic: f.topic, fact: f.fact });
+  }
+  return clean;
+}
+
+/* Upsert facts into the engine's learning module. Rules:
+ *  - never touches or removes a user-taught fact;
+ *  - same topic+fact already present (any source) -> skip;
+ *  - same topic already from 'brain' -> update fact text in place;
+ *  - same topic from 'user' with different text -> ADD the brain fact
+ *    alongside (searchLearned ranks user-voice higher via its bonus);
+ *  - otherwise append a new source:'brain' fact.
+ * One save() per sync, only when something changed. */
+function syncFacts(ai, facts) {
+  if (!ai || !ai.learning || typeof ai.learning.learnFact !== 'function') {
+    process.stderr.write('[brain-bridge] engine has no learning module — facts sync skipped\n');
+    return { added: 0, updated: 0, skipped: 0 };
+  }
+  const store = ai.learning.learnedFacts;
+  let added = 0, updated = 0, skipped = 0, changed = false;
+  for (const { topic, fact } of facts) {
+    const t = topic.toLowerCase().trim();
+    const f = fact.trim();
+    const exact = store.find(e => e.topic === t && e.fact === f);
+    if (exact) { skipped++; continue; }
+    const sameTopicBrain = store.find(e => e.topic === t && e.source === 'brain');
+    if (sameTopicBrain) {
+      sameTopicBrain.fact = f;
+      sameTopicBrain.learnedAt = Date.now();
+      updated++; changed = true;
+    } else {
+      store.push({ topic: t, fact: f, source: 'brain', learnedAt: Date.now(), recallCount: 0 });
+      added++; changed = true;
+    }
+  }
+  if (changed) {
+    ai.learning.save();
+    stats.factsSynced += added + updated;
+    stats.factsSyncAdds += added;
+    stats.factsSyncUpdates += updated;
+    stats.lastFactsSync = new Date().toISOString();
+  }
+  return { added, updated, skipped };
+}
+
+/* ------------------------------------------------------------------ */
 /* Install                                                            */
 /* ------------------------------------------------------------------ */
 function install(ai, opts = {}) {
@@ -208,6 +296,18 @@ function install(ai, opts = {}) {
   captured = loadValidated(statePath); // throws at boot if state is bad
   const state = captured;
   armReload();
+
+  /* Brain->agent learning channel: facts flow from the strapped-in
+   * agent into the chat agent's learning engine. armedEngine keeps the
+   * ref so every SIGHUP state swap re-syncs without re-install. */
+  armedEngine = ai;
+  armedFactsPath = path.resolve(opts.factsPath || DEFAULT_FACTS);
+  const facts = loadFacts(armedFactsPath);
+  const sync = syncFacts(ai, facts);
+  process.stderr.write(
+    `[brain-bridge] facts sync: +${sync.added} new, ~${sync.updated} updated, ` +
+    `${sync.skipped} already known (source: brain)\n`
+  );
 
   process.on('exit', () => {
     process.stderr.write(`[brain-bridge] stats: ${JSON.stringify(stats)}\n`);
@@ -255,7 +355,7 @@ function install(ai, opts = {}) {
   return state;
 }
 
-module.exports = { install, scrub, loadCaptured, swapState, EXPECTED_FORMAT };
+module.exports = { install, scrub, loadCaptured, swapState, loadFacts, syncFacts, EXPECTED_FORMAT };
 
 /* ------------------------------------------------------------------ */
 /* Standalone smoke test: node brain-bridge.js                        */
@@ -265,7 +365,16 @@ if (require.main === module) {
   const enginePath = process.env.ZTPK_ENGINE_PATH ||
     path.join(__dirname, '..', 'src', 'core', 'ai-engine');
   const AIEngine = require(enginePath);
-  const ai = new AIEngine({ socId: 'BRIDGE-TEST', deviceId: 'TEST', passphrase: 'test' });
+  /* Isolated learning store: LearningEngine persists to ztpk-brain.json
+   * in CWD, so chdir into a temp dir — never touch the live brain. */
+  const os = require('os');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ztpk-bridge-test-'));
+  const prevCwd = process.cwd();
+  process.chdir(tmp);
+  const LearningEngine = require(path.join(enginePath, '..', '..', 'learning', 'learning-engine'));
+  const learning = new LearningEngine();
+  const ai = new AIEngine({ socId: 'BRIDGE-TEST', deviceId: 'TEST', passphrase: 'test', learningEngine: learning });
+  process.chdir(prevCwd);
   let st;
   try {
     st = install(ai);
@@ -278,6 +387,12 @@ if (require.main === module) {
     console.log('identity ->', a.text.slice(0, 160));
     const b = await ai.generateResponse('tell me about tcp', { sessionId: 'bridge-test' });
     console.log('lexicon ->', b.text.slice(0, 160));
+    /* Brain->agent nerve: a fact only the strapped-in agent knows must
+     * now surface from the learning engine. */
+    const hit = learning.searchLearned('zero tolerance physical kernel');
+    console.log('brain-fact recall ->', hit && hit.fact ? hit.fact.slice(0, 120) : '(MISS)');
+    const dup = syncFacts(ai, loadFacts(armedFactsPath));
+    console.log('idempotence ->', `+${dup.added} new, ~${dup.updated} updated (must be 0/0)`);
     console.log('scrubber ->', scrub(
       "I'm sorry, but the mesh is up. It's important to note that latency is stable.", st
     ));
