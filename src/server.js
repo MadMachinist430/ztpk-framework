@@ -2,6 +2,8 @@ const http = require('http');
 const WebSocket = require('ws');
 const url = require('url');
 const crypto = require('crypto');
+const fs = require('fs');
+const path = require('path');
 
 const SOC_ID = process.env.SOC_ID || 'SOC-' + Date.now().toString(36).toUpperCase().substring(0, 8) + '-01';
 const DEVICE_ID = process.env.DEVICE_ID || 'DEV-' + crypto.randomBytes(4).toString('hex').toUpperCase();
@@ -256,6 +258,68 @@ const server = http.createServer((req, res) => {
       console.log(`[SOC][REPORT] ip=${socEndpoint.sanitizeLogString(req.clientIp)} fp=${deviceFp} type=${socEndpoint.sanitizeLogString(payload.type)} ts=${payload.ts}`);
       res.writeHead(200, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify({ ok: true, received: true, ts: payload.ts }));
+    });
+    req.on('error', () => {});
+    return;
+  }
+
+  // ---- Nyx mesh handshake (signed, per-device, read-only) ----
+  // Same SOC verification chain as /api/soc/report. A verified
+  // handshake gets this node's identity + the mesh registry. No
+  // writes, no ledger mutation: handshake is read-only by design.
+  if (reqUrl.pathname === '/api/mesh/handshake' && req.method === 'POST') {
+    let body = '';
+    let tooLarge = false;
+    req.on('data', chunk => {
+      body += chunk;
+      if (body.length > 100_000) tooLarge = true;
+    });
+    req.on('end', () => {
+      if (tooLarge) {
+        res.writeHead(413, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'payload too large' }));
+        return;
+      }
+      let payload;
+      try {
+        payload = socEndpoint.validateAndExtractPayload(body);
+      } catch (err) {
+        res.writeHead(400, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'invalid payload structure' }));
+        return;
+      }
+      if (payload.socId !== SOC_ID) {
+        res.writeHead(403, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'soc mismatch' }));
+        return;
+      }
+      let deviceFp = socEndpoint.sanitizeLogString(req.headers['x-device-fp'] || payload.fp, 128);
+      if (!deviceFp || deviceFp === 'N/A') deviceFp = 'unknown';
+      if (!socEndpoint.verifyPayloadSignature(payload, deviceFp)) {
+        res.writeHead(401, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: 'signature verification failed' }));
+        return;
+      }
+      let registry = null;
+      try {
+        const regPath = path.join(__dirname, '..', 'ubuntu', 'mesh-nodes.json');
+        registry = JSON.parse(fs.readFileSync(regPath, 'utf8'));
+      } catch (err) {
+        registry = { note: 'registry unreadable', nodes: [] };
+      }
+      console.log(`[MESH][HANDSHAKE] fp=${deviceFp} type=${socEndpoint.sanitizeLogString(payload.type)} ts=${payload.ts}`);
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({
+        ok: true,
+        node: {
+          id: DEVICE_ID,
+          soc: SOC_ID,
+          role: 'desk-mirror',
+          agent: 'ztpk',
+          ts: payload.ts,
+        },
+        registry,
+      }));
     });
     req.on('error', () => {});
     return;

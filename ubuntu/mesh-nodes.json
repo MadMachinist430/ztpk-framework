@@ -1,0 +1,44 @@
+{
+  "mesh": "Nyx Sovereign AI Mesh",
+  "version": 1,
+  "updated": "2026-12-16",
+  "note": "Canonical node registry. The brain agent (any Vibe session) updates this file as nodes are born, die, or move. The /api/mesh/handshake endpoint serves it to verified peers. State in files, not in heads.",
+  "nodes": [
+    {
+      "id": "DESK-MIRROR",
+      "address": "127.0.0.1",
+      "port": 3000,
+      "role": "desk-mirror",
+      "agent": "ztpk",
+      "status": "live",
+      "note": "checkmateos WSL2. The breathing node: brain, ledger, SOC, learning."
+    },
+    {
+      "id": "FORTRESS",
+      "address": "FORTRESS-LAN",
+      "port": 8022,
+      "role": "sovereign-node",
+      "agent": "ztpk-fortress",
+      "status": "dormant",
+      "note": "Termux phone, 13+GB kit, brain archive. READ/COPY/BACKUP ONLY per standing orders. A listener here requires owner ruling."
+    },
+    {
+      "id": "GATEWAY",
+      "address": "LAN-GATEWAY",
+      "port": 443,
+      "role": "gateway",
+      "agent": null,
+      "status": "passive",
+      "note": "LAN gateway. Probe target, not a mesh member."
+    },
+    {
+      "id": "CHECKMATEOS-HOST",
+      "address": "LAN-NODE-B",
+      "port": 443,
+      "role": "windows-host",
+      "agent": null,
+      "status": "passive",
+      "note": "Windows host under WSL2. Probe target, not a mesh member."
+    }
+  ]
+}
