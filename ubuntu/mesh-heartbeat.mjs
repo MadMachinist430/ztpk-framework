@@ -19,7 +19,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const REGISTRY_PATH = path.join(__dirname, 'mesh-nodes.json');
+// Local override (gitignored, real LAN addresses) wins over the canonical
+// registry (placeholder addresses, safe for the public repo). Never commit
+// real addresses: put them in mesh-nodes.local.json only.
+const LOCAL_REGISTRY_PATH = path.join(__dirname, 'mesh-nodes.local.json');
+const CANONICAL_REGISTRY_PATH = path.join(__dirname, 'mesh-nodes.json');
+const REGISTRY_PATH = fs.existsSync(LOCAL_REGISTRY_PATH)
+  ? LOCAL_REGISTRY_PATH
+  : CANONICAL_REGISTRY_PATH;
 const LOG_PATH = path.join(__dirname, 'mesh-heartbeat.log');
 const MIRROR_HOST = process.env.MIRROR_HOST || '127.0.0.1';
 const MIRROR_PORT = parseInt(process.env.PORT || '3000', 10);

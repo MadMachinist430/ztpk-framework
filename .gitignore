@@ -1,1 +1,9 @@
-bm9kZV9tb2R1bGVzLwoqLmJhY2t1cCoKKi5sb2cKdG1wLwouRFNfU3RvcmUK
+node_modules/
+*.backup
+*.log
+tmp/
+.DS_Store
+ubuntu/mesh-nodes.local.json
+ubuntu/*.local.json
+ubuntu/.livewire-watchword
+ubuntu/.livewire-off
