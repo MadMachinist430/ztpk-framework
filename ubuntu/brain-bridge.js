@@ -113,6 +113,13 @@ function swapState(statePath) {
   const next = loadValidated(statePath || DEFAULT_STATE);
   captured = next; // old state unreachable from here on
   stats.reloads++;
+  if (armedEngine && next.persona) {
+    armedEngine.capturedPersona = {
+      name: next.persona.name,
+      stance: next.persona.stance,
+      principles: next.persona.principles,
+    };
+  }
   /* Re-sync the facts channel too: the owner (or the strapped-in agent)
    * may have edited brain-facts.json alongside the state file. */
   if (armedEngine && armedFactsPath) {
@@ -296,6 +303,14 @@ function install(ai, opts = {}) {
   captured = loadValidated(statePath); // throws at boot if state is bad
   const state = captured;
   armReload();
+
+  /* Expose live persona to the engine seam (provider.js reads
+   * ai.capturedPersona when building the local-model prompt). */
+  ai.capturedPersona = {
+    name: state.persona.name,
+    stance: state.persona.stance,
+    principles: state.persona.principles,
+  };
 
   /* Brain->agent learning channel: facts flow from the strapped-in
    * agent into the chat agent's learning engine. armedEngine keeps the

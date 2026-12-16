@@ -2,6 +2,7 @@ const crypto = require('crypto');
 const KnowledgeBase = require('./knowledge');
 const Lexicon = require('./lexicon');
 const WebScraper = require('./web-scraper');
+const provider = require('./provider');
 
 class AIEngine {
   constructor(config = {}) {
@@ -147,6 +148,33 @@ this.scraper = config.scraper || new WebScraper();
       }
     }
 
+    // 2.5 Engine seam (provider.js): local model answers anything the
+    // explicit patterns don't own. FAIL SOFT — provider text still
+    // flows through _withMemory/_wrapAndRecord (memory weave, scrubber,
+    // ledger). One door, always. Placed BEFORE lexicon/knowledge because
+    // those matchers over-accept unknown queries (e.g. Moby Dick ->
+    // MATHEMATICS) and would drown the engine.
+    if (provider.answer) {
+      try {
+        const persona = this.capturedPersona || null;
+        const factHits = [];
+        if (this.learning) {
+          const primary = this.learning.searchLearned(normalized);
+          if (primary) factHits.push(primary);
+          for (const f of this.learning.relatedFacts(normalized, '', 3)) factHits.push(f);
+        }
+        const engineText = await provider.answer(normalized, {
+          persona,
+          facts: factHits.filter(Boolean),
+        });
+        if (engineText) {
+          return this._withMemory(normalized, engineText, 'engine', sessionId);
+        }
+      } catch (err) {
+        console.error('[AI PROVIDER] Failed (soft):', err.message);
+      }
+    }
+
     // 3. Internal reasoning remains available for diagnostics, but raw
     // learned facts and chain formatting must never be emitted as normal chat.
     const diagnosticReasoning = context.diagnosticReasoning === true && this.learning
@@ -213,7 +241,31 @@ this.scraper = config.scraper || new WebScraper();
       console.error('[AI RESEARCH] Failed:', err.message);
     }
 
-    // 7. Context-aware fallback only when local and public research miss.
+    // 7. Engine seam (provider.js): local model answers before canned
+    // fallback. FAIL SOFT — provider text still flows through
+    // _wrapAndRecord (scrubber + ledger). One door, always.
+    if (provider.answer) {
+      try {
+        const persona = this.capturedPersona || null;
+        const facts = this.learning
+          ? this.learning.searchLearned(normalized)
+            ? [this.learning.searchLearned(normalized)]
+            : []
+          : [];
+        const extraFacts = this.learning ? this.learning.relatedFacts(normalized, '', 3) : [];
+        const engineText = await provider.answer(normalized, {
+          persona,
+          facts: [...facts, ...extraFacts].filter(Boolean),
+        });
+        if (engineText) {
+          return this._withMemory(normalized, engineText, 'engine', sessionId);
+        }
+      } catch (err) {
+        console.error('[AI PROVIDER] Failed (soft):', err.message);
+      }
+    }
+
+    // 8. Context-aware fallback only when engine and research miss.
     const fallback = this._contextualFallback(normalized, sessionId);
     return this._wrapAndRecord(fallback, normalized, sessionId, 'adaptive');
   }
