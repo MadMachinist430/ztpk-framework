@@ -229,3 +229,11 @@ cheap.
   ruling still pending.
 - ACTION FOR ALL OTHER CLONES (phone, bench, any laptop): re-clone or
   fetch+reset --hard onto new origin/main — old clones hold the leak.
+
+### DESTRUCTION RECORD (2026-12-16, owner word: DESTROY)
+- ztpk-framework-PRE-REWRITE.bundle shredded (-u) and swept: no
+  *PRE-REWRITE* artifacts remain on the desk. The last copy of the
+  pre-rewrite history (with LAN IPs) is GONE from this box. /tmp
+  replacement maps removed with it. Remaining leak holders: any stale
+  clones outside the desk (phone ~/ztpk-framework, bench ~/dev) until
+  re-cloned.
