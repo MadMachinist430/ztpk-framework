@@ -212,3 +212,20 @@ cheap.
 - Vibe CLI intermittent auth failures — unresolved.
 - Owner password shared in chat earlier — rotation suggested, not done.
 - Gen-3 tool: CIDR sweep + fingerprint + mesh discovery → ledger.
+
+### HISTORY REWRITE (2026-12-16, owner-ordered "fix the git")
+- git-filter-repo replace-text across ALL history: .173->FORTRESS-LAN,
+  .169->FORTRESS-LAN-OLD (lived in gossip-tcp-2.js AND the committed
+  ledger chain), .170/.163/.158->LAN-NODE-B/C/D, .1->LAN-GATEWAY.
+- VERIFIED: working tree, full local history, AND a fresh GitHub clone
+  all grep clean for our LAN IPs. main force-pushed (261f361->7a46fb6);
+  backup-before-sync branch + tags pushed. All 48 commits preserved.
+- PRE-REWRITE BACKUP: ~/fortress-archive-20261212/
+  ztpk-framework-PRE-REWRITE.bundle (contains the old history WITH the
+  IPs — kept as evidence copy, owner's call to keep or DESTROY).
+- LEDGER NOTE: the repo COPY of ztpk-ledger.chain had its IP bytes
+  rewritten, so its internal hash chain no longer verifies. Expected;
+  canonical evidence remains the owner's fortress tars. Fork/rebuild
+  ruling still pending.
+- ACTION FOR ALL OTHER CLONES (phone, bench, any laptop): re-clone or
+  fetch+reset --hard onto new origin/main — old clones hold the leak.
