@@ -38,6 +38,17 @@ cheap.
 ## LAST_CONSOLIDATED: 2026-12-16T17:05:00Z (scheduled sweep #3)
 
 ### Sweep #3 (17:05Z)
+- MATCHER BUGS FIXED (open item closed): root cause of "Moby Dick ->
+  AI" was the 2-char keyword 'ai' substring-matching inside 'explain'
+  (expl-ai-n), plus bidirectional substring keyword tests and
+  insertion-order tie-breaks. knowledge.js now: whole-word/phrase
+  matching only, deterministic tie-break by longest matched keyword,
+  query filter >=2 chars (so 'what is ai' works). learning-engine
+  teach_request now requires explicit 'teach me'/'explain to me' —
+  bare 'explain X' flows to the answer pipeline (provider seam)
+  instead of canned TEACHING hijack. Verified: 8/8 knowledge cases,
+  3 teaching grammar cases, test:all GREEN, mirror restarted on new
+  code (HTTP 200).
 - SECURITY SCRUB (owner order, angry and right): LAN IPs were in 8
   tracked files incl. skills mirror + ztpk-brain.json — scrubbed to
   placeholders (FORTRESS-LAN/LAN-NODE-B/LAN-GATEWAY), pushed. No MACs
