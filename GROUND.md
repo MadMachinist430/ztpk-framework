@@ -35,7 +35,29 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-17T03:37:00Z (empty scan)
+## LAST_CONSOLIDATED: 2026-12-17T04:00:00Z (mistral-vibe termux package)
+
+### Termux packaging of mistral-vibe (2026-12-17 ~04:00Z, owner order: "complete and publish")
+- Owner ruled path: package for Termux via termux-user-repository (tur).
+- Facts on record: mistral-vibe 3.2.4 (Apache-2.0, github mistralai/
+  mistral-vibe) is a MATURIN/pyo3 hybrid — wheel contains a compiled
+  Rust harness extension; sdist builds fine but takes >45min on the
+  phone. No existing tur/termux-packages package or PR (searched).
+  Termux rust 1.100.1 > upstream pin 1.97.1 (rustup-only file, OK).
+- DELIVERED: build.sh modeled on packages/python-rpds-py (maturin
+  pattern), committed on branch add-mistral-vibe of a desk clone of tur
+  (/tmp/tur, commit d4da6682) and banked in this repo as
+  docs/termux/mistral-vibe-tur-package.patch + build.sh copy
+  (commit 128276d pushed).
+- UNVERIFIED / BLOCKED: PR not opened — GitHub connector cannot fork or
+  create repos (403), no token on desk, owner chose "give me the patch".
+  Build.sh UNVERIFIED by termux CI. On-device evidence: phone pip build
+  of the full pinned dep tree + wheel compiles under Termux aarch64
+  python 3.13 (still running at 04:00Z, >45 min — Rust compile).
+- To finish when owner forks tur: git apply patch in a fork clone,
+  push branch add-mistral-vibe, PR to termux-user-repository/tur master.
+
+## Previous marker: 2026-12-17T03:37:00Z (empty scan)
 
 ### Arrival scan (03:37Z, 2026-12-17)
 - Scan 03:30Z->03:37Z: session ed8fce0e (bumped 03:31Z, end-of-boot-
