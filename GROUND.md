@@ -35,7 +35,13 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-17T03:30:00Z (owner order: boot persistence)
+## LAST_CONSOLIDATED: 2026-12-17T03:37:00Z (empty scan)
+
+### Arrival scan (03:37Z, 2026-12-17)
+- Scan 03:30Z->03:37Z: session ed8fce0e (bumped 03:31Z, end-of-boot-
+  persistence session) — all tail work already banked in the 03:30Z
+  entry. Session e9d4c882 = empty stub of the live session. Nothing
+  unconsolidated.
 
 ### Boot persistence WIRED (2026-12-17 03:30Z, owner word: "yes")
 - systemd USER units created + enabled + verified: ollama.service
