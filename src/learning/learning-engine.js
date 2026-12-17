@@ -82,7 +82,11 @@ class LearningEngine {
       { regex: /^(remember|learn|note|store)\s*[:;]\s*(.+)/i, type: 'raw' },
       { regex: /^(?:you'?re?|that is)\s+(?:wrong|incorrect|not right|false)/i, type: 'correction_trigger' },
       { regex: /^(?:wrong|nope|actually)\s*[,;:]?\s*(.+)/i, type: 'correction' },
-      { regex: /^(?:teach me|explain)\s+(.+)/i, type: 'teach_request' }
+      // Desk fix 2026-12-16: bare "explain X" was hijacked into teaching
+      // mode before the answer pipeline could run — "explain how the
+      // signing key rotates" got a canned TEACHING line instead of an
+      // answer. Teach requests now require explicit instruction.
+      { regex: /^(?:teach me(?: about)?|explain to me)\s+(.+)/i, type: 'teach_request' }
     ];
     for (const p of patterns) {
       const match = input.match(p.regex);

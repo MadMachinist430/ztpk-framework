@@ -126,49 +126,67 @@ class KnowledgeBase {
     });
   }
 
-  // Score how relevant a topic is to the query
+  // Score how relevant a topic is to the query.
+  // Desk fix 2026-12-16: whole-word / phrase matching ONLY. The old
+  // bidirectional substring test (k.includes(word) || word.includes(k))
+  // let the 2-char keyword 'ai' match inside 'explain' ("expl-ai-n")
+  // and 3-letter noise ('the') match inside 'theorem' — Moby Dick
+  // answered as artificial intelligence. Returns { score, matchLen }:
+  // matchLen (longest matched keyword) breaks ties deterministically
+  // toward the more specific topic instead of insertion order.
   _scoreTopic(topic, queryWords) {
     let score = 0;
-    const q = queryWords.join(' ');
-    
-    // Direct name match
-    if (q.includes(topic.name.toLowerCase())) score += 10;
-    
-    // Keyword overlap
-    for (const word of queryWords) {
-      if (topic.keywords.some(k => k.includes(word) || word.includes(k))) {
+    let matchLen = 0;
+    const q = ' ' + queryWords.join(' ') + ' ';
+    const wordSet = new Set(queryWords);
+
+    // Direct name match (whole phrase, word-bounded)
+    const name = topic.name.toLowerCase();
+    if (q.includes(' ' + name + ' ')) {
+      score += 10;
+      matchLen = Math.max(matchLen, name.length);
+    }
+
+    for (const kw of topic.keywords) {
+      if (kw.includes(' ')) {
+        // Multi-word keyword: phrase match, word-bounded
+        if (q.includes(' ' + kw + ' ')) {
+          score += 5;
+          matchLen = Math.max(matchLen, kw.length);
+        }
+      } else if (wordSet.has(kw)) {
+        // Single-word keyword: exact whole-word match only
         score += 3;
+        matchLen = Math.max(matchLen, kw.length);
       }
     }
-    
-    // Exact keyword match
-    for (const kw of topic.keywords) {
-      if (q.includes(kw)) score += 5;
-    }
-    
-    return score;
+
+    return { score, matchLen };
   }
 
   findRelevant(query) {
     const words = query.toLowerCase()
       .replace(/[^\w\s]/g, '')
       .split(/\s+/)
-      .filter(w => w.length > 2);
-    
+      .filter(w => w.length >= 2);
+
     if (words.length === 0) return null;
 
     let best = null;
     let bestScore = 0;
+    let bestLen = 0;
 
-    for (const [name, topic] of this.topics) {
-      const score = this._scoreTopic(topic, words);
-      if (score > bestScore) {
+    for (const [, topic] of this.topics) {
+      const { score, matchLen } = this._scoreTopic(topic, words);
+      if (score > bestScore ||
+          (score === bestScore && score > 0 && matchLen > bestLen)) {
         bestScore = score;
+        bestLen = matchLen;
         best = topic;
       }
     }
 
-    // Threshold: need at least 3 points to be considered a match
+    // Threshold: need at least one exact keyword/name hit to match
     return bestScore >= 3 ? best : null;
   }
 
