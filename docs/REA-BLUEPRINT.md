@@ -57,3 +57,19 @@ The phone build proved constrained-Ghidra works (native ARM64 Termux,
 milestone Nov 2026). The desk harness is the Ubuntu-side counterpart: when
 the desk engine is installed, a target can be analyzed on either machine —
 desk via ghidra-harness, phone via the existing build — same evidence law.
+
+## OPERATIONAL LESSONS (2026-12-17, first real-target runs — appended)
+
+- /bin/true: full analyze OK (~1 min). /bin/ls: EXCEEDS the default 900s
+  budget on this box — raised budget needed (GHIDRA_HARNESS_TIMEOUT env).
+- HARNESS BUG #1 (found by use, fixed same day): on subprocess timeout the
+  child analyzeHeadless JVM was orphaned, leaking RAM. Fix: configurable
+  GHIDRA_HARNESS_TIMEOUT (default 900) + start_new_session + process-group
+  kill on expiry.
+- FOOTGUN (shell, not harness): `pgrep -f`/`pkill -f` match their OWN
+  wrapper's command line — a pkill whose pattern appears in your own
+  command string kills your own shell (observed: returncode -9). Always
+  verify kills with `ps aux | grep X | grep -v grep`.
+- RAM calibration: during analysis, free RAM dropped 2.7GB -> 1.4GB avail.
+  One Ghidra run at a time on this box; do not parallel-analyze.
+- Evidence law held: failed runs return evidence=UNKNOWN, never guess.
