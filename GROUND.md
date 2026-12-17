@@ -237,3 +237,20 @@ cheap.
   replacement maps removed with it. Remaining leak holders: any stale
   clones outside the desk (phone ~/ztpk-framework, bench ~/dev) until
   re-cloned.
+
+### REA HARNESS: FULL E2E VERIFIED (2026-12-16 late)
+- Ghidra headless ENGINE VERIFIED END-TO-END on the desk. Three root
+  causes found and fixed in sequence: (1) Ghidra 12.2 requires JDK 25
+  (application.java.min=25) — JDK 21 caused the interactive-jdk prompt
+  hangs masquerading as timeouts; Temurin 25.0.5.1 installed at
+  ~/jdk-25.0.5.1+2, seeded in ~/.ghidra/.ghidra_12.2_PUBLIC/java_home.save.
+  (2) Ghidra 12.2 dropped Jython — dump script ported from Python to
+  Java GhidraScript (DumpAll.java). (3) three Java compile errors fixed
+  (symbol import, getLanguageID, String/Iterator for-each).
+- RESULT on /bin/true: import+analysis OK, 82/82 functions decompiled
+  to C, 38 imports, JSON dump valid, cached by hash, decompile
+  command serves real SEEN-tagged C from cache. The desk REA is LIVE.
+- PeerManager fail-soft fix: EADDRINUSE on the optional p2p port no
+  longer kills the server (owner hit this with manual npm start;
+  desk mirror + phone old instance both own 3000/9000 — one-server-
+  one-owner rule explained; port override ZTPK_P2P_PORT).
