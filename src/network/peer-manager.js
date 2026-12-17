@@ -30,8 +30,18 @@ class PeerManager {
       this._handleIncoming(socket);
     });
 
-    this.server.listen(this.port, () => {
-      console.log(`[NETWORK] TCP server listening on port ${this.port}`);
+    // Desk fix 2026-12-16: a port collision on this OPTIONAL subsystem
+    // used to throw an unhandled 'error' event that killed the whole
+    // server (EADDRINUSE on 9000 took down the mirror). P2P is fail-soft
+    // now: log, keep the desk alive. Port override: ZTPK_P2P_PORT.
+    this.server.on('error', (err) => {
+      console.error(`[NETWORK] TCP server disabled: ${err.message} — desk continues without p2p`);
+      this.running = false;
+      this.server = null;
+    });
+
+    this.server.listen(process.env.ZTPK_P2P_PORT || this.port, () => {
+      console.log(`[NETWORK] TCP server listening on port ${process.env.ZTPK_P2P_PORT || this.port}`);
     });
 
     // Start UDP discovery
