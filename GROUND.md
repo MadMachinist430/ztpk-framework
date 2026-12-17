@@ -35,7 +35,25 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-17T00:05:00Z (scheduled sweep #4)
+## LAST_CONSOLIDATED: 2026-12-17T03:30:00Z (owner order: boot persistence)
+
+### Boot persistence WIRED (2026-12-17 03:30Z, owner word: "yes")
+- systemd USER units created + enabled + verified: ollama.service
+  (0.40.21 answering on 11434) and mesh-heartbeat.service (active,
+  beats logging). Linger=yes for fox, so both start at WSL boot with
+  NO session and NO agent online. Restart=on-failure on both.
+- Session-scoped managed ollama + heartbeat processes retired —
+  systemd owns them now. Desk server remains OWNER-run (see sweep
+  #4): heartbeat logs REFUSED for :3000 until owner starts it —
+  correct fail-soft, not a fault.
+- DESK IS NOW SELF-BREATHING: server = owner, ollama + pulse =
+  systemd, knowledge = files, receipts = repo. Agent presence no
+  longer required for any of it.
+- Ops cheat-sheet: systemctl --user status ollama mesh-heartbeat ·
+  journalctl --user -u ollama · units live in
+  ~/.config/systemd/user/.
+
+## Previous marker: 2026-12-17T00:05:00Z (scheduled sweep #4)
 
 ### Sweep #4 (00:05Z, 2026-12-17)
 - Log scan 17:05Z->00:05Z: only the live session + one stray auth probe
