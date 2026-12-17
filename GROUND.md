@@ -35,7 +35,24 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-16T17:05:00Z (scheduled sweep #3)
+## LAST_CONSOLIDATED: 2026-12-17T00:05:00Z (scheduled sweep #4)
+
+### Sweep #4 (00:05Z, 2026-12-17)
+- Log scan 17:05Z->00:05Z: only the live session + one stray auth probe
+  (`vibe -p "reply with exactly: alive"`, the OIDC health check that
+  proved desk model-path works). Nothing unconsolidated.
+- DECISION (owner word: "i own it"): desk server ownership handed to
+  OWNER. Managed mirror instance stopped; ports 3000+9000 verified
+  free. Owner runs `npm start` himself. Standing rule: agent verifies
+  server liveness on request but NEVER starts/restarts the desk
+  server without owner's word. Ollama + mesh heartbeat remain agent-
+  managed background processes.
+- Phone pip: mistral-vibe wheel was still building at last check
+  (~23:55Z). Unverified — check next session.
+- Ghidra e2e verified, REA live, peer-manager fail-soft, history
+  rewritten + bundle DESTROYED: all banked earlier today, see above.
+
+## Previous marker: 2026-12-16T17:05:00Z (scheduled sweep #3)
 
 ### Sweep #3 (17:05Z)
 - MATCHER BUGS FIXED (open item closed): root cause of "Moby Dick ->
