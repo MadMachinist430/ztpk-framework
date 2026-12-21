@@ -35,7 +35,28 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-17T04:00:00Z (mistral-vibe termux package)
+## LAST_CONSOLIDATED: 2026-12-17T01:15:00Z (REA first real target)
+
+### REA: /bin/ls VERIFIED (2026-12-17 ~01:15Z)
+- First real-target analysis beyond /bin/true. Exit 0, evidence SEEN:
+  18,632 functions, 302 imports, language x86:LE:64:default, cached at
+  ~/tools/re-output/f84e76ea4da1e0c4.json. Runtime: well beyond 900s —
+  required GHIDRA_HARNESS_TIMEOUT=2400 managed background run.
+- HARNESS BUG #1 FIXED same day (found by use): timeout left child JVM
+  orphaned; now GHIDRA_HARNESS_TIMEOUT (default 900) + process-group
+  kill via start_new_session. Verified: orphan reaped, RAM recovered
+  2.7GB avail; one more lesson: pgrep/pkill -f match their own wrapper
+  cmdline (self-kill footgun; verify kills via ps aux | grep -v grep).
+- Lessons banked in docs/REA-BLUEPRINT.md (commit 0cbb9a8).
+
+### Phone build watcher note (2026-12-17 ~01:15Z)
+- Phone SSH UNREACHABLE two consecutive checks (connect timeout). Last
+  verified state stands: pip mistral-vibe build RUNNING (wakelock on).
+  Watcher loop (9a501332) continues per protocol: note once, no retry
+  storm. If still unreachable next sessions: check DHCP lease / sshd
+  (read-only) before assuming phone fault.
+
+## Previous marker: 2026-12-17T04:00:00Z (mistral-vibe termux package)
 
 ### Termux packaging of mistral-vibe (2026-12-17 ~04:00Z, owner order: "complete and publish")
 - Owner ruled path: package for Termux via termux-user-repository (tur).
