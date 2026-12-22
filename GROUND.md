@@ -35,7 +35,19 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-17T01:15:00Z (REA first real target)
+## LAST_CONSOLIDATED: 2026-12-17T10:00:00Z (phone off-LAN ~8.5h)
+
+### Phone off-LAN (ongoing, updated 2026-12-17 ~10:00Z)
+- Watcher: relaxed to every 2h (loop be855b22; 30m loop 9a501332
+  cancelled). Phone dropped off LAN ~02:00Z: no ping, no ARP at .152,
+  old lease .173 also dead — device left the network entirely (likely
+  Wi-Fi sleep/suspend; wakelock was on). 8 consecutive unreachable
+  cycles. Last verified build state: pip mistral-vibe RUNNING.
+- On reconnect: watcher tightens itself back to 30m (prompt instructs
+  cron update). tur PR still blocked on owner fork; patch ready at
+  ~/mistral-vibe-tur-package.patch.
+
+## Previous marker: 2026-12-17T01:15:00Z (REA first real target)
 
 ### REA: /bin/ls VERIFIED (2026-12-17 ~01:15Z)
 - First real-target analysis beyond /bin/true. Exit 0, evidence SEEN:
