@@ -35,7 +35,22 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-25T21:00:00Z (phone link restored, build dead)
+## LAST_CONSOLIDATED: 2026-12-25T21:30:00Z (TUR PR #3390 + phone pip failure)
+
+### TUR PR #3390 OPEN + phone pip failed on cryptography (2026-12-25)
+- PR: termux-user-repository/tur#3390 "add(mistral-vibe): new package,
+  v3.2.4" — OPEN. Branch MadMachinist430/tur:add-mistral-vibe.
+- CI + phone pip BOTH failed: "Failed to build 'cryptography' when
+  installing build dependencies" — pip builds cryptography from PyPI
+  in isolated env. FIX PUSHED (fddc1931): native python-cryptography
+  51.0.1 + python-brotli 1.2.1 as TERMUX_PKG_DEPENDS, exact pin
+  relaxed at build time, PIP_NO_BUILD_ISOLATION=1.
+- Phone has tur.sources configured; mistral-vibe NOT in TUR yet
+  (PR unmerged). Path: PR merge -> pkg install mistral-vibe on phone.
+- Phone pip retry (vibe-install2.log) FAILED, vibe not installed.
+  Watcher loop f8d958d7 active every 30m at 192.168.1.163.
+
+## Previous marker: 2026-12-25T21:00:00Z (phone link restored, build dead)
 
 ### Phone link RESTORED + vibe build DEAD (2026-12-25 ~21:00Z)
 - Phone was reachable all along at new DHCP lease 192.168.1.163:8022
