@@ -35,7 +35,24 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-17T10:00:00Z (phone off-LAN ~8.5h)
+## LAST_CONSOLIDATED: 2026-12-25T20:30:00Z (environment migrated)
+
+### DESK ENVIRONMENT MIGRATED (2026-12-25, diagnosed)
+- Desk no longer on 192.168.1.0/24. New interfaces: eth0
+  172.26.0.197/20, lo alias 10.255.255.254. Clock jumped Dec 17 -> Dec 25
+  across the move. Old fortress phone IP 192.168.1.152 UNREACHABLE from
+  new environment (no route); sweep of 172.26.0.0/24 port 8022 found no
+  phone. Phone build state UNKNOWN since ~02:00Z Dec 17 (last seen
+  RUNNING under wakelock). Watcher loop be855b22 still fires every 2h
+  against the dead IP — retarget when owner supplies phone's new IP/LAN.
+- New repo: MadMachinist430/ztpk-ghidra-mobile (papertrail PoC
+  VERIFIED on desk, commit d77d3b7). Kimi "v2" website zip + C: "parts
+  for vibe" (React app + Ghidra 11.0 DEV ARM64 tarball 402MB) recovered
+  to ~/drive-pull and /mnt/c — NOT integrated, owner call pending.
+- Scanner archived: ~/tools/net-scan-default-creds.py (Le Chat
+  provenance, owner ruling, stand-alone only).
+
+## Previous marker: 2026-12-17T10:00:00Z (phone off-LAN ~8.5h)
 
 ### Phone off-LAN (ongoing, updated 2026-12-17 ~10:00Z)
 - Watcher: relaxed to every 2h (loop be855b22; 30m loop 9a501332
