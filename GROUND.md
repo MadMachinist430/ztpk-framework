@@ -35,7 +35,22 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-25T20:30:00Z (environment migrated)
+## LAST_CONSOLIDATED: 2026-12-25T21:00:00Z (phone link restored, build dead)
+
+### Phone link RESTORED + vibe build DEAD (2026-12-25 ~21:00Z)
+- Phone was reachable all along at new DHCP lease 192.168.1.163:8022
+  (old .152 dead). Same SSH key authenticated = same device. Desk's
+  lack of a 192.168.1.0/24 interface did NOT block routing.
+- ROOT CAUSE of "build running forever": phone REBOOTED ~10 days ago
+  (uptime 10d). pip/cargo processes all gone; pgrep self-match footgun
+  had produced false BUILD-RUNNING positives. mistral-vibe NOT
+  installed; ~/vibe-install.log preserved untouched (rollback point).
+- NEXT STEP (owner ruling needed): retry pip install mistral-vibe on
+  phone, or install prebuilt wheel if one appears for Termux.
+- Watcher loop be855b22 needs retarget from .152 to .163 (owner or next
+  session; prompt still has old IP).
+
+## Previous marker: 2026-12-25T20:30:00Z (environment migrated)
 
 ### DESK ENVIRONMENT MIGRATED (2026-12-25, diagnosed)
 - Desk no longer on 192.168.1.0/24. New interfaces: eth0
