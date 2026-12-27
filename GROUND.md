@@ -35,7 +35,29 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-27T23:00:00Z (cross-session sweep)
+## LAST_CONSOLIDATED: 2026-12-27T23:02:00Z (singular session + loops)
+
+### Singular session 7f3a9c21 + TWO loops created (2026-12-27 ~23:02Z)
+- Arrival scan 23:00Z->23:02Z: only session d87cddd0 ("Phone watcher
+  and ground sweep", 22:59-23:02Z) — stub: no chunks, no loops, no
+  artifacts; apparent aborted attempt at this same task. Nothing
+  material to consolidate.
+- Owner designated session 7f3a9c21 (vibe --session-id <uuid>) as THE
+  single session from now on; old sessions to be archived by owner
+  via /sessions.
+- LOOP 88b884e5 "phone watcher": cron 0 */3 * * * (every 3h). NOTE:
+  owner wrote 6-field '0 */3 * * * *'; cron tool takes 5-field, so
+  scheduled as '0 */3 * * *' = every 3 hours at minute 0. SSH
+  192.168.1.163:8022 key ~/.ssh/fortress_ed25519, /24 sweep fallback,
+  pgrep -x pip only (never -f), READ/COPY only on phone, GROUND.md-
+  only commit+push when install ends; no interactive auth on success.
+- LOOP 6001424c "ground sweep": cron 0 9,21 * * * (09:00/21:00 local),
+  log scan -> consolidate -> LAST_CONSOLIDATED -> GROUND.md-only push
+  (git add GROUND.md, never -A). These two are the only loops in this
+  session; the f31a5cfd triplicate 'perfect agent persona' loops were
+  NOT recreated (they live in that session, invisible here).
+
+## Previous marker: 2026-12-27T23:00:00Z (cross-session sweep)
 
 ### Cross-session inventory + corrections (2026-12-27 ~23:00Z)
 - 24 CLI sessions on disk. Loops are PER-SESSION (scheduled-loops.json
