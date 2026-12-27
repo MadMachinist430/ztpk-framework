@@ -35,7 +35,32 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-27T06:20:00Z (parallel bot audit + permission fix)
+## LAST_CONSOLIDATED: 2026-12-27T23:00:00Z (cross-session sweep)
+
+### Cross-session inventory + corrections (2026-12-27 ~23:00Z)
+- 24 CLI sessions on disk. Loops are PER-SESSION (scheduled-loops.json
+  beside each session); /clear starts with NO schedules, /branch copies
+  them. Other sessions' loops are NOT visible via cron tool or meta.json.
+- DISCOVERY: session f31a5cfd ("Starting Ollama server") scheduled the
+  SAME daily loop ("the perfect agent persona...") THREE times
+  (interval 86400s) — duplicate loops; owner may want duplicates
+  cancelled in that session's /loop manager. It also edited
+  ~/.workflow-state/CONTEXT.md.
+- CORRECTION (appended, never deleted): ~/.workflow-state/CONTEXT.md
+  DOES exist (2026-12-12, 7KB) — "Persistent Session Memory" with agent
+  roster (Vibe orchestrator + qwen2.5:0.5b + llama3.2:1b), task log,
+  backup-context.sh + backups/. Earlier first-sweep note "context.md
+  GHOST: does not exist" was wrong about this path; the ghost was
+  ~/context.md, not this one. Sweep #6 also audited
+  workflow-context-backup systemd unit CLEAN (hourly, 600/700).
+- Sweeps #5/#6 (3-bot audit, archive permission hardening dir 700 /
+  files 600) were consolidated by those sessions themselves — verified
+  present in GROUND; no duplicate consolidation needed.
+- Singular-session plan (owner request): bank state here, then run ONE
+  session with stable ID: vibe --session-id <uuid>; resume via
+  vibe --resume <uuid>; archive old sessions via /sessions 'a'.
+
+## Previous marker: 2026-12-27T06:20:00Z (parallel bot audit + permission fix)
 
 ### Sweep #6 (2026-12-27 06:20Z) — three fresh-context audit bots
 - Dispatched 3 read-only subagents (dogfooding desk-subagent-tasks):
