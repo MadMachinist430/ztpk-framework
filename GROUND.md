@@ -35,7 +35,30 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-27T06:10:00Z (loop consistency + persistence reconciliation)
+## LAST_CONSOLIDATED: 2026-12-27T06:20:00Z (parallel bot audit + permission fix)
+
+### Sweep #6 (2026-12-27 06:20Z) — three fresh-context audit bots
+- Dispatched 3 read-only subagents (dogfooding desk-subagent-tasks):
+  health-audit, infra-audit, fortress-probe. All reported, no writes.
+- HEALTH: test:all PASS (crypto/ledger/ai); ollama 0.40.21 with 3
+  models (dolphin-phi, qwen2.5:0.5b, llama3.2:1b); all systemd
+  units active. Desk mirror :3000 DOWN — expected, owner-run
+  (owner has not started it; agent never starts it without word).
+- SECURITY FIX (infra-audit HIGH finding): fortress archive was
+  world-readable — dir 755, tier*.tar.gz 644 (keys/ledgers),
+  mirror.log 644 (leaked SOC ID + ports), mirror.sh odd 711.
+  FIXED 2026-12-27: dir 700, tarballs/manifests/log 600,
+  mirror.sh 700. Owner access unchanged. mirror.env was already 600.
+- workflow-context-backup unit AUDITED CLEAN: hourly, Persistent,
+  backups 600 in 700 dir, keeps newest 10. No risk.
+- FORTRESS UNREACHABLE (EHOSTUNREACH, not refused): phone off-LAN
+  or asleep after subnet migration. Local registry (gitignored)
+  status updated live->unreachable with dated note. Old .152
+  address likely stale — next owner touchpoint: verify phone IP.
+- Mirror-down + fortress-down explain the degraded heartbeat
+  (REFUSED probes) — infrastructure itself healthy.
+
+## Previous marker: 2026-12-27T06:10:00Z (loop consistency + persistence reconciliation)
 
 ### Sweep #5 (2026-12-27 06:10Z) — corrections and loop audit
 - CORRECTION (appended, never deleted): the snapshot line "heartbeat
