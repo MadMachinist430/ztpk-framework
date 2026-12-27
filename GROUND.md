@@ -35,7 +35,35 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-25T21:30:00Z (TUR PR #3390 + phone pip failure)
+## LAST_CONSOLIDATED: 2026-12-27T06:10:00Z (loop consistency + persistence reconciliation)
+
+### Sweep #5 (2026-12-27 06:10Z) — corrections and loop audit
+- CORRECTION (appended, never deleted): the snapshot line "heartbeat
+  DIES WITH THIS SESSION unless persisted" and open item "Heartbeat
+  persistence — owner call" are SUPERSEDED. Boot persistence was
+  wired 2026-12-17 03:30Z: systemd user units ollama.service +
+  mesh-heartbeat.service, enabled, linger=yes for fox. RE-VERIFIED
+  LIVE 2026-12-27: both active+enabled; ollama process started at
+  Dec26 boot, heartbeat at Dec25 boot — proof units survive reboots
+  with no agent session present. "Still open" entry for heartbeat
+  persistence is CLOSED by this correction.
+- NEW DISCOVERY: another session created workflow-context-backup
+  .service + .timer (default.target.wants) — independent backup
+  infrastructure. Recorded; contents not audited this sweep.
+- LOOP CONSISTENCY AUDIT (owner order): cancelled self-referential
+  daily loop 1e825e54 (was just the audit prompt itself); added
+  REDUNDANT ground-sweep loop 8400f8ad (03:30/15:30 local) alongside
+  existing 1d047d9c (09:00/21:00) — two independent schedules so a
+  missed fire never drops a consolidation day. Sweeps #1-4 + this
+  one all completed; no ground was dropped between sessions.
+- Nine days of parallel-session work (Dec 17-25) consolidated by
+  those sessions themselves and present on origin: environment
+  migrated to new subnet, TUR PR #3390, REA /bin/ls verified
+  (18632 fns), phone reboot killed its pip build, phone link
+  restored. Local repo fast-forwarded, in sync with origin at
+  ef5c6bf. Current date verified: 2026-12-27.
+
+## Previous marker: 2026-12-25T21:30:00Z (TUR PR #3390 + phone pip failure)
 
 ### TUR PR #3390 OPEN + phone pip failed on cryptography (2026-12-25)
 - PR: termux-user-repository/tur#3390 "add(mistral-vibe): new package,
