@@ -112,7 +112,21 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T19:55:00Z (self-healing lock watchdog installed)
+## LAST_CONSOLIDATED: 2026-12-28T21:24:00Z (desk armor plating applied)
+
+### Desk armor plating (2026-12-28 ~21:24Z, owner granted sudo)
+- Owner ran sudoers setup; passwordless sudo for fox VERIFIED.
+- Port 4369 identified: epmd (Erlang port mapper, pid 309) — legitimate;
+  allowed for now, can restrict to localhost later if unused.
+- Ad-domain blocks added to desk /etc/hosts (norwera.com, qd83trk.com,
+  ow5a.net, ojrq.net, findlysearch.com) — same 5 as Windows box.
+- ufw ENABLED: default deny incoming / allow outgoing / deny routed;
+  allowed 22/tcp (SSH), 3000/tcp (desk mirror), 4369/tcp (epmd),
+  loopback 127.0.0.1 + ::1. Logging on (low). Enabled on startup.
+- Existing good posture noted: ollama + DNS localhost-only; user
+  services only dbus/mesh-heartbeat/ollama; ~/.ssh and archive 700.
+
+## Previous marker: 2026-12-28T19:55:00Z (self-healing lock watchdog installed)
 
 ### Self-healing watchdog + debloat research (2026-12-28 ~19:55Z)
 - RESEARCH (owner order: find who already succeeded, rinse and
