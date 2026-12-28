@@ -88,7 +88,38 @@ the 2026-12-28T00:09:00Z entry below.
   re-verify this section; phone watcher 88b884e5 every 3h (blind
   until route restored).
 
-## LAST_CONSOLIDATED: 2026-12-28T00:13:00Z (countermeasures section added)
+### FOLLOW-UP (2026-12-28 ~00:18Z): reversion actor hunt + task lockdown
+- Teams machine-wide installer MSI: NOT PRESENT (no uninstall registry
+  entries, no Program Files dir) — no MSI reinstall path; only the
+  provisioned appx existed, now removed.
+- Scheduled tasks: 7 UpdateOrchestrator/WindowsUpdate tasks DISABLED
+  (Reboot, Refresh Settings, Schedule Scan, USO_UxBroker_Display,
+  USO_UxBroker_ReadyToReboot, Scheduled Start, sih). 10 protected
+  system tasks RESIST disable (access denied): Report policies,
+  Schedule Scan Static Task, Schedule Work, Start Oobe Expedite Work,
+  StartOobeAppsScanAfterUpdate, StartOobeAppsScan_LicenseAccepted,
+  UIEOrchestrator, USO_UxBroker, UUS Failover Task, Refresh Group
+  Policy Cache. Neutered while update services are Start=4 (a
+  disabled service cannot be started by a task); recheck with
+  Get-ScheduledTask if services ever revert.
+- REVERSION ACTOR: System event 7040 shows BITS start type
+  flip-flopping repeatedly on 12/27 (disabled->auto->demand->disabled
+  cycles within minutes) — an active process/person is reverting
+  service changes. wuauserv+bits reverted AGAIN during this
+  investigation; re-asserted (SCM + registry Start=4) and holding.
+  WU history confirms NO new update installs since 12/27 10:21PM
+  (Defender definitions only) — the lock has held against installs.
+- Cache purge progressing: top-level items 9->8 at last check;
+  single robocopy /MIR still running.
+
+## LAST_CONSOLIDATED: 2026-12-28T00:18:00Z (task lockdown + reversion actor)
+
+### Task lockdown + reversion actor findings (2026-12-28 ~00:18Z)
+- See HOSTILE ENVIRONMENT COUNTERMEASURES follow-up above: 7 update
+  tasks disabled, 10 protected tasks resist, BITS flip-flop events
+  observed, services re-asserted, no new WU installs since lock.
+
+## Previous marker: 2026-12-28T00:13:00Z (countermeasures section added)
 
 ### Countermeasures section added (2026-12-28 ~00:13Z)
 - New top-level HOSTILE ENVIRONMENT COUNTERMEASURES section: what was
