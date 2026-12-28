@@ -112,7 +112,16 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T19:44:00Z (Norton remnant removed)
+## LAST_CONSOLIDATED: 2026-12-28T19:44:47Z (ground sweep — no new material)
+
+### Ground sweep fire (2026-12-28 ~19:44Z): no new material
+- Scanned logs newer than 19:44:00Z: 3 chunk files in the live
+  session (d87cddd0) — all already consolidated: pin/tur-clone-link
+  entry (19:42), Norton removal entry (19:44), watcher unreachable
+  fire (chat-only, no state change). Nothing new to append.
+- Marker updated per protocol (no material found).
+
+## Previous marker: 2026-12-28T19:44:00Z (Norton remnant removed)
 
 ### Norton remnant removed (2026-12-28 ~19:44Z, owner order "get rid of
 norton again first")
