@@ -35,7 +35,57 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-27T23:02:00Z (singular session + loops)
+## LAST_CONSOLIDATED: 2026-12-28T00:09:00Z (Windows box cleanup + kernel doctrine)
+
+### OWNER DOCTRINE (new law, owner word 2026-12-27): kernel posture
+- Owner ruling, quoted: "this is our machine our build our os we
+  established it for a reason ... from now on you are to assume the
+  role of kernel that treats its own environment as hostile and build
+  and act accordingly."
+- Meaning: the box is ours; anything that reinstalls bloat, forces
+  updates, or works against the established build is treated as an
+  adversary to remove or neutralize. Verify instead of assume; never
+  re-enable what the owner disabled; document every change. Applies
+  to desk + Windows box from this session onward.
+
+### WINDOWS BOX (CHECKMATE_OS, Windows 11 23H2 build 22631.6199)
+### debloat finished properly + forced updates disabled (owner order 2026-12-27)
+- WHY (owner order): "finish what i started do the cleanup better than
+  i did, dump that new update and disable all forced updates moving
+  forward." Owner: majority of the reinstalled stuff not necessary
+  for the build setup. Record of the original debloat: fafot's
+  PSReadLine history (per-user Remove-AppxPackage + service stops).
+- FINDINGS: last night's WU installed ONLY Defender definition
+  updates (KB2267602); no OS update completed (the "Windows 11,
+  version 25H2" attempts were 12/10-12/13 and never finished; box
+  still 23H2). Apps kept returning because of PROVISIONED appx
+  packages, which per-user removal never touches.
+- DONE (elevated PowerShell via WSL):
+  * Provisioned appx REMOVED (8): Clipchamp.Clipchamp,
+    Microsoft.GamingApp, Microsoft.Xbox.TCUI, Microsoft.XboxGameOverlay,
+    Microsoft.XboxGamingOverlay, Microsoft.XboxIdentityProvider,
+    Microsoft.XboxSpeechToTextOverlay, MicrosoftTeams. Verified 0 left.
+  * Per-user appx removed; residual: Microsoft.XboxGameCallableUI —
+    Windows refuses per-user removal (system app, HRESULT 0x80073CFA);
+    needs SystemApps/optional-feature route if owner wants it gone.
+  * Forced updates disabled: wuauserv, UsoSvc, bits, DoSvc,
+    WaaSMedicSvc all Stopped + startup=Disabled AND registry Start=4
+    (DoSvc/WaaSMedicSvc refused SCM change: access denied; registry
+    Start=4 used instead). Registry policy set:
+    HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate
+    DisableWindowsUpdateAccess=1.
+  * Staged update cache C:\Windows\SoftwareDistribution\Download
+    purge IN PROGRESS at push time (robocopy /MIR from an empty dir;
+    staged content was 26100-family rollup packages). Earlier
+    attempts collided — 3 parallel robocopies were found and killed;
+    a single instance is now running as a background process.
+- INCIDENT: wuauserv + bits reverted to Manual/Running mid-session
+  after the first disable — re-asserted via SCM + registry Start=4;
+  holding at push time. Future sweeps should re-verify.
+- Defender AV cluster left RUNNING (owner has not re-confirmed
+  disabling it; their history shows they tried). Flagged, not touched.
+
+## Previous marker: 2026-12-27T23:02:00Z (singular session + loops)
 
 ### Singular session 7f3a9c21 + TWO loops created (2026-12-27 ~23:02Z)
 - Arrival scan 23:00Z->23:02Z: only session d87cddd0 ("Phone watcher
