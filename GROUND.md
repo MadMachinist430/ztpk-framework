@@ -112,7 +112,29 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T19:44:47Z (ground sweep — no new material)
+## LAST_CONSOLIDATED: 2026-12-28T19:55:00Z (self-healing lock watchdog installed)
+
+### Self-healing watchdog + debloat research (2026-12-28 ~19:55Z)
+- RESEARCH (owner order: find who already succeeded, rinse and
+  repeat): verified successful tools exist — Chris Titus Tech
+  WinUtil, Raphire Win11Debloat, NTDEV Tiny11 Builder (repos
+  confirmed live via ls-remote), Sordum Windows Update Blocker
+  (WUB) whose "Protect Service Settings" targets service reversion.
+- DECISION: implement equivalent self-protection natively
+  (auditable script) instead of a closed-source binary.
+- DONE: C:\Users\fafot\Scripts\assert-locks.ps1 + scheduled task
+  AssertWinLocks (NT AUTHORITY\SYSTEM, every 15 min, highest).
+  Re-asserts registry Start=4 + startup=Disabled + stopped for
+  wuauserv/UsoSvc/bits/DoSvc/WaaSMedicSvc, policy
+  DisableWindowsUpdateAccess=1, and disables update tasks.
+  Log: C:\Users\fafot\Scripts\assert-locks.log.
+- VALIDATION: first direct run CAUGHT wuauserv+bits registry
+  reversion and re-asserted them — proof the reversion actor is
+  active AND the watchdog works. 10 protected tasks still resist
+  (expected; neutered while services Start=4).
+- Recheck: task state + assert-locks.log via ground-sweep loops.
+
+## Previous marker: 2026-12-28T19:44:47Z (ground sweep — no new material)
 
 ### Ground sweep fire (2026-12-28 ~19:44Z): no new material
 - Scanned logs newer than 19:44:00Z: 3 chunk files in the live
