@@ -112,7 +112,16 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T03:28:00Z (phone watcher fire #2 — phone found, install failed)
+## LAST_CONSOLIDATED: 2026-12-28T03:29:00Z (ground sweep — empty scan)
+
+### Ground sweep fire (2026-12-28 ~03:29Z): empty scan, marker updated
+- Scanned all of ~/.vibe/logs/session/unified newer than 03:28:00Z:
+  only the live session's meta.json bump (d87cddd0, end_time 00:17,
+  no loops/children); zero chunk files newer than marker. Nothing
+  unconsolidated. Marker updated per protocol (empty scan still
+  counts).
+
+## Previous marker: 2026-12-28T03:28:00Z (phone watcher fire #2 — phone found, install failed)
 
 ### Phone watcher fire #2 (2026-12-28 ~03:28Z): phone FOUND at .169, pip install FAILED
 - 192.168.1.163 still EHOSTUNREACH; /24 sweep found 192.168.1.169:8022
