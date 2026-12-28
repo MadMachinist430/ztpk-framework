@@ -112,7 +112,32 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T03:29:00Z (ground sweep — empty scan)
+## LAST_CONSOLIDATED: 2026-12-28T19:42:00Z (owner pin + Termux clone link)
+
+### Owner pin + Termux clone link (2026-12-28 ~19:42Z)
+- PAUSED BY OWNER ("put a pin in it for now"): evidence tar copy
+  (v2 script ~/tools/phone-evidence-copy2.sh) — killed by app-server
+  restart during file 1 (~114MB of 227MB partial at
+  ~/fortress-archive-20261212/phone-evidence/); phone then
+  unreachable at .169, /24 sweep found nothing. Resume on owner
+  word; phone lease may have changed — re-sweep on resume.
+- Windows cache purge also stopped by same restart (robocopy not
+  running; cache at 7 top-level items). Resume on owner word.
+- Both jobs were background-process-managed and did not survive the
+  app restart; on resume prefer detached setsid/nohup + log polling.
+- CLONE LINK CONFIRMED for Termux build: https://github.com/
+  MadMachinist430/tur.git branch add-mistral-vibe (branch HEAD
+  fddc1931 = native python-cryptography fix). Build files also
+  banked in this repo docs/termux/ (mistral-vibe-tur-package.patch
+  + mistral-vibe-build.sh). Upstream source: github.com/
+  mistralai/mistral-vibe. TUR PR #3390 path exists.
+- Mesh: owner has another Termux device to add. Registry template:
+  ubuntu/mesh-nodes.json FORTRESS entry (Termux phone, port 8022,
+  role sovereign-node). Needs owner to supply the new device's
+  Termux ID + address; handshake via /api/mesh/handshake
+  (SOC-signed, read-only). Not yet registered.
+
+## Previous marker: 2026-12-28T03:29:00Z (ground sweep — empty scan)
 
 ### Ground sweep fire (2026-12-28 ~03:29Z): empty scan, marker updated
 - Scanned all of ~/.vibe/logs/session/unified newer than 03:28:00Z:
