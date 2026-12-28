@@ -35,7 +35,67 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-28T00:10:00Z (phone watcher fire #1 — unreachable)
+## HOSTILE ENVIRONMENT COUNTERMEASURES (2026-12-28, owner kernel doctrine)
+Kernel posture: this box is ours; anything that reinstalls bloat or
+forces updates is an adversary to remove/neutralize. Verify, don't
+assume; never re-enable what owner disabled. Full cleanup record in
+the 2026-12-28T00:09:00Z entry below.
+
+### REMOVED (verified gone 2026-12-28 ~00:09Z, elevated PS via WSL)
+- Provisioned appx (8 — these were reinstalling themselves despite
+  per-user removal): Clipchamp.Clipchamp, Microsoft.GamingApp,
+  Microsoft.Xbox.TCUI, Microsoft.XboxGameOverlay,
+  Microsoft.XboxGamingOverlay, Microsoft.XboxIdentityProvider,
+  Microsoft.XboxSpeechToTextOverlay, MicrosoftTeams. All removed via
+  Remove-AppxProvisionedPackage -Online; verified 0 left.
+- Per-user appx: all debloat targets gone EXCEPT
+  Microsoft.XboxGameCallableUI (protected system app, HRESULT
+  0x80073CFA; needs SystemApps/optional-feature route if owner wants
+  it gone too).
+- Still holding from earlier debloat: Roblox, Spotify, Discord,
+  TikTok, Netflix, CandyCrush, Disney, PrimeVideo, Hulu, gaming apps.
+
+### DISABLED (verified 2026-12-28 ~00:10Z)
+- Update services Stopped + startup=Disabled + registry Start=4:
+  wuauserv, UsoSvc, bits, DoSvc, WaaSMedicSvc (DoSvc/WaaSMedicSvc
+  refused SCM change — access denied; registry Start=4 used instead).
+- Policy: HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate
+  DisableWindowsUpdateAccess=1 (blocks WU even if services revert).
+- Xbox services (earlier debloat, holding): XblAuthManager,
+  XblGameSave, XboxGipSvc, XboxNetApiSvc Disabled; XboxService absent.
+- NOT touched: Defender AV cluster (Running/Auto) — owner has not
+  re-confirmed disabling it; its definition updates (KB2267602) were
+  the only things installing "last night".
+
+### WHAT WINDOWS WILL LIKELY RESTORE — AND WHERE TO RECHECK
+- Provisioned appx can return via feature updates (if WU re-enabled),
+  new-user provisioning, servicing repairs, or the Teams machine-wide
+  installer. Recheck: Get-AppxProvisionedPackage -Online filtered to
+  the 8 names above; per-user: Get-AppxPackage.
+- Update services REVERTED ONCE mid-session (wuauserv+bits back to
+  Manual/Running) — do not trust a single check. Recheck services AND
+  registry: Get-Service wuauserv,bits,UsoSvc,DoSvc,WaaSMedicSvc;
+  HKLM\SYSTEM\CurrentControlSet\Services\<name> Start (4=disabled);
+  policy DisableWindowsUpdateAccess must stay 1.
+- Update cache C:\Windows\SoftwareDistribution\Download: purge was
+  IN PROGRESS at last record (single robocopy /MIR, confirmed
+  actively deleting); refills only if WU is re-enabled. Recheck:
+  top-level item count = 0.
+- Phone watcher blind spot: desk has no route to 192.168.1.0/24
+  (eth0 172.26.0.197/20 only). Recheck: ip route. Owner action
+  needed (LAN reconnect or phone IP on a reachable subnet).
+- Standing recheck: ground-sweep loop 6001424c (09:00/21:00) should
+  re-verify this section; phone watcher 88b884e5 every 3h (blind
+  until route restored).
+
+## LAST_CONSOLIDATED: 2026-12-28T00:13:00Z (countermeasures section added)
+
+### Countermeasures section added (2026-12-28 ~00:13Z)
+- New top-level HOSTILE ENVIRONMENT COUNTERMEASURES section: what was
+  removed, what was disabled, what Windows will likely restore, and
+  where to recheck (full list in the section above).
+
+## Previous marker: 2026-12-28T00:10:00Z (phone watcher fire #1 — unreachable)
 
 ### Phone watcher loop 88b884e5 fire #1 (2026-12-28 ~00:10Z): phone UNREACHABLE, noted once, stopped
 - SSH 192.168.1.163:8022 (key ~/.ssh/fortress_ed25519, user fox per
