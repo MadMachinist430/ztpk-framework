@@ -112,7 +112,22 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T19:42:00Z (owner pin + Termux clone link)
+## LAST_CONSOLIDATED: 2026-12-28T19:44:00Z (Norton remnant removed)
+
+### Norton remnant removed (2026-12-28 ~19:44Z, owner order "get rid of
+norton again first")
+- Found: only leftover was the SymSilent service (Norton Activation
+  Helper, C:\Program Files (x86)\SymSilent\SymSilent.exe, start=Auto,
+  stopped). No Norton uninstall entry, no Program Files Norton dirs,
+  no scheduled tasks.
+- DONE: sc delete SymSilent SUCCESS (registry service key gone);
+  folder C:\Program Files (x86)\SymSilent removed (contained
+  install.dat, SAUpdt.dll, SymSilent.exe). Verified: no Norton/
+  Symantec services remain.
+- Defender AV cluster untouched (still Running/Auto per standing
+  note; owner has not re-confirmed disabling it).
+
+## Previous marker: 2026-12-28T19:42:00Z (owner pin + Termux clone link)
 
 ### Owner pin + Termux clone link (2026-12-28 ~19:42Z)
 - PAUSED BY OWNER ("put a pin in it for now"): evidence tar copy
