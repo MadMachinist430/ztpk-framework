@@ -112,7 +112,33 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T00:18:00Z (task lockdown + reversion actor)
+## LAST_CONSOLIDATED: 2026-12-28T03:28:00Z (phone watcher fire #2 — phone found, install failed)
+
+### Phone watcher fire #2 (2026-12-28 ~03:28Z): phone FOUND at .169, pip install FAILED
+- 192.168.1.163 still EHOSTUNREACH; /24 sweep found 192.168.1.169:8022
+  OPEN — current phone lease. SSH key auth OK (user u0_a400, Termux
+  home /data/data/com.termux/files/home). Fallback design worked.
+- CHECKS (read-only): pgrep -x pip → no pip process (install ended);
+  which vibe → not found; pip show mistral-vibe → not found.
+- RESULT: INSTALL FAILED. Log tail: "ERROR: Failed to build
+  'cryptography' when installing build dependencies" (maturin
+  subprocess). Same cryptography build failure as 2026-12-25.
+- ROLLBACK POINT: ~/vibe-install.log (352544 bytes, Dec 25 19:39) +
+  ~/vibe-install2.log (57051 bytes, Dec 25 14:37), both mode 600,
+  preserved untouched on phone. No vibe installed = nothing to roll
+  back to; logs are the evidence copy.
+- No interactive auth performed (install failed anyway).
+- NEXT (owner call): TUR PR termux-user-repository#3390 merge path
+  (native python-cryptography deps) or prebuilt wheel; phone stays
+  read-only until owner rules.
+- CORRECTION (appended, fire #1 was wrong): fire #1 claimed "no
+  route to 192.168.1.0/24" — incorrect. Desk reaches the subnet via
+  default gateway; .163 was simply a stale lease. Current known-good
+  phone lease: 192.168.1.169 (matches FORTRESS-LAN-OLD from the
+  history rewrite). Watcher loop needs no change — its /24 fallback
+  discovered the lease correctly.
+
+## Previous marker: 2026-12-28T00:18:00Z (task lockdown + reversion actor)
 
 ### Task lockdown + reversion actor findings (2026-12-28 ~00:18Z)
 - See HOSTILE ENVIRONMENT COUNTERMEASURES follow-up above: 7 update
