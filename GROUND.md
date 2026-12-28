@@ -35,7 +35,22 @@ cheap.
   file is the cumulative state. Conflicts: journal entry wins for
   detail, this file wins for currency.
 
-## LAST_CONSOLIDATED: 2026-12-28T00:09:00Z (Windows box cleanup + kernel doctrine)
+## LAST_CONSOLIDATED: 2026-12-28T00:10:00Z (phone watcher fire #1 — unreachable)
+
+### Phone watcher loop 88b884e5 fire #1 (2026-12-28 ~00:10Z): phone UNREACHABLE, noted once, stopped
+- SSH 192.168.1.163:8022 (key ~/.ssh/fortress_ed25519, user fox per
+  prior sessions): EHOSTUNREACH ("No route to host").
+- /24 sweep 192.168.1.0/24 port 8022: nothing open. ROOT CAUSE is
+  desk-side, not phone-side: desk eth0 is 172.26.0.197/20 with routes
+  only to 172.26.0.0/20 + default via 172.26.0.1 — NO route to
+  192.168.1.0/24 exists from this environment (same condition as
+  sweep #6 on 2026-12-27). Internet itself works (ping 8.8.8.8 OK).
+- Per loop protocol: noted once, no retry storm. The watcher cannot
+  do its job until the desk has a route to the phone's LAN (owner:
+  reconnect desk to 192.168.1.0/24 LAN or supply phone IP on a
+  reachable subnet). Phone install state UNKNOWN at this fire.
+
+## Previous marker: 2026-12-28T00:09:00Z (Windows box cleanup + kernel doctrine)
 
 ### OWNER DOCTRINE (new law, owner word 2026-12-27): kernel posture
 - Owner ruling, quoted: "this is our machine our build our os we
