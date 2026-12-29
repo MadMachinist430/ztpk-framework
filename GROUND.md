@@ -112,7 +112,18 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-29T06:00:00Z (phone watcher — phone at .170, install failed)
+## LAST_CONSOLIDATED: 2026-12-29T09:00:00Z (phone watcher — same failed state at .170)
+
+### Phone watcher fire (2026-12-29 ~09:00Z): same failed state confirmed
+- Phone still at 192.168.1.170:8022 (user u0_a400). pgrep -x pip: no pip
+  process; which vibe: not found; pip show mistral-vibe: not found.
+- Log tail unchanged: "ERROR: Failed to build 'cryptography'...".
+- ROLLBACK POINT unchanged: ~/vibe-install.log (352544 B) +
+  ~/vibe-install2.log (57051 B), mode 600, preserved on phone.
+- No state change since 06:00Z entry; marker updated per protocol.
+- No interactive auth performed.
+
+## Previous marker: 2026-12-29T06:00:00Z (phone watcher — phone at .170, install failed)
 
 ### Phone watcher fire (2026-12-29 ~06:00Z): phone FOUND at .170, install FAILED
 - .163 stale; /24 sweep found 192.168.1.170:8022 OPEN — new DHCP lease
