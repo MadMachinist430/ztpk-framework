@@ -112,7 +112,25 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-29T03:00:00Z (honeypots, auto-erase watcher, adware source, ExecuLens v.1)
+## LAST_CONSOLIDATED: 2026-12-29T06:00:00Z (phone watcher — phone at .170, install failed)
+
+### Phone watcher fire (2026-12-29 ~06:00Z): phone FOUND at .170, install FAILED
+- .163 stale; /24 sweep found 192.168.1.170:8022 OPEN — new DHCP lease
+  (same Termux device, user u0_a400). Known-good lease now .170
+  (.169 and .163 stale).
+- CHECKS (read-only): pgrep -x pip → no pip process (install ended);
+  which vibe → not found; pip show mistral-vibe → not found.
+- RESULT: INSTALL FAILED. Log tail: "ERROR: Failed to build
+  'cryptography' when installing build dependencies" (maturin
+  subprocess) — same failure as 2026-12-25.
+- ROLLBACK POINT: ~/vibe-install.log (352544 bytes, Dec 25 19:39) +
+  ~/vibe-install2.log (57051 bytes, Dec 25 14:37), mode 600,
+  preserved untouched on phone.
+- No interactive auth performed.
+- NEXT (owner call): TUR PR #3390 merge path or prebuilt wheel;
+  owner also building on A15 device with fresh clones.
+
+## Previous marker: 2026-12-29T03:00:00Z (honeypots, auto-erase watcher, adware source, ExecuLens v.1)
 
 ### Consolidation 2026-12-28 ~21:24Z -> 2026-12-29 ~03:00Z
 - HONEYPOTS: 3 localhost decoys running (~/tools/honeypot.py, PID 8321):
