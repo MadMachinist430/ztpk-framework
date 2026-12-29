@@ -112,7 +112,14 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-29T09:00:00Z (phone watcher — same failed state at .170)
+## LAST_CONSOLIDATED: 2026-12-29T09:48:00Z (ground sweep — no new material)
+
+### Ground sweep fire (2026-12-29 ~09:48Z): no new material
+- Scanned logs newer than 09:00:00Z: 5 chunk files, all already
+  consolidated (watcher fires c0f282d/e83dd41 and related chat). No
+  new decisions/discoveries. Marker updated per protocol.
+
+## Previous marker: 2026-12-29T09:00:00Z (phone watcher — same failed state at .170)
 
 ### Phone watcher fire (2026-12-29 ~09:00Z): same failed state confirmed
 - Phone still at 192.168.1.170:8022 (user u0_a400). pgrep -x pip: no pip
