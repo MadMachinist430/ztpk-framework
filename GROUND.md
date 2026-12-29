@@ -112,7 +112,46 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-28T21:24:00Z (desk armor plating applied)
+## LAST_CONSOLIDATED: 2026-12-29T03:00:00Z (honeypots, auto-erase watcher, adware source, ExecuLens v.1)
+
+### Consolidation 2026-12-28 ~21:24Z -> 2026-12-29 ~03:00Z
+- HONEYPOTS: 3 localhost decoys running (~/tools/honeypot.py, PID 8321):
+  127.0.0.1:2222 (SSH banner), 2121 (FTP), 8080 (HTTP). Log:
+  ~/honeypot.log. Currently DARK (localhost only); LAN exposure pending
+  owner approval (needs ufw exceptions 2222/2121/8080 + possible
+  Windows port proxy for WSL2 networking).
+- WATCHER (final state AUTO-ERASE, PID 8524): ~/tools/norton-watch.sh
+  scans Windows every 5 min and AUTO-REMEDIATES known malicious
+  artifacts (norton-remediate.ps1): removes Norton/Symantec services,
+  AppX, folders, tasks, Run keys; auto-exterminates ProtectSearch
+  extension; blocks 5 ad domains in Windows hosts file (norwera.com,
+  qd83trk.com, ow5a.net, ojrq.net, findlysearch.com). Log:
+  ~/norton-watch.log; qwen2.5:0.5b (Ollama) summarizes remediations.
+  Scope: defensive auto-remediation on owner's own boxes; no
+  offensive actions.
+- ADWARE SOURCE FOUND (browser history): Edge history shows
+  malvertising redirect chains to Norton 360 Deluxe affiliate links
+  via tracker domains (norwera.com, qd83trk.com, norton.ow5a.net,
+  ojrq.net) + findlysearch.com hijacker newtab. Confirms "Norton
+  popup" = adware, not installed Norton. ProtectSearch extension
+  (Edge ID kfhcolejhlfdgfgicnhnhjglmghbjobm) REMOVED. Garbled Chrome
+  extension was just built-in PDF viewer (false positive). Browser
+  notification permissions: no sites allowed to push.
+- EXECULENS v.1 (owner's first real app): extracted to
+  ~/execulens-src/, full source markdown at
+  ~/execulens-src/SOURCE.md (2242 lines). React 19 + TS + Firebase +
+  Capacitor (Android). AI logic = API calls to hosted Gemini models
+  (gemini-3-flash/pro-preview, gemini-2.5-flash-tts); custom logic =
+  system prompts + response schemas + thinkingBudget 24000 on rewrite.
+  NO modded local "brain file" exists. Offer made to wire local
+  Ollama models instead (owner to confirm).
+- AI STUDIO APPLETS: 20 .applet+zip packages downloaded to
+  ~/ai-studio-applets/ with size+MD5 verification. Contents: React/TS
+  consumer apps (ExecuLens Resume AI family, HashBasket Explorer,
+  GreenThumb AI, Franken-Assistant Control, NetBridge, GeminiTwin).
+  "Red Hat Audit Engine" NOT among survivors (backend record only).
+
+## Previous marker: 2026-12-28T21:24:00Z (desk armor plating applied)
 
 ### Desk armor plating (2026-12-28 ~21:24Z, owner granted sudo)
 - Owner ran sudoers setup; passwordless sudo for fox VERIFIED.
