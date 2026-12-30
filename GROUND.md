@@ -112,7 +112,37 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-30T01:00:46Z (ground sweep — A15/evidence/phone state)
+## LAST_CONSOLIDATED: 2026-12-30T04:15:24Z (arrival consolidation — d87cddd0 01:00→04:03Z)
+
+### Arrival consolidation (2026-12-30 ~04:15Z): session d87cddd0, 01:00Z→04:03Z
+- Scan: only d87cddd0 (plus this live session) had logs newer than the 01:00:46Z
+  marker. 371 raw entries, deduped by id; chat-only exchange omitted.
+- PROCESS RULING (owner, ~01:30-01:31Z): sweepers/loops are READ-ONLY — scan and
+  report material findings only; NO GROUND.md edits, marker updates, commits,
+  pushes, or PRs. Docs/PR work belongs to the main session/owner. Loop 6001424c
+  prompt rewritten to match. CORRECTION (appended, not erased): this file's
+  protocol steps 2-4 above are superseded for scheduled sweeper loops by this
+  ruling; main-session arrivals still consolidate per desk-ground-arrival.
+- Revert record: assistant's attempted doc "lockout" sections were corrected by
+  owner and reverted (push 3b26e3d); AGENTS.md+GROUND.md restored to 9c65f40.
+- DOC STYLE (owner, ~01:55Z): keep docs/summaries tight and clean, one stack per
+  project; no diary-style routine-sweep entries. Also (~01:16Z, THIS PROJECT
+  ONLY): reuse pre-confirmed artifacts, verify once, rebuild only on input
+  change or failed verification — not a general rule.
+- DOC PUSHED: docs/TERMUX-CLI.md, commit 3ee6801 (Termux CLI integration
+  cheatsheet). TUR PR #3390 still OPEN at 03:00Z; fork add-mistral-vibe has 4
+  workflow_dispatch workflows (packages, package_updates, package_on_device, +1).
+- PHONE/A15 SSH LINK ATTEMPT (owner hands-on on Termux after nuking phone,
+  02:50→04:03Z): fresh Termux setup; desk pubkey supplied for authorized_keys
+  (see ~/.ssh/fortress_ed25519.pub). Lessons: `<...>` placeholders in pasted
+  bash parse as redirection and cause newline errors — use real values; phone
+  user after nuke is u0_a257 (NOT u0_a400); sshd needed manual start (8022
+  refused before). FINAL STATE 04:03Z: permission denied on every attempt;
+  next step is an ssh -vv auth trace once the phone IP is known. LINK NOT
+  ESTABLISHED. Desk watcher at 03:00Z could not reach the phone (last lease
+  .163 dark, LAN sweep found no 8022) — owner is working hands-on on device.
+
+## Previous marker: 2026-12-30T01:00:46Z (ground sweep — A15/evidence/phone state)
 
 ### Ground sweep fire (2026-12-30 ~01:00Z): A15, evidence copy, phone state
 - Scan: only live session d87cddd0 had chunks newer than the 2026-12-29T09:48:00Z
