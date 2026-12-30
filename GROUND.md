@@ -112,7 +112,37 @@ the 2026-12-28T00:09:00Z entry below.
 - Cache purge progressing: top-level items 9->8 at last check;
   single robocopy /MIR still running.
 
-## LAST_CONSOLIDATED: 2026-12-29T09:48:00Z (ground sweep — no new material)
+## LAST_CONSOLIDATED: 2026-12-30T01:00:46Z (ground sweep — A15/evidence/phone state)
+
+### Ground sweep fire (2026-12-30 ~01:00Z): A15, evidence copy, phone state
+- Scan: only live session d87cddd0 had chunks newer than the 2026-12-29T09:48:00Z
+  marker; no other session logs were newer. Material items below; chat-only
+  exchanges omitted.
+- A15 SSH LINK: desk supplied key-auth/sshd walkthrough (Termux openssh,
+  authorized_keys, port 8022, then mesh registration after owner approval).
+  Owner interrupted the setup; SSH/mesh link is NOT confirmed. Open item:
+  verify sshd + authorized_keys, obtain A15 IP/Termux username, then test.
+- A15 BUILD/POWER: at 2026-12-29 ~11:29Z the build device was at .174 but
+  port 8022 refused connection; owner reported 7% battery on a bad charger.
+  OWNER-REPORTED, NOT PHONE-VERIFIED: wheel build later failed soft at 8%.
+  Owner ruling: let it rest — no retry, no poking, no interactive auth, no
+  phone changes until log and phone state are checked first.
+- EVIDENCE COPY INCOMPLETE: read-only listing at .170 found three tars
+  (~227 MB, ~453 MB, ~907 MB). Detached copy started from .170 (bash PID
+  28207); phone load was ~29. At ~11:53Z file 1 stalled at
+  151449600 / 237757231 bytes (~64%) when .170 dropped. Partial destination:
+  /home/fox/fortress-archive-20261212/phone-evidence/evidence-2026-05-15-1921.tar.gz.
+  No final size/SHA-256 verification; files 2-3 not confirmed copied. Owner
+  said no rush; leave the partial tar untouched until the phone is reachable.
+- PHONE REACHABILITY: watcher at ~12:00Z and ~00:59Z found .163 with no
+  route to host; /24 sweeps found no open port 8022 (6 hosts up, then 5).
+  Known phone leases are unstable; no phone commands were run while dark.
+- SSD UPGRADE OPEN: owner asked for shopping specs; no purchase made. Need
+  desk/motherboard make+model and budget before choosing SATA vs M.2 NVMe.
+  Safe candidates discussed: 1TB Samsung 870 EVO / Crucial MX500 / WD Blue
+  SATA, or 1TB Samsung 990 EVO / WD Black SN770 if NVMe is supported.
+
+## Previous marker: 2026-12-29T09:48:00Z (ground sweep — no new material)
 
 ### Ground sweep fire (2026-12-29 ~09:48Z): no new material
 - Scanned logs newer than 09:00:00Z: 5 chunk files, all already
