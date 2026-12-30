@@ -5,15 +5,6 @@ consolidated on a schedule, not remembered. This file is the single
 ground-truth record of the desk. The builder forgets; this file
 doesn't.
 
-## DOCUMENTATION LOCKOUT — OWNER-RULED (2026-12-30)
-The established documentation style is LOCKED. Agents must not change it
-without an explicit owner ruling in the current session.
-- Ground records material work only: APPROVE -> VERIFY -> SUCCESS.
-- Routine/empty sweeps and watcher fires do NOT create diary-style entries,
-  marker-only commits, or pushes.
-- If a scan finds nothing material, do nothing; do not commit for the scan.
-- Existing history is not rewritten by this lockout.
-
 ## THE PROTOCOL (every session, every instance)
 
 ### On session resume / spinup / arrival — MANDATORY, before any other work:
@@ -21,18 +12,17 @@ without an explicit owner ruling in the current session.
 2. Scan the CLI session logs newer than `LAST_CONSOLIDATED`:
    `find ~/.vibe/logs/session/unified/*/chunks -name '*.json' -newer <marker>` —
    or simply check `meta.json` `end_time` of sessions after that date.
-3. Consolidate anything material: completed work, decisions, open items,
-   discoveries, state changes. Update the GROUND SNAPSHOT. When material
-   ground is consolidated, update `LAST_CONSOLIDATED` to now.
+3. Consolidate anything new: completed work, decisions, open items,
+   discoveries, state changes. Update the GROUND SNAPSHOT. Update
+   `LAST_CONSOLIDATED` to now.
 4. If anything material changed: commit and push (standing rule).
-   Routine or empty scans do not commit.
 5. THEN start the session's actual work, with ground in hand.
 
-### Scheduled consolidation — material findings only:
-A scheduled loop may scan logs twice a day (09:00 / 21:00 local).
-On each fire: consolidate only material work/decisions/discoveries.
-If nothing material is found, do not edit, commit, or push GROUND.md.
-No marker-only or empty-scan commits.
+### Scheduled consolidation — minimum 2x daily:
+A scheduled loop fires this prompt twice a day (09:00 / 21:00 local).
+On each fire: perform steps 2-4 above even if no session prompted it.
+An empty scan still updates LAST_CONSOLIDATED so the next scan is
+cheap.
 
 ### Rules:
 - Scan ALL CLI-side sessions, not just the current one — subagents,
