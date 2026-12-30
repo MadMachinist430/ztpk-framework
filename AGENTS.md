@@ -6,11 +6,17 @@ project's captured identity and voice contract. It is data, not a
 suggestion: any answer about "who this project is" comes from that file.
 
 **Then read `GROUND.md` — MANDATORY on every arrival (resume, spinup,
-fresh session).** Consolidate anything from CLI session logs newer
-than its LAST_CONSOLIDATED stamp into the ground snapshot BEFORE
+fresh session).** Consolidate anything material from CLI session logs
+newer than its LAST_CONSOLIDATED stamp into the ground snapshot BEFORE
 starting work, per the protocol in that file. Owner standing order:
-ground is consolidated on schedule and on arrival — the builder
-forgets, the file doesn't.
+material ground is consolidated on schedule and on arrival; routine or
+empty scans do not create commits.
+
+**DOCUMENTATION LOCKOUT — OWNER-RULED (2026-12-30):** The established
+GROUND.md style is locked: material work only, using approve -> verify ->
+success. Routine/empty sweeps and watcher fires never create diary entries,
+marker-only commits, or pushes. Do not change this style without an explicit
+owner ruling in the current session.
 
 **Then read `docs/TWO-AGENT-ARCHITECTURE.md` — mandatory.** ZTPK runs
 two agents at once (the strapped-in brain and the chat agent). If any
